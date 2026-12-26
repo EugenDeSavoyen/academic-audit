@@ -38,6 +38,7 @@ inst_name:institute for global nutrition,institution,Institute for Global Nutrit
 res:orcid:0000-0001-8055-5441,researcher,James Macinko,nutrition-epi,Hospital Sant Joan de Déu Barcelona,0000-0001-8055-5441,author,2,2,0,5,0,61.7,nutr-pmc12274115; psyc-pmc5112635,appl-pmc5674740
 res:orcid:0000-0002-5312-8644,researcher,Vijaya B Kolachalama,ml-compbio,Boston University School of Medicine,0000-0002-5312-8644,author,2,2,0,5,0,61.7,ml-pmc7296847; ml-pmc9209452,ml-pmc11485262
 inst:01arysc35,institution,Santa Fe Institute,applied-econ,,01arysc35,institution,2,2,0,30,0,61.6,byop-pmc10235066; ml-pmc8058055,huma-pagel-2007-3c6e96
+inst:01w0d5g70,institution,University of Missouri-Kansas City,nutrition-epi,,01w0d5g70,institution,2,2,0,24,1,61.5,nutr-pmc8604725; psyc-pmc8237720,appl-pmc3419820
 inst:04kj1hn59,institution,Harvard Stem Cell Institute,clinical-trials,,04kj1hn59,institution,2,2,0,45,0,61.5,clin-pmc13268917; psyc-pmc5722862,appl-pmc9941048
 inst:007wwmx82,institution,National Institute for Communicable Diseases,nutrition-epi,,007wwmx82,institution,5,4,1,3,0,61.4,nutr-pmc8046510; nutr-pmc8769664; nutr-pmc8863502; nutr-pmc8930006,nutr-pmc9259009
 inst_name:department of biological sciences auburn university auburn al 36849,institution,"Department of Biological Sciences, Auburn University, Auburn, AL 36849.",education-policy,,department of biological sciences auburn university auburn al 36849,institution,4,3,1,9,0,61.4,educ-pmc10424229; educ-pmc10756032; educ-pmc8697656,educ-pmc8715773
@@ -75,7 +76,7 @@ inst:03m2x1q45,institution,University of Arizona,psych-behavior,,03m2x1q45,insti
 res:orcid:0000-0002-1829-9202,researcher,de la Fuente J,education-policy,"Department of Psychology, School of Psychology, University of Almería, Almería, Spain.",0000-0002-1829-9202,author,5,4,1,2,0,59.6,educ-pmc5322205; educ-pmc6236068; educ-pmc6760021; educ-pmc9258503,educ-pmc5909179
 res:orcid:0000-0002-4555-2525,researcher,Lindsey Smith Taillie,applied-econ,University of North Carolina at Chapel Hill,0000-0002-4555-2525,author,14,9,5,11,0,59.4,appl-pmc3639863; appl-pmc5395172; appl-pmc5852833; appl-pmc6567873; appl-pmc8148332; clin-pmc13497253; nutr-pmc11432892; nutr-pmc6029755; psyc-pmc10545115,appl-pmc6849184
 inst:006jb1a24,institution,Bangor University,clinical-trials,,006jb1a24,institution,2,2,0,5,1,59.1,clin-pmc8047799; clin-pmc8047813,nutr-pmc9005347
-inst:04p491231,institution,Pennsylvania State University,applied-econ,,04p491231,institution,12,8,4,93,1,58.9,appl-pmc12609179; appl-pmc4881872; appl-pmc7528845; clin-pmc13822057; clin-pmc7910282; educ-pmc13532971; psyc-pmc13405504; psyc-pmc7790395,appl-pmc3696461
+inst:04p491231,institution,Pennsylvania State University,applied-econ,,04p491231,institution,12,8,4,93,0,58.9,appl-pmc12609179; appl-pmc4881872; appl-pmc7528845; clin-pmc13822057; clin-pmc7910282; educ-pmc13532971; psyc-pmc13405504; psyc-pmc7790395,psyc-pmc13683916
 res:orcid:0000-0003-2969-0028,researcher,Allyson P Mackey,applied-econ,University of Pennsylvania,0000-0003-2969-0028,author,2,2,0,3,1,58.7,appl-pmc7785957; educ-pmc12770468,psyc-pmc12882712
 res:orcid:0000-0001-5510-055x,researcher,Fatema Abdurrob,alzheimers-neuro,Massachusetts Institute of Technology,0000-0001-5510-055x,author,2,2,0,3,1,58.7,alzh-pmc5656389; alzh-pmc6865822,alzh-pmc6774262
 res:orcid:0000-0002-7141-9701,researcher,Ann R Falsey,clinical-trials,University of Rochester,0000-0002-7141-9701,author,2,2,0,3,0,58.7,clin-pmc9200152; nutr-pmc9301578,clin-pmc9016447
@@ -203,6 +204,7 @@ inst_name:graduate school of public health health policy,institution,Graduate Sc
 inst_name:key laboratory of epidemiology of major diseases peking university,institution,Key Laboratory of Epidemiology of Major Diseases (Peking University),nutrition-epi,,key laboratory of epidemiology of major diseases peking university,institution,2,2,0,1,0,50.0,nutr-pmc10777570; nutr-pmc11437643,nutr-pmc10567749
 inst_name:school of psychology shenzhen university shenzhen china,institution,"School of Psychology, Shenzhen University, Shenzhen, China.",education-policy,,school of psychology shenzhen university shenzhen china,institution,2,2,0,1,0,50.0,educ-pmc10421878; educ-pmc12318014,educ-pmc12391118
 res:orcid:0000-0001-8753-1178,researcher,Shortlidge EE,education-policy,"School of Life Sciences, Arizona State University, Tempe, AZ 85281.",0000-0001-8753-1178,author,1,1,0,15,0,49.9,educ-pmc5440172,educ-pmc8108493
+inst:04tj63d06,institution,North Carolina State University,psych-behavior,,04tj63d06,institution,7,4,3,105,0,49.8,appl-pmc5940825; nutr-pmc12946847; psyc-pmc12979131; psyc-pmc7790395,ml-pmc13036908
 inst_name:department of biology san francisco state university san francisco ca 94132,institution,"Department of Biology, San Francisco State University, San Francisco, CA 94132.",education-policy,,department of biology san francisco state university san francisco ca 94132,institution,3,2,1,17,0,49.8,educ-pmc4353083; educ-pmc4710404,educ-pmc8108495
 inst:01df9hd73,institution,Institute for Social Research,applied-econ,,01df9hd73,institution,3,2,1,63,0,49.7,appl-pmc4881872; nutr-pmc12181447,psyc-pmc10338640
 res:orcid:0000-0002-2249-0405,researcher,Jensen JL,education-policy,"Department of Biology, Brigham Young University, Provo, UT 84602.",0000-0002-2249-0405,author,1,1,0,14,0,49.5,educ-pmc4353080,psyc-pmc7711655
@@ -210,9 +212,8 @@ res:orcid:0000-0002-4018-3089,researcher,Tarik Benmarhnia,nutrition-epi,Universi
 inst:02v51f717,institution,Peking University,nutrition-epi,,02v51f717,institution,11,6,5,35,0,49.4,appl-pmc7362522; appl-pmc9789380; ml-pmc12405568; nutr-pmc7121492; nutr-pmc7272159; nutr-pmc8389999,prec-pmc6248931
 inst:02der9h97,institution,University of Connecticut,psych-behavior,,02der9h97,institution,9,5,4,101,1,49.4,byop-pmc10235066; educ-pmc13532971; psyc-pmc13215679; psyc-pmc13285007; psyc-pmc13454855,ml-pmc4530010
 inst_name:yong loo lin school of medicine,institution,Yong Loo Lin School of Medicine,psych-behavior,,yong loo lin school of medicine,institution,5,3,2,23,0,49.4,psyc-pmc6463262; psyc-pmc6603743; psyc-pmc7298029,psyc-pmc10192836
-inst:04tj63d06,institution,North Carolina State University,psych-behavior,,04tj63d06,institution,7,4,3,105,0,49.3,appl-pmc5940825; nutr-pmc12946847; psyc-pmc12979131; psyc-pmc7790395,ml-pmc13036908
 inst:00te3t702,institution,University of Georgia,ml-compbio,,00te3t702,institution,7,4,3,147,0,49.2,appl-pmc8023848; educ-pmc12667363; ml-pmc10159207; ml-pmc11661626,prec-pmc10850029
-res:orcid:0000-0001-8402-7435,researcher,Pradeep Natarajan,nutrition-epi,Massachusetts General Hospital,0000-0001-8402-7435,author,3,2,1,9,1,49.1,nutr-pmc6107638; prec-pmc5600291,nutr-pmc13329543
+res:orcid:0000-0001-8402-7435,researcher,Pradeep Natarajan,nutrition-epi,Massachusetts General Hospital,0000-0001-8402-7435,author,3,2,1,9,0,49.1,nutr-pmc6107638; prec-pmc5600291,nutr-pmc11179771
 res:orcid:0000-0001-7936-9123,researcher,Torsten B Neilands,psych-behavior,Institute for Policy Research,0000-0001-7936-9123,author,3,2,1,9,0,49.1,psyc-pmc13796196; psyc-pmc6340431,psyc-pmc6924317
 inst:03cve4549,institution,Tsinghua University,nutrition-epi,,03cve4549,institution,11,6,5,33,2,49.0,appl-pmc6697221; nutr-pmc12313880; nutr-pmc7616803; nutr-pmc7616807; nutr-pmc8389999; psyc-pmc7199703,ml-pmc4530010
 inst:03t4gr691,institution,Amsterdam UMC Location University of Amsterdam,clinical-trials,,03t4gr691,institution,5,3,2,9,4,49.0,appl-pmc5940825; clin-pmc12784215; clin-pmc8204272,prec-pmc6322352
@@ -402,20 +403,20 @@ res:orcid:0000-0002-7038-4463,researcher,Amresh D Hanchate,applied-econ,Universi
 res:orcid:0000-0002-5808-8768,researcher,Christopher Williams,ml-compbio,,0000-0002-5808-8768,author,1,1,0,9,0,46.9,byop-pmc9249918,prec-pmc6778852
 res:orcid:0000-0001-8106-4927,researcher,Jessica Ailani,clinical-trials,Barrow Neurological Institute,0000-0001-8106-4927,author,1,1,0,9,0,46.9,clin-pmc7004213,clin-pmc12283353
 res:orcid:0000-0003-3605-9373,researcher,Wei Zhang,ml-compbio,Houston Methodist Research Institute,0000-0003-3605-9373,author,1,1,0,9,0,46.9,ml-pmc11221891,ml-pmc11520403
-inst_name:heart and vascular institute,institution,Heart and Vascular Institute,psych-behavior,,heart and vascular institute,institution,3,2,1,24,3,46.8,psyc-pmc5719789; psyc-pmc5837727,ml-pmc13518248
+inst_name:heart and vascular institute,institution,Heart and Vascular Institute,psych-behavior,,heart and vascular institute,institution,3,2,1,24,2,46.8,psyc-pmc5719789; psyc-pmc5837727,ml-pmc13518248
 inst_name:department of biochemistry and molecular biology university of georgia athens ga 30602,institution,"Department of Biochemistry and Molecular Biology, University of Georgia, Athens, GA 30602.",education-policy,,department of biochemistry and molecular biology university of georgia athens ga 30602,institution,1,1,0,13,0,46.8,educ-pmc9727612,educ-pmc11235118
 inst_name:university of north carolina,institution,University of North Carolina,psych-behavior,,university of north carolina,institution,18,9,9,146,0,46.6,appl-pmc4348538; appl-pmc6567873; clin-pmc12244068; clin-pmc6112627; nutr-pmc6029755; nutr-pmc8436395; psyc-pmc10545115; psyc-pmc5336143; psyc-pmc8149416,nutr-pmc5414044
 inst:03angcq70,institution,University of Birmingham,nutrition-epi,,03angcq70,institution,21,11,10,9,1,46.4,clin-pmc7181180; clin-pmc7527829; clin-pmc7581899; clin-pmc8586736; nutr-pmc7255715; nutr-pmc7259900; nutr-pmc7272159; nutr-pmc7616803; nutr-pmc7616807; nutr-pmc9621702; psyc-pmc13615244,prec-pmc6322352
 res:orcid:0000-0003-0186-2115,researcher,Hansruedi Mathys,alzheimers-neuro,Massachusetts Institute of Technology,0000-0003-0186-2115,author,3,2,1,5,0,46.3,alzh-pmc5656389; alzh-pmc6865822,alzh-pmc4530583
 res:orcid:0000-0001-7284-8754,researcher,Lorenzo Leggio,applied-econ,Brown University,0000-0001-7284-8754,author,3,2,1,5,0,46.3,appl-pmc12043080; clin-pmc5416708,clin-pmc7031261
 res:orcid:0000-0001-5710-4992,researcher,Marianthi-Anna Kioumourtzoglou,ml-compbio,University of Texas at Arlington,0000-0001-5710-4992,author,1,1,0,8,1,46.3,ml-pmc11424508,appl-pmc10102905
+res:orcid:0000-0001-8530-7228,researcher,Marinka Zitnik,ml-compbio,Harvard Medical School,0000-0001-8530-7228,author,1,1,0,8,1,46.3,ml-pmc11645266,ml-pmc7713130
 res:orcid:0000-0002-4678-0562,researcher,Alden L Gross,nutrition-epi,The Ohio State University Wexner Medical Center,0000-0002-4678-0562,author,1,1,0,8,0,46.3,nutr-pmc11098406,nutr-pmc11247695
 res:orcid:0000-0002-2389-8752,researcher,Changzheng Yuan,nutrition-epi,Fudan University,0000-0002-2389-8752,author,1,1,0,8,0,46.3,nutr-pmc13293927,nutr-pmc12856605
 res:orcid:0000-0002-4319-6520,researcher,Donald E Ingber,preclinical-bio,Wyss Institute for Biologically Inspired Engineering,0000-0002-4319-6520,author,1,1,0,8,0,46.3,prec-pmc8387338,prec-pmc6658209
 res:orcid:0000-0001-6418-4863,researcher,James F Thrasher,nutrition-epi,University of Nebraska Medical Center,0000-0001-6418-4863,author,1,1,0,8,0,46.3,nutr-pmc6730869,nutr-pmc12410270
 res:orcid:0000-0002-5989-9853,researcher,Keenan A Walker,nutrition-epi,Johns Hopkins University,0000-0002-5989-9853,author,1,1,0,8,0,46.3,nutr-pmc12263990,psyc-pmc6742958
 res:orcid:0000-0002-6274-0544,researcher,Lynn M Yee,nutrition-epi,University of Pittsburgh School of Medicine,0000-0002-6274-0544,author,1,1,0,8,0,46.3,nutr-pmc12946847,appl-pmc13344207
-res:orcid:0000-0001-8530-7228,researcher,Marinka Zitnik,ml-compbio,Broad Institute of MIT and Harvard,0000-0001-8530-7228,author,1,1,0,8,0,46.3,ml-pmc11645266,ml-pmc13472881
 res:orcid:0000-0003-4968-5795,researcher,Marla C Dubinsky,nutrition-epi,,0000-0003-4968-5795,author,1,1,0,8,0,46.3,nutr-pmc4714968,clin-pmc5331094
 res:orcid:0000-0002-6117-8764,researcher,Nima Aghaeepour,clinical-trials,Children's Hospital Los Angeles,0000-0002-6117-8764,author,1,1,0,8,0,46.3,clin-pmc13096771,prec-pmc5701281
 res:orcid:0000-0002-9504-1256,researcher,Rebecca F Gottesman,nutrition-epi,The Ohio State University Wexner Medical Center,0000-0002-9504-1256,author,1,1,0,8,0,46.3,nutr-pmc11098406,nutr-pmc11247695
@@ -446,13 +447,14 @@ inst_name:columbia university college of physicians and surgeons,institution,Col
 inst:005781934,institution,Baylor University,applied-econ,,005781934,institution,1,1,0,43,0,45.1,appl-pmc13764828,nutr-pmc9605265
 inst_name:university of maryland school of medicine,institution,University of Maryland School of Medicine,psych-behavior,,university of maryland school of medicine,institution,8,4,4,153,0,45.0,clin-pmc13375538; ml-pmc7759466; nutr-pmc13600112; psyc-pmc9017406,appl-pmc5562326
 inst_name:university of louisville school of medicine,institution,University of Louisville School of Medicine,clinical-trials,,university of louisville school of medicine,institution,3,2,1,13,0,45.0,clin-pmc11612811; clin-pmc12873659,clin-pmc7892395
-inst:04rswrd78,institution,Iowa State University,clinical-trials,,04rswrd78,institution,1,1,0,110,1,45.0,clin-pmc6322789,appl-pmc3696461
+inst:04rswrd78,institution,Iowa State University,clinical-trials,,04rswrd78,institution,1,1,0,110,0,45.0,clin-pmc6322789,huma-pmc6310427
 res:orcid:0000-0003-0033-920x,researcher,Sheryl L Rifas-Shiman,nutrition-epi,Harvard Medical School and Harvard Pilgrim Health Care Institute,0000-0003-0033-920x,author,6,3,3,9,0,44.8,appl-pmc6829981; clin-pmc13017498; nutr-pmc8755080,nutr-pmc7146403
 inst:004a2wv92,institution,National Institute of Dental and Craniofacial Research,applied-econ,,004a2wv92,institution,3,2,1,9,0,44.8,appl-pmc5940825; appl-pmc6435159,prec-pmc3674600
 inst_name:larner college of medicine,institution,Larner College of Medicine,nutrition-epi,,larner college of medicine,institution,1,1,0,15,0,44.8,nutr-pmc9462682,prec-pmc7543886
 res:orcid:0000-0003-2415-3098,researcher,Adesoji Oludotun Ademuyiwa,nutrition-epi,National Institute for Health and Care Research,0000-0003-2415-3098,author,6,4,2,0,0,44.7,clin-pmc8586736; nutr-pmc11872788; nutr-pmc8137309; nutr-pmc9621702,
 inst_name:icap at columbia university,institution,ICAP at Columbia University,applied-econ,,icap at columbia university,institution,3,2,1,8,0,44.7,appl-pmc5685437; nutr-pmc11460830,appl-pmc5675376
 res:name:richedwards_janet,researcher,Janet W Rich-Edwards,applied-econ,Brigham and Women's Hospital,name:richedwards_janet,author,1,1,0,6,1,44.7,appl-pmc5421751,nutr-pmc5506852
+res:orcid:0000-0001-6693-8390,researcher,Kexin Huang,ml-compbio,Harvard Medical School,0000-0001-6693-8390,author,1,1,0,6,1,44.7,ml-pmc11645266,ml-pmc7713130
 res:orcid:0000-0001-9013-4827,researcher,A Murat Eren,nutrition-epi,University of Chicago,0000-0001-9013-4827,author,1,1,0,6,0,44.7,nutr-pmc12084026,ml-pmc6792437
 res:orcid:0000-0002-6904-1017,researcher,Avi Ma'ayan,ml-compbio,Mount Sinai Center for Bioinformatics,0000-0002-6904-1017,author,1,1,0,6,0,44.7,ml-pmc11701526,ml-pmc6602523
 res:orcid:0000-0003-1653-2012,researcher,Bettzy Stephen,clinical-trials,The University of Texas MD Anderson Cancer Center,0000-0003-1653-2012,author,1,1,0,6,0,44.7,clin-pmc6751592,clin-pmc10417298
@@ -463,7 +465,6 @@ res:orcid:0000-0003-1167-1101,researcher,Evan S Dellon,nutrition-epi,University 
 res:orcid:0000-0002-9755-0003,researcher,Gokhan Bas,education-policy,,0000-0002-9755-0003,author,1,1,0,6,0,44.7,educ-ej1311520,huma-bas-2010-a6a3b4
 res:orcid:0000-0002-9063-9785,researcher,Joan Sabaté,nutrition-epi,School of Medicine,0000-0002-9063-9785,author,1,1,0,6,0,44.7,nutr-pmc6470727,nutr-pmc6398639
 res:orcid:0000-0002-3720-5830,researcher,Kelly R Evenson,applied-econ,Graduate School of Public Health and Health Policy,0000-0002-3720-5830,author,1,1,0,6,0,44.7,appl-pmc12217957,clin-pmc5741924
-res:orcid:0000-0001-6693-8390,researcher,Kexin Huang,ml-compbio,Broad Institute of MIT and Harvard,0000-0001-6693-8390,author,1,1,0,6,0,44.7,ml-pmc11645266,ml-pmc9893183
 res:orcid:0000-0003-1974-1637,researcher,Kimberly J Mitchell,applied-econ,University of New Hampshire,0000-0003-1974-1637,author,1,1,0,6,0,44.7,appl-pmc13198505,appl-pmc12003321
 res:name:greaney_mary,researcher,Mary L Greaney,psych-behavior,University of Rhode Island,name:greaney_mary,author,1,1,0,6,0,44.7,psyc-pmc7919204,nutr-pmc6281245
 res:orcid:0000-0002-6411-8353,researcher,Michael E. Roth,clinical-trials,University of California,0000-0002-6411-8353,author,1,1,0,6,0,44.7,clin-pmc5203703,clin-pmc5014629
@@ -505,6 +506,7 @@ res:orcid:0009-0000-3611-063x,researcher,Joshua T Cohen,psych-behavior,Universit
 res:name:kang_jae,researcher,Jae H Kang,nutrition-epi,Brigham and Women's Hospital and Harvard Medical School,name:kang_jae,author,1,1,0,5,1,43.7,nutr-pmc5424298,nutr-pmc13577011
 res:orcid:0000-0001-6270-4423,researcher,Katherine A Ornstein,applied-econ,Dana-Farber Cancer Institute,0000-0001-6270-4423,author,1,1,0,5,1,43.7,appl-pmc9633462,appl-pmc13653336
 res:orcid:0000-0001-6847-8762,researcher,Maricianah A Onono,clinical-trials,Massachusetts General Hospital,0000-0001-6847-8762,author,1,1,0,5,1,43.7,clin-pmc9172784,clin-pmc13760030
+res:orcid:0000-0002-6813-1934,researcher,Rachael Piltch-Loeb,psych-behavior,Institute for Implementation Science in Population Health,0000-0002-6813-1934,author,1,1,0,5,1,43.7,psyc-pmc13149022,nutr-pmc8116041
 res:orcid:0000-0002-0932-9844,researcher,Wolf E Mehling,psych-behavior,Northern California Institute for Research and Education,0000-0002-0932-9844,author,1,1,0,5,1,43.7,psyc-pmc11871828,huma-pmc3096919
 res:orcid:0000-0001-8389-6217,researcher,A James O'Malley,applied-econ,Geisel School of Medicine at Dartmouth,0000-0001-8389-6217,author,1,1,0,5,0,43.7,appl-pmc4713068,appl-pmc13134650
 res:name:critschristoph_alexander,researcher,Alexander Crits-Christoph,ml-compbio,Scripps Research Translational Institute,name:critschristoph_alexander,author,1,1,0,5,0,43.7,ml-pmc9348750,prec-pmc7845645
@@ -531,7 +533,6 @@ res:orcid:0000-0001-8029-1570,researcher,Marylene Cloitre,applied-econ,Baylor Me
 res:orcid:0000-0002-6091-4037,researcher,Matthew T Sutherland,psych-behavior,Florida International University,0000-0002-6091-4037,author,1,1,0,5,0,43.7,psyc-pmc13411140,educ-pmc6889284
 res:init:mcdaniel_ma,researcher,McDaniel MA,education-policy,"Center for Integrative Research on Cognition, Learning, and Education, Washington University in St. Louis, St. Louis, MO 63130.",init:mcdaniel_ma,author,1,1,0,5,0,43.7,educ-pmc9727612,educ-pmc6755221
 res:orcid:0000-0003-0371-6699,researcher,R Constance Wiener,nutrition-epi,West Virginia University,0000-0003-0371-6699,author,1,1,0,5,0,43.7,nutr-pmc9720355,nutr-pmc4745352
-res:orcid:0000-0002-6813-1934,researcher,Rachael Piltch-Loeb,psych-behavior,Institute for Implementation Science in Population Health,0000-0002-6813-1934,author,1,1,0,5,0,43.7,psyc-pmc13149022,nutr-pmc8116041
 res:orcid:0000-0003-2067-4291,researcher,Robert J H Miller,clinical-trials,Guy's and St Thomas' NHS Foundation Trust,0000-0003-2067-4291,author,1,1,0,5,0,43.7,clin-pmc7607300,ml-pmc11906890
 res:orcid:0000-0001-6697-907x,researcher,Ron D Hays,applied-econ,RAND Corporation,0000-0001-6697-907x,author,1,1,0,5,0,43.7,appl-pmc9434322,psyc-pmc5934936
 res:name:chapman_sandra,researcher,Sandra Bond Chapman,clinical-trials,The University of Texas at Dallas Dallas,name:chapman_sandra,author,1,1,0,5,0,43.7,clin-pmc4939293,clin-pmc6473050
@@ -559,7 +560,6 @@ inst:03rp50x72,institution,University of the Witwatersrand,clinical-trials,,03rp
 inst:03mtd9a03,institution,Stanford School of Medicine,clinical-trials,,03mtd9a03,institution,11,5,6,58,3,42.6,appl-pmc6370741; clin-pmc13096771; clin-pmc4015721; clin-pmc4699702; nutr-pmc5558259,prec-pmc7612213
 inst_name:texas state university,institution,Texas State University,psych-behavior,,texas state university,institution,3,2,1,34,0,42.6,nutr-pmc13074639; psyc-pmc9017902,nutr-pmc12181802
 res:orcid:0000-0001-6193-2221,researcher,Amy J Pickering,applied-econ,University of California,0000-0001-6193-2221,author,1,1,0,4,1,42.6,appl-pmc11993627,clin-pmc5809717
-res:orcid:0000-0001-6668-8862,researcher,Mary Ann Pentz,applied-econ,University of Southern California,0000-0001-6668-8862,author,1,1,0,4,1,42.6,appl-pmc12356382,appl-pmc3696461
 res:orcid:0000-0003-4691-7802,researcher,Abram L Wagner,psych-behavior,University of Michigan,0000-0003-4691-7802,author,1,1,0,4,0,42.6,psyc-pmc6292563,nutr-pmc8236639
 res:orcid:0000-0002-0461-6174,researcher,Albert Jang,nutrition-epi,Baylor College of Medicine,0000-0002-0461-6174,author,1,1,0,4,0,42.6,nutr-pmc10096519,nutr-pmc6470629
 res:orcid:0000-0002-5367-9841,researcher,Alistair J McGuire,clinical-trials,MRC Clinical Trials Unit at UCL,0000-0002-5367-9841,author,1,1,0,4,0,42.6,clin-pmc8192829,nutr-pmc9634455
@@ -629,6 +629,7 @@ res:orcid:0000-0001-6711-6719,researcher,Louis-Félix Nothias,ml-compbio,Univers
 res:orcid:0000-0002-3028-4900,researcher,Ludovic Trinquart,nutrition-epi,and Blood Institute's and Boston University's Framingham Heart Study,0000-0002-3028-4900,author,1,1,0,4,0,42.6,nutr-pmc7418071,nutr-pmc11019491
 res:orcid:0000-0002-3786-7447,researcher,Malykh S,education-policy,"Department of Psychology, Lomonosov Moscow State University, 125009 Moscow, Russia.",0000-0002-3786-7447,author,1,1,0,4,0,42.6,educ-pmc7602962,educ-pmc6906201
 res:orcid:0000-0002-3462-006x,researcher,Mark D'Esposito,clinical-trials,The University of Texas at Dallas Dallas,0000-0002-3462-006x,author,1,1,0,4,0,42.6,clin-pmc4939293,psyc-pmc5668346
+res:orcid:0000-0001-6668-8862,researcher,Mary Ann Pentz,applied-econ,Arizona State University,0000-0001-6668-8862,author,1,1,0,4,0,42.6,appl-pmc12356382,appl-pmc3696461
 res:orcid:0000-0003-3594-4944,researcher,Megan E Patrick,applied-econ,Institute for Social Research,0000-0003-3594-4944,author,1,1,0,4,0,42.6,appl-pmc4881872,appl-pmc8924032
 res:orcid:0000-0003-1916-5043,researcher,Megan Thomas Hebdon,applied-econ,Keck School of Medicine of USC,0000-0003-1916-5043,author,1,1,0,4,0,42.6,appl-pmc13588142,psyc-pmc13717342
 res:orcid:0000-0002-0374-3753,researcher,Mykhaylo Usyk,nutrition-epi,Albert Einstein College of Medicine,0000-0002-0374-3753,author,1,1,0,4,0,42.6,nutr-pmc8752746,nutr-pmc6824043
@@ -694,6 +695,7 @@ inst_name:department of ecology and evolutionary biology university of colorado 
 res:orcid:0000-0002-7248-6551,researcher,Antonis Rokas,ml-compbio,Vanderbilt University,0000-0002-7248-6551,author,6,3,3,4,0,41.7,ml-pmc13012505; ml-pmc6528967; ml-pmc6701816,ml-pmc5560076
 inst_name:harvard pilgrim health care institute,institution,Harvard Pilgrim Health Care Institute,applied-econ,,harvard pilgrim health care institute,institution,1,1,0,6,1,41.7,appl-pmc12718571,psyc-pmc13496213
 inst:013czdx64,institution,University Hospital Heidelberg,clinical-trials,,013czdx64,institution,1,1,0,5,2,41.5,clin-pmc9671803,appl-pmc6277197
+inst_name:endocrinology and metabolism institute,institution,Endocrinology and Metabolism Institute,ml-compbio,,endocrinology and metabolism institute,institution,1,1,0,5,0,41.5,ml-pmc11478862,clin-pmc11271387
 inst_name:institute of cognitive science,institution,Institute of Cognitive Science,clinical-trials,,institute of cognitive science,institution,7,4,3,5,0,41.4,clin-pmc11458467; clin-pmc12941097; clin-pmc13406359; psyc-pmc8571303,psyc-pmc5316889
 inst:02jz4aj89,institution,Maastricht University,nutrition-epi,,02jz4aj89,institution,6,3,3,11,2,41.3,nutr-pmc2707010; nutr-pmc2714672; psyc-pmc7343392,prec-pmc6322352
 inst_name:biology department western washington university bellingham wa 98225,institution,"Biology Department, Western Washington University, Bellingham, WA 98225.",education-policy,,biology department western washington university bellingham wa 98225,institution,1,1,0,4,0,41.3,educ-pmc4803092,educ-pmc9250375
@@ -705,7 +707,8 @@ inst_name:texas a m college of medicine,institution,Texas A&M College of Medicin
 inst_name:the salk institute for biological studies,institution,The Salk Institute for Biological Studies,applied-econ,,the salk institute for biological studies,institution,1,1,0,33,0,41.3,appl-pmc5358512,ml-pmc8494640
 inst:03k1gpj17,institution,Colorado State University,clinical-trials,,03k1gpj17,institution,9,4,5,138,1,41.2,clin-pmc11944429; clin-pmc6459982; clin-pmc6471193; psyc-pmc8571303,appl-pmc10102905
 inst:0253jyq40,institution,MIT Media Lab,alzheimers-neuro,,0253jyq40,institution,3,2,1,3,1,41.2,alzh-pmc5656389; psyc-pmc12798574,alzh-pmc6774262
-inst:01w0d5g70,institution,University of Missouri-Kansas City,psych-behavior,,01w0d5g70,institution,1,1,0,25,1,41.2,psyc-pmc8237720,appl-pmc3419820
+inst_name:lerner research institute,institution,Lerner Research Institute,ml-compbio,,lerner research institute,institution,1,1,0,25,0,41.2,ml-pmc11478862,prec-pmc5679732
+inst_name:the johns hopkins university,institution,The Johns Hopkins University,applied-econ,,the johns hopkins university,institution,1,1,0,22,0,41.2,appl-pmc9250203,ml-pmc10129313
 inst_name:duke university school of medicine,institution,Duke University School of Medicine,nutrition-epi,,duke university school of medicine,institution,9,4,5,188,0,41.1,ml-pmc9278031; nutr-pmc12550829; nutr-pmc6287825; psyc-pmc5116348,nutr-pmc5784884
 res:orcid:0000-0001-6003-0488,researcher,Annabelle C. Singer,alzheimers-neuro,MIT Media Lab,0000-0001-6003-0488,author,1,1,0,3,1,41.1,alzh-pmc5656389,alzh-pmc6774262
 res:orcid:0000-0003-1914-2693,researcher,Charles DeCarli,ml-compbio,University of California Davis,0000-0003-1914-2693,author,1,1,0,3,1,41.1,ml-pmc6520374,nutr-pmc9005347
@@ -748,6 +751,7 @@ res:orcid:0000-0002-3553-6097,researcher,Cimpian A,education-policy,"Centre de R
 res:orcid:0000-0002-8641-9499,researcher,Coley JD,education-policy,"Department of Biology, San Francisco State University, San Francisco, CA 94132.",0000-0002-8641-9499,author,1,1,0,3,0,41.1,educ-pmc4353083,educ-pmc3433289
 res:orcid:0000-0001-7862-7928,researcher,Corrina Moucheraud,nutrition-epi,,0000-0001-7862-7928,author,1,1,0,3,0,41.1,nutr-pmc7159295,psyc-pmc13693870
 res:orcid:0000-0002-6781-3079,researcher,Daisy A Hoagland,preclinical-bio,Wyss Institute for Biologically Inspired Engineering,0000-0002-6781-3079,author,1,1,0,3,0,41.1,prec-pmc8387338,prec-pmc7584921
+res:orcid:0000-0003-0553-3220,researcher,Daniel M Rotroff,ml-compbio,Cleveland State University,0000-0003-0553-3220,author,1,1,0,3,0,41.1,ml-pmc11478862,clin-pmc5048196
 res:name:gishoma_darius,researcher,Darius Gishoma,nutrition-epi,University of Michigan,name:gishoma_darius,author,1,1,0,3,0,41.1,nutr-pmc12810831,appl-pmc13838239
 res:name:larwin_david,researcher,David A. Larwin,education-policy,Kent State University at Salem,name:larwin_david,author,1,1,0,3,0,41.1,educ-ej918907,educ-ej1016535
 res:orcid:0000-0001-5634-592x,researcher,David Carroll,applied-econ,USA. pickering@berkeley.edu,0000-0001-5634-592x,author,1,1,0,3,0,41.1,appl-pmc11993627,educ-ej1094150
@@ -762,6 +766,7 @@ res:orcid:0000-0002-8792-8877,researcher,Edward E Walsh,clinical-trials,Pfizer I
 res:orcid:0000-0002-2432-5577,researcher,Edward R Watkins,clinical-trials,,0000-0002-2432-5577,author,1,1,0,3,0,41.1,clin-pmc5007415,psyc-pmc12740834
 res:orcid:0000-0002-4249-6169,researcher,Elisabeth F.P. Peterse,applied-econ,Institute for Technology Assessment,0000-0002-4249-6169,author,1,1,0,3,0,41.1,appl-pmc7850547,appl-pmc6033623
 res:orcid:0000-0003-0702-6169,researcher,Ellen Peters,applied-econ,University of Oregon,0000-0003-0702-6169,author,1,1,0,3,0,41.1,appl-pmc11996998,clin-pmc4684406
+res:name:zabor_emily,researcher,Emily C Zabor,ml-compbio,Cleveland State University,name:zabor_emily,author,1,1,0,3,0,41.1,ml-pmc11478862,nutr-pmc5965845
 res:orcid:0000-0002-9360-8917,researcher,Emily M Briceño,nutrition-epi,The Ohio State University Wexner Medical Center,0000-0002-9360-8917,author,1,1,0,3,0,41.1,nutr-pmc11098406,psyc-pmc10637129
 res:orcid:0000-0002-0426-0163,researcher,England BJ,education-policy,"Department of Biology, Maryville College, Maryville, TN, United States of America.",0000-0002-0426-0163,author,1,1,0,3,0,41.1,educ-pmc5542638,educ-pmc6755222
 res:orcid:0000-0003-2203-0369,researcher,Enying Gong,psych-behavior,Duke Global Health Institute,0000-0003-2203-0369,author,1,1,0,3,0,41.1,psyc-pmc8168868,clin-pmc8115798
@@ -895,7 +900,7 @@ inst_name:northern california institute for research and education,institution,N
 inst_name:rady children s hospital,institution,Rady Children's Hospital,clinical-trials,,rady children s hospital,institution,1,1,0,8,0,40.6,clin-pmc13291011,ml-pmc9325884
 inst_name:unc school of medicine,institution,UNC School of Medicine,clinical-trials,,unc school of medicine,institution,1,1,0,8,0,40.6,clin-pmc4921029,psyc-pmc10348473
 inst_name:university of maryland medical center,institution,University of Maryland Medical Center,psych-behavior,,university of maryland medical center,institution,1,1,0,8,0,40.6,psyc-pmc9017406,clin-pmc5466764
-inst:02dgjyy92,institution,University of Miami,clinical-trials,,02dgjyy92,institution,16,7,9,134,2,40.5,appl-pmc5940825; clin-pmc13726918; clin-pmc7181188; ml-pmc13785697; nutr-pmc9612849; psyc-pmc12293144; psyc-pmc13198481,nutr-pmc9005347
+inst:02dgjyy92,institution,University of Miami,clinical-trials,,02dgjyy92,institution,16,7,9,134,1,40.5,appl-pmc5940825; clin-pmc13726918; clin-pmc7181188; ml-pmc13785697; nutr-pmc9612849; psyc-pmc12293144; psyc-pmc13198481,nutr-pmc9005347
 inst_name:institute for policy research,institution,Institute for Policy Research,psych-behavior,,institute for policy research,institution,1,1,0,7,0,40.5,psyc-pmc6340431,appl-pmc8245885
 inst:011dvr318,institution,Spaulding Rehabilitation Hospital,psych-behavior,,011dvr318,institution,1,1,0,7,0,40.5,psyc-pmc6102237,psyc-pmc8390784
 inst:02jx3x895,institution,University College London,nutrition-epi,,02jx3x895,institution,54,23,31,84,4,40.4,appl-pmc10155963; clin-pmc5406617; clin-pmc6429626; clin-pmc7581899; clin-pmc7616389; clin-pmc7619345; clin-pmc7661838; clin-pmc8192829; clin-pmc8546216; clin-pmc8811484; clin-pmc9631239; clin-pmc9779781; educ-pmc5308453; nutr-pmc11750427; nutr-pmc7155742; nutr-pmc7255715; nutr-pmc7392084; nutr-pmc7616803; nutr-pmc7616807; nutr-pmc8346241; nutr-pmc8989396; nutr-pmc9533900; psyc-pmc12315393,prec-pmc6322352
@@ -983,7 +988,6 @@ res:orcid:0000-0002-5368-0201,researcher,Alegre F,education-policy,"Department o
 res:orcid:0000-0003-2801-7456,researcher,Alexander T Pearson,ml-compbio,Geisinger Cancer Institute,0000-0003-2801-7456,author,1,1,0,2,0,39.3,ml-pmc11567005,ml-pmc8292530
 res:name:skinner_alexandra,researcher,Alexandra Skinner,applied-econ,Brown University,name:skinner_alexandra,author,1,1,0,2,0,39.3,appl-pmc9859742,appl-pmc11812863
 res:orcid:0000-0002-2806-7819,researcher,Alexey I Nesvizhskii,nutrition-health,Howard Hughes Medical Institute,0000-0002-2806-7819,author,1,1,0,2,0,39.3,prec-pmc8770127,ml-pmc10338508
-res:orcid:0000-0002-4986-4753,researcher,Ali Azarbarzin,psych-behavior,Brigham and Women's Hospital,0000-0002-4986-4753,author,1,1,0,2,0,39.3,psyc-pmc13315775,clin-pmc12920140
 res:orcid:0000-0001-5879-9730,researcher,Alison Gemmill,nutrition-epi,,0000-0001-5879-9730,author,1,1,0,2,0,39.3,nutr-pmc5515236,appl-pmc5932773
 res:orcid:0009-0001-6265-7716,researcher,Aliyah Davis,clinical-trials,Children's Hospital Los Angeles,0009-0001-6265-7716,author,1,1,0,2,0,39.3,clin-pmc13096771,clin-pmc11646453
 res:orcid:0000-0002-8609-0005,researcher,Allison G Harvey,psych-behavior,The Hong Kong Polytechnic University,0000-0002-8609-0005,author,1,1,0,2,0,39.3,psyc-pmc13079222,psyc-pmc13578738
@@ -1024,6 +1028,7 @@ res:orcid:0000-0003-2811-0095,researcher,Caroline J Smith,psych-behavior,Boston 
 res:name:carter_nathan,researcher,Carter NT,education-policy,"Department of Biochemistry & Molecular Biology, University of Georgia, Athens, GA 30602.",name:carter_nathan,author,1,1,0,2,0,39.3,educ-pmc10756031,educ-pmc11235118
 res:orcid:0000-0003-1817-6656,researcher,Chenchen Wang,clinical-trials,Tufts Medical Center,0000-0003-1817-6656,author,1,1,0,2,0,39.3,clin-pmc4570513,clin-pmc5861462
 inst:00z3yke57,institution,Chinese Academy of Engineering,nutrition-epi,,00z3yke57,institution,1,1,0,2,0,39.3,nutr-pmc7972311,nutr-pmc7159085
+res:name:felton_chris,researcher,Chris Felton,psych-behavior,Institute for Quantitative Social Science,name:felton_chris,author,1,1,0,2,0,39.3,psyc-pmc12823676,psyc-pmc13227717
 res:orcid:0000-0003-2333-9309,researcher,Christina A. Roberto,applied-econ,The University of Texas at Austin Dell Medical School,0000-0003-2333-9309,author,1,1,0,2,0,39.3,appl-pmc6829981,psyc-pmc13499159
 res:orcid:0000-0002-3169-3626,researcher,Christine Rini,nutrition-epi,Robert H. Lurie Comprehensive Cancer Center of Northwestern University,0000-0002-3169-3626,author,1,1,0,2,0,39.3,nutr-pmc11808288,clin-pmc13358805
 res:orcid:0000-0003-2168-0802,researcher,Christopher B Rodell,ml-compbio,University of British Columbia,0000-0003-2168-0802,author,1,1,0,2,0,39.3,byop-pmc9910268,prec-pmc6192054
@@ -1036,6 +1041,7 @@ res:orcid:0000-0002-9354-2276,researcher,Connor Weidle,preclinical-bio,Howard Hu
 res:orcid:0000-0003-3024-3727,researcher,Crist Khachikian,education-policy,"California State University, Northridge",0000-0003-3024-3727,author,1,1,0,2,0,39.3,educ-pmc8734380,educ-pmc12124812
 res:orcid:0000-0002-8294-1239,researcher,Crystal Yuri Oh,preclinical-bio,Wyss Institute for Biologically Inspired Engineering,0000-0002-8294-1239,author,1,1,0,2,0,39.3,prec-pmc8387338,prec-pmc8993817
 res:orcid:0000-0002-7092-9566,researcher,Cyrus S H Ho,psych-behavior,Bloomberg School of Public Health,0000-0002-7092-9566,author,1,1,0,2,0,39.3,psyc-pmc6603743,psyc-pmc6571985
+res:name:kitzman_dalane,researcher,Dalane W Kitzman,nutrition-epi,University of Missouri-Kansas City,name:kitzman_dalane,author,1,1,0,2,0,39.3,nutr-pmc8604725,clin-pmc10504076
 res:orcid:0000-0002-1665-9323,researcher,Daniel E Neafsey,clinical-trials,Mahidol University,0000-0002-1665-9323,author,1,1,0,2,0,39.3,clin-pmc6898227,appl-pmc7704048
 res:orcid:0000-0002-5313-7284,researcher,Daniel J McDonough,clinical-trials,University of Tennessee at Knoxville,0000-0002-5313-7284,author,1,1,0,2,0,39.3,clin-pmc12750068,clin-pmc8487769
 res:orcid:0000-0002-5352-7338,researcher,Daniel M Parker,nutrition-epi,,0000-0002-5352-7338,author,1,1,0,2,0,39.3,nutr-pmc5946089,appl-pmc10370688
@@ -1234,6 +1240,7 @@ res:orcid:0000-0002-1106-2923,researcher,Ran Tao,psych-behavior,Johns Hopkins Un
 res:orcid:0000-0002-9249-8744,researcher,Ravi D Mill,ml-compbio,Rutgers University,0000-0002-9249-8744,author,1,1,0,2,0,39.3,ml-pmc12461088,psyc-pmc5715061
 res:name:lundgren_rebecka,researcher,Rebecka Inga Lundgren,applied-econ,Patient-Centered Outcomes Research Institute,name:lundgren_rebecka,author,1,1,0,2,0,39.3,appl-pmc8988370,appl-pmc5602091
 inst_name:research institute of child development and education university of amsterdam amsterdam the netherlands,institution,"Research Institute of Child Development and Education, University of Amsterdam, Amsterdam, The Netherlands.",education-policy,,research institute of child development and education university of amsterdam amsterdam the netherlands,institution,1,1,0,2,0,39.3,educ-pmc11914343,educ-pmc5962053
+res:orcid:0000-0002-2598-4427,researcher,Richard L Skolasky,applied-econ,The Johns Hopkins University,0000-0002-2598-4427,author,1,1,0,2,0,39.3,appl-pmc9250203,clin-pmc12161378
 res:orcid:0000-0003-4687-1381,researcher,Richard T. Lee,nutrition-epi,Johns Hopkins University,0000-0003-4687-1381,author,1,1,0,2,0,39.3,nutr-pmc12263990,appl-pmc13724564
 res:orcid:0009-0005-5619-3715,researcher,Robert A Bell,nutrition-epi,University of California,0009-0005-5619-3715,author,1,1,0,2,0,39.3,nutr-pmc9574308,alzh-pmc3314449
 res:orcid:0000-0003-4672-4613,researcher,Robert D Vining,applied-econ,RAND Corporation,0000-0003-4672-4613,author,1,1,0,2,0,39.3,appl-pmc9434322,clin-pmc13088719
@@ -1272,6 +1279,7 @@ res:name:chrisphonte_stephanie,researcher,Stephanie Chrisphonte,psych-behavior,U
 res:orcid:0000-0002-0028-2277,researcher,Steven A Cohen,psych-behavior,University of Rhode Island,0000-0002-0028-2277,author,1,1,0,2,0,39.3,psyc-pmc7919204,nutr-pmc6281245
 res:orcid:0000-0002-9338-0844,researcher,Steven J Davis,applied-econ,Tsinghua University,0000-0002-9338-0844,author,1,1,0,2,0,39.3,appl-pmc6697221,appl-pmc5951843
 res:orcid:0000-0003-0867-327x,researcher,Supriya Gupta Mohile,clinical-trials,University of Rochester Medical Center,0000-0003-0867-327x,author,1,1,0,2,0,39.3,clin-pmc13157340,clin-pmc6865234
+res:name:nayar_suresh,researcher,Suresh K Nayar,applied-econ,The Johns Hopkins University,name:nayar_suresh,author,1,1,0,2,0,39.3,appl-pmc9250203,nutr-pmc7683194
 res:orcid:0000-0002-7840-1352,researcher,Susan M. Sereika,psych-behavior,The Ohio State University,0000-0002-7840-1352,author,1,1,0,2,0,39.3,psyc-pmc13615244,psyc-pmc13673247
 res:orcid:0000-0002-9182-304x,researcher,Sushama Kattinakere Sreedhara,clinical-trials,Harvard Medical School,0000-0002-9182-304x,author,1,1,0,2,0,39.3,clin-pmc12823426,ml-pmc9430007
 res:name:waikar_sushrut,researcher,Sushrut S Waikar,nutrition-epi,Harvard Medical School,name:waikar_sushrut,author,1,1,0,2,0,39.3,nutr-pmc6440018,clin-pmc12312518
@@ -1861,6 +1869,7 @@ res:name:yun_jina,researcher,Jina Yun,ml-compbio,California Institute of Technol
 res:orcid:0000-0001-6354-4003,researcher,Jinal N. Bhiman,nutrition-epi,National Institute for Communicable Diseases,0000-0001-6354-4003,author,1,1,0,1,0,36.8,nutr-pmc8769664,appl-pmc8920516
 res:name:chen_jinbo,researcher,Jinbo Chen,applied-econ,Dana-Farber Cancer Institute/Massachusetts General Hospital,name:chen_jinbo,author,1,1,0,1,0,36.8,appl-pmc9140236,appl-pmc13317956
 res:name:cai_jingjing,researcher,Jingjing Cai,nutrition-epi,The University of Sydney,name:cai_jingjing,author,1,1,0,1,0,36.8,nutr-pmc10198034,ml-pmc7832609
+res:editor:jinjiao wang,researcher,Jinjiao Wang,psych-behavior,Rush University Medical Center,editor:jinjiao wang,editor,1,1,0,1,0,36.8,psyc-pmc13293599,nutr-pmc13271590
 res:orcid:0000-0001-5942-1465,researcher,Jinxia Wan,applied-econ,Chan Zuckerberg Biohub San Francisco,0000-0001-5942-1465,author,1,1,0,1,0,36.8,appl-pmc9789380,psyc-pmc8544647
 res:name:chen_jiquan,researcher,Jiquan Chen,ml-compbio,,name:chen_jiquan,author,1,1,0,1,0,36.8,byop-pmc9249918,appl-pmc11452026
 res:orcid:0000-0002-6546-3685,researcher,Jo C Dumville,clinical-trials,Hull York Medical School,0000-0002-6546-3685,author,1,1,0,1,0,36.8,clin-pmc12062190,clin-pmc9040710
@@ -1875,6 +1884,7 @@ res:orcid:0000-0003-2129-8486,researcher,John E Schulenberg,applied-econ,Institu
 res:orcid:0000-0003-4836-0518,researcher,John Erol Evangelista,ml-compbio,Mount Sinai Center for Bioinformatics,0000-0003-4836-0518,author,1,1,0,1,0,36.8,ml-pmc11701526,ml-pmc9252724
 res:name:harding_john,researcher,John Harding,clinical-trials,,name:harding_john,author,1,1,0,1,0,36.8,clin-pmc6620599,appl-pmc12165413
 res:orcid:0000-0002-3125-7613,researcher,John Paul Crown,clinical-trials,University of Hull,0000-0002-3125-7613,author,1,1,0,1,0,36.8,clin-pmc11023015,clin-pmc4924326
+res:orcid:0009-0002-0202-5503,researcher,Jonah N Rubin,psych-behavior,Rush University Medical Center,0009-0002-0202-5503,author,1,1,0,1,0,36.8,psyc-pmc13293599,appl-pmc5570509
 res:orcid:0000-0002-0943-7407,researcher,Jonathan A Nowak,nutrition-epi,Brigham and Women's Hospital and Harvard Medical School,0000-0002-0943-7407,author,1,1,0,1,0,36.8,nutr-pmc8098931,ml-pmc11849983
 res:orcid:0000-0001-5845-1048,researcher,Jonathan Arnold,ml-compbio,University of Georgia,0000-0001-5845-1048,author,1,1,0,1,0,36.8,ml-pmc11661626,educ-pmc10228262
 res:orcid:0000-0002-5355-0765,researcher,Jonathan Chevrier,nutrition-epi,School of Public Health,0000-0002-5355-0765,author,1,1,0,1,0,36.8,nutr-pmc6071803,nutr-pmc5744723
@@ -1941,6 +1951,7 @@ res:orcid:0000-0003-3032-2054,researcher,Kylie Meyer,applied-econ,Keck School of
 res:name:reeves_kylie,researcher,Kylie Reeves,psych-behavior,Samuel Oschin Comprehensive Cancer Institute,name:reeves_kylie,author,1,1,0,1,0,36.8,psyc-pmc13796196,educ-pmc13523765
 inst:01vbmek33,institution,Kyung Hee University Medical Center,applied-econ,,01vbmek33,institution,1,1,0,1,0,36.8,appl-pmc11040462,nutr-pmc13676973
 res:name:abdullah_laila,researcher,Laila Abdullah,nutrition-epi,Roskamp Institute,name:abdullah_laila,author,1,1,0,1,0,36.8,nutr-pmc5391242,clin-pmc12873323
+res:orcid:0000-0002-8041-6377,researcher,Lara E Jehi,nutrition-epi,Neurological Institute,0000-0002-8041-6377,author,1,1,0,1,0,36.8,nutr-pmc7418996,appl-pmc8832352
 res:orcid:0000-0002-7460-4670,researcher,Lara Fairall,nutrition-epi,National Institute for Communicable Diseases,0000-0002-7460-4670,author,1,1,0,1,0,36.8,nutr-pmc8930006,nutr-pmc9259009
 res:name:mason_larry,researcher,Larry Mason,clinical-trials,School of Public Health,name:mason_larry,author,1,1,0,1,0,36.8,clin-pmc13606192,appl-pmc13376471
 res:orcid:0000-0002-3332-2300,researcher,Latesha Elopre,psych-behavior,University of Alabama,0000-0002-3332-2300,author,1,1,0,1,0,36.8,psyc-pmc12513650,clin-pmc12491899
@@ -1998,6 +2009,7 @@ res:orcid:0000-0001-8559-6525,researcher,Maciej Trzaskowski,psych-behavior,Insti
 res:orcid:0000-0003-2516-9438,researcher,Madhvi Menon,alzheimers-neuro,Massachusetts Institute of Technology,0000-0003-2516-9438,author,1,1,0,1,0,36.8,alzh-pmc6865822,prec-pmc6814749
 res:orcid:0000-0002-4383-553x,researcher,Madison M. Kindred,clinical-trials,Augusta University,0000-0002-4383-553x,author,1,1,0,1,0,36.8,clin-pmc13676487,psyc-pmc13613989
 res:orcid:0000-0002-1265-4947,researcher,Maira Sohail,psych-behavior,University of Alabama,0000-0002-1265-4947,author,1,1,0,1,0,36.8,psyc-pmc12513650,clin-pmc12491899
+res:name:marrache_majd,researcher,Majd Marrache,applied-econ,The Johns Hopkins University,name:marrache_majd,author,1,1,0,1,0,36.8,appl-pmc9250203,nutr-pmc7683194
 res:orcid:0000-0003-3443-3886,researcher,Maka Tsulukidze,nutrition-epi,Charlotte Lozier Institute,0000-0003-3443-3886,author,1,1,0,1,0,36.8,nutr-pmc10278648,psyc-pmc13252765
 res:orcid:0000-0002-3961-9009,researcher,Mamoru Takada,education-policy,"Department of Biomedical, Metabolic and Neural Sciences, University of Modena and Reggio Emilia, Modena, Italy.",0000-0002-3961-9009,author,1,1,0,1,0,36.8,educ-pmc11957728,prec-pmc12122001
 res:orcid:0000-0002-4373-3293,researcher,Manpreet K. Singh,psych-behavior,University of Michigan,0000-0002-4373-3293,author,1,1,0,1,0,36.8,psyc-pmc12563936,clin-pmc13720184
@@ -2509,6 +2521,7 @@ inst_name:institute for neurodegenerative diseases,institution,Institute for Neu
 inst_name:university of melbourne,institution,University of Melbourne,nutrition-epi,,university of melbourne,institution,1,1,0,11,0,35.8,nutr-pmc6853169,prec-pmc6930849
 inst:017zqws13,institution,University of Minnesota,nutrition-epi,,017zqws13,institution,21,8,13,373,3,35.7,clin-pmc12988192; clin-pmc6198358; nutr-pmc12873555; nutr-pmc13653217; nutr-pmc7423296; psyc-pmc12905459; psyc-pmc5336143; psyc-pmc9017902,prec-pmc6322352
 inst_name:biointerfaces institute,institution,Biointerfaces Institute,ml-compbio,,biointerfaces institute,institution,1,1,0,9,0,35.7,ml-pmc9249733,prec-pmc5374005
+inst:002tx1f22,institution,Cleveland State University,ml-compbio,,002tx1f22,institution,1,1,0,9,0,35.7,ml-pmc11478862,nutr-pmc3086762
 inst_name:collaborative innovation center of assessment toward basic education quality beijing normal university beijing china,institution,"Collaborative Innovation Center of Assessment toward Basic Education Quality, Beijing Normal University, Beijing, China.",education-policy,,collaborative innovation center of assessment toward basic education quality beijing normal university beijing china,institution,1,1,0,9,0,35.7,educ-pmc6367908,educ-pmc4919906
 inst_name:geisinger health system,institution,Geisinger Health System,clinical-trials,,geisinger health system,institution,1,1,0,9,0,35.7,clin-pmc5811977,ml-pmc8505441
 inst_name:the city university of new york,institution,The City University of New York,psych-behavior,,the city university of new york,institution,1,1,0,9,0,35.7,psyc-pmc13149022,ml-pmc7906476
@@ -2532,6 +2545,7 @@ inst_name:school of sports training chengdu sport university chengdu sichuan chi
 inst_name:sidney kimmel medical college at thomas jefferson university,institution,Sidney Kimmel Medical College at Thomas Jefferson University,nutrition-epi,,sidney kimmel medical college at thomas jefferson university,institution,1,1,0,6,0,35.4,nutr-pmc6110194,clin-pmc6417853
 inst_name:university of pennsylvania school of medicine,institution,University of Pennsylvania School of Medicine,clinical-trials,,university of pennsylvania school of medicine,institution,1,1,0,6,0,35.4,clin-pmc5588692,prec-pmc6902522
 inst_name:university of pittsburgh medical center upmc,institution,University of Pittsburgh Medical Center (UPMC),nutrition-epi,,university of pittsburgh medical center upmc,institution,1,1,0,6,0,35.4,nutr-pmc13242072,prec-pmc6635373
+res:orcid:0000-0002-6112-0239,researcher,Tyler J VanderWeele,applied-econ,Harvard Medical School,0000-0002-6112-0239,author,5,2,3,20,0,35.3,appl-pmc8546498; psyc-pmc12823676,nutr-pmc7590147
 inst:05vt9qd57,institution,Rutgers University,applied-econ,,05vt9qd57,institution,8,3,5,149,0,35.2,appl-pmc13198505; educ-pmc12770468; ml-pmc12461088,appl-pmc5595303
 res:orcid:0000-0001-7827-8449,researcher,Bach Xuan Tran,psych-behavior,Bloomberg School of Public Health,0000-0001-7827-8449,author,4,2,2,3,0,35.2,psyc-pmc6463262; psyc-pmc6603743,psyc-pmc6571985
 inst:013q1eq08,institution,Fudan University,nutrition-epi,,013q1eq08,institution,4,2,2,21,0,35.2,ml-pmc7993749; nutr-pmc13293927,appl-pmc6940394
@@ -2588,6 +2602,7 @@ inst:051kc1939,institution,Herbert Irving Comprehensive Cancer Center,clinical-t
 inst:0495fxg12,institution,Institut Pasteur,education-policy,,0495fxg12,institution,1,1,0,3,0,34.7,educ-pmc13532971,appl-pmc7303014
 inst_name:mcwilliams school of biomedical informatics,institution,McWilliams School of Biomedical Informatics,ml-compbio,,mcwilliams school of biomedical informatics,institution,1,1,0,3,0,34.7,ml-pmc11339492,ml-pmc13612481
 inst_name:nyu langone medical center,institution,NYU Langone Medical Center,clinical-trials,,nyu langone medical center,institution,1,1,0,3,0,34.7,clin-pmc5367551,clin-pmc4701439
+inst_name:respiratory institute,institution,Respiratory Institute,nutrition-epi,,respiratory institute,institution,1,1,0,3,0,34.7,nutr-pmc7418996,nutr-pmc6603088
 inst_name:school of psychology jiangxi normal university nanchang china,institution,"School of Psychology, Jiangxi Normal University, Nanchang, China.",education-policy,,school of psychology jiangxi normal university nanchang china,institution,1,1,0,3,0,34.7,educ-pmc7505734,educ-pmc6365890
 inst_name:shenzhen university of advanced technology,institution,Shenzhen University of Advanced Technology,applied-econ,,shenzhen university of advanced technology,institution,1,1,0,3,0,34.7,appl-pmc13547371,ml-pmc12455800
 inst:012zs8222,institution,"University at Albany, State University of New York",education-policy,,012zs8222,institution,1,1,0,3,0,34.7,educ-pmc13532971,nutr-pmc13320848
@@ -2601,6 +2616,7 @@ inst:043pwc612,institution,Universidade do Porto,ml-compbio,,043pwc612,instituti
 res:orcid:0000-0002-4768-4492,researcher,Cynthia D. Mulrow,nutrition-epi,Cochrane,0000-0002-4768-4492,author,6,3,3,0,0,34.5,nutr-pmc2020496; nutr-pmc2707010; nutr-pmc2714672,
 res:editor:graham f hatfull,researcher,Graham F. Hatfull,education-policy,"Texas Institute for Discovery Education in Science, College of Natural Sciences, University of Texas at Austin, Austin, TX 78712.",editor:graham f hatfull,editor,6,3,3,0,0,34.5,educ-pmc4710398; educ-pmc5132369; educ-pmc8734380,
 res:editor:john torous,researcher,John Torous,psych-behavior,University of California San Francisco,editor:john torous,editor,6,3,3,0,0,34.5,appl-pmc9096630; psyc-pmc12604431; psyc-pmc8196355,
+inst:03xjacd83,institution,Cleveland Clinic,clinical-trials,,03xjacd83,institution,11,4,7,120,1,34.4,clin-pmc12713387; clin-pmc5359787; ml-pmc11478862; nutr-pmc7418996,nutr-pmc9005347
 inst:00b30xv10,institution,University of Pennsylvania,clinical-trials,,00b30xv10,institution,41,15,26,591,5,34.3,appl-pmc13794283; appl-pmc5940825; appl-pmc7785957; appl-pmc9140236; clin-pmc10092751; clin-pmc12697981; clin-pmc8050319; educ-pmc12770468; ml-pmc13623378; ml-pmc8058055; ml-pmc9278031; nutr-pmc9612849; prec-pmc5600291; psyc-pmc9272767; psyc-pmc9894424,appl-pmc6277197
 inst:012jban78,institution,Medical University of South Carolina,clinical-trials,,012jban78,institution,11,4,7,167,2,34.3,clin-pmc13121186; clin-pmc5384142; ml-pmc12435685; nutr-pmc12811843,prec-pmc5864239
 inst_name:keck school of medicine,institution,Keck School of Medicine,nutrition-epi,,keck school of medicine,institution,12,4,7,155,1,34.3,clin-pmc13043320; clin-pmc6610838; nutr-pmc8148035; psyc-pmc7250000,appl-pmc11578547
@@ -2648,6 +2664,7 @@ inst_name:yale school of medicine and yale cancer center,institution,Yale School
 inst_name:youngstown state university,institution,Youngstown State University,education-policy,,youngstown state university,institution,1,1,0,2,0,34.3,educ-ej918907,ml-pmc13510080
 res:orcid:0000-0003-2652-2897,researcher,Richard B Lipton,clinical-trials,Barrow Neurological Institute,0000-0003-2652-2897,author,2,1,1,29,1,34.2,clin-pmc7004213,nutr-pmc9005347
 res:orcid:0000-0002-7008-6853,researcher,Andrews TC,education-policy,"Department of Genetics, University of Georgia, Athens, GA 30602.",0000-0002-7008-6853,author,2,1,1,22,0,34.2,educ-pmc6007767,educ-pmc10074277
+inst:01j7c0b24,institution,Rush University Medical Center,nutrition-epi,,01j7c0b24,institution,11,4,7,86,1,34.1,alzh-pmc6865822; nutr-pmc10249989; psyc-pmc13293599; psyc-pmc8232345,nutr-pmc9005347
 inst:04r1cxt79,institution,Kenya Medical Research Institute,clinical-trials,,04r1cxt79,institution,9,4,5,1,0,34.1,clin-pmc12435667; clin-pmc7618965; clin-pmc7794660; ml-pmc6937232,nutr-pmc8841637
 inst:03rmrcq20,institution,University of British Columbia,nutrition-epi,,03rmrcq20,institution,8,3,5,21,2,34.1,byop-pmc9910268; clin-pmc7445426; nutr-pmc12918628,ml-pmc4530010
 inst:0064kty71,institution,Sun Yat-sen University,nutrition-epi,,0064kty71,institution,4,2,2,36,0,34.1,clin-pmc9156739; nutr-pmc7272159,prec-pmc10850029
@@ -2747,7 +2764,6 @@ inst:01vevwk45,institution,Zhejiang Normal University.,education-policy,,01vevwk
 inst_name:zvitambo institute for maternal and child health research,institution,Zvitambo Institute for Maternal and Child Health Research,clinical-trials,,zvitambo institute for maternal and child health research,institution,1,1,0,1,0,33.6,clin-pmc6293965,clin-pmc6472652
 inst:01y64my43,institution,"University at Buffalo, State University of New York",applied-econ,,01y64my43,institution,4,2,2,7,0,33.5,appl-pmc5940825; nutr-pmc13390837,ml-pmc10158837
 inst_name:the pennsylvania state university,institution,The Pennsylvania State University,psych-behavior,,the pennsylvania state university,institution,8,3,5,122,0,33.4,appl-pmc12092560; ml-pmc7799216; psyc-pmc13285007,ml-pmc13507089
-inst:02r109517,institution,Weill Cornell Medicine,clinical-trials,,02r109517,institution,17,6,11,229,2,33.3,clin-pmc5644286; clin-pmc9671803; ml-pmc12296447; prec-pmc6405297; prec-pmc8901805; psyc-pmc8525598,prec-pmc6322352
 res:orcid:0000-0002-0826-1163,researcher,Jaime E Hart,nutrition-epi,Brigham and Women's Hospital and Harvard Medical School,0000-0002-0826-1163,author,2,1,1,15,0,33.3,nutr-pmc6427452,nutr-pmc9875842
 res:orcid:0000-0002-2858-1973,researcher,Peter James,nutrition-epi,Brigham and Women's Hospital and Harvard Medical School,0000-0002-2858-1973,author,2,1,1,15,0,33.3,nutr-pmc6427452,nutr-pmc6358124
 inst:025wfj672,institution,MRC Unit the Gambia,clinical-trials,,025wfj672,institution,4,2,2,4,1,33.2,clin-pmc10985839; clin-pmc11099471,prec-pmc6322352
@@ -2797,6 +2813,7 @@ res:editor:aklilu habte hailegebireal,researcher,Aklilu Habte Hailegebireal,educ
 res:orcid:0000-0003-3091-632x,researcher,Akram Khan,clinical-trials,Oregon Health & Science University,0000-0003-3091-632x,author,1,1,0,0,0,32.4,clin-pmc5588692,
 res:orcid:0000-0002-7614-1729,researcher,Al Omari O,education-policy,"College of Nursing, Sultan Qaboos University, P.O. Box 66, Al-Khoudh, 123, Muscat, Oman.",0000-0002-7614-1729,author,1,1,0,0,0,32.4,educ-pmc9817347,
 res:orcid:0000-0003-0418-5287,researcher,Al Yahyaei A,education-policy,"College of Nursing, Sultan Qaboos University, P.O. Box 66, Al-Khoudh, 123, Muscat, Oman.",0000-0003-0418-5287,author,1,1,0,0,0,32.4,educ-pmc9817347,
+res:editor:alain morin,researcher,Alain Morin,education-policy,"Department of Early Childhood Education, School of Education, Central China Normal University, 1309 No. 3 Building of International Zone, No. 152 Luoyu Road, Ho",editor:alain morin,editor,1,1,0,0,0,32.4,educ-pmc13113453,
 res:orcid:0009-0005-4997-6164,researcher,Alderfer S,education-policy,"Department of Biology, Colorado State University, Fort Collins, CO 80523.",0009-0005-4997-6164,author,1,1,0,0,0,32.4,educ-pmc10074279,
 res:editor:aleksandra m walczak,researcher,Aleksandra M Walczak,ml-compbio,University of Pennsylvania,editor:aleksandra m walczak,editor,1,1,0,0,0,32.4,ml-pmc13623378,
 res:orcid:0009-0006-6102-3873,researcher,Alex Thomas Paloma,psych-behavior,Pennsylvania State University,0009-0006-6102-3873,author,1,1,0,0,0,32.4,psyc-pmc13405504,
@@ -2991,6 +3008,8 @@ inst_name:department of child and adolescent psychiatry psychosomatics and psych
 inst_name:department of clinical biostatistics johnson johnson titusville nj united states,institution,"Department of Clinical Biostatistics, Johnson & Johnson, Titusville, NJ, United States",clinical-trials,,department of clinical biostatistics johnson johnson titusville nj united states,institution,1,1,0,0,0,32.4,clin-pmc12143125,
 inst_name:department of computer science university of massachusetts amherst amherst ma 01003,institution,"Department of Computer Science, University of Massachusetts-Amherst, Amherst, MA 01003.",education-policy,,department of computer science university of massachusetts amherst amherst ma 01003,institution,1,1,0,0,0,32.4,educ-pmc4710397,
 inst_name:department of didactics on physical artistic and music education faculty of education albacete university of castilla la mancha ciudad real spain,institution,"Department of Didactics on Physical, Artistic and Music Education, Faculty of Education, Albacete, University of Castilla La Mancha, Ciudad Real, Spain.",education-policy,,department of didactics on physical artistic and music education faculty of education albacete university of castilla la mancha ciudad real spain,institution,1,1,0,0,0,32.4,educ-pmc10899449,
+inst_name:department of early childhood education school of education central china normal university 1309 no 3 building of international zone no 152 luoyu road ho,institution,"Department of Early Childhood Education, School of Education, Central China Normal University, 1309 No. 3 Building of International Zone, No. 152 Luoyu Road, Ho",education-policy,,department of early childhood education school of education central china normal university 1309 no 3 building of international zone no 152 luoyu road ho,institution,1,1,0,0,0,32.4,educ-pmc13113453,
+inst_name:department of early childhood education school of education guangzhou university guangzhou 510006 china,institution,"Department of Early Childhood Education, School of Education, Guangzhou University, Guangzhou 510006, China.",education-policy,,department of early childhood education school of education guangzhou university guangzhou 510006 china,institution,1,1,0,0,0,32.4,educ-pmc13113453,
 inst_name:department of ecology montana state university bozeman usa andrews tessa gmail com,institution,"Department of Ecology, Montana State University, Bozeman, USA. andrews.tessa@gmail.com",education-policy,,department of ecology montana state university bozeman usa andrews tessa gmail com,institution,1,1,0,0,0,32.4,educ-pmc3228657,
 inst_name:department of education jaume i university castellon spain,institution,"Department of Education, Jaume I University, Castellon, Spain.",education-policy,,department of education jaume i university castellon spain,institution,1,1,0,0,0,32.4,educ-pmc7147781,
 inst_name:department of education valladolid university valladolid spain,institution,"Department of Education, Valladolid University, Valladolid, Spain.",education-policy,,department of education valladolid university valladolid spain,institution,1,1,0,0,0,32.4,educ-pmc7147781,
@@ -3158,6 +3177,7 @@ res:orcid:0000-0002-1146-448x,researcher,Hatch-Tocaimaza D,education-policy,"Dep
 inst_name:hebei institute of international business and economics qinhuangdao hebei china,institution,"Hebei Institute of International Business and Economics, Qinhuangdao, Hebei, China.",education-policy,,hebei institute of international business and economics qinhuangdao hebei china,institution,1,1,0,0,0,32.4,educ-pmc11275560,
 res:orcid:0000-0002-6695-6350,researcher,Helen K Reddel,clinical-trials,National Jewish Health and University of Colorado Denver,0000-0002-6695-6350,author,1,1,0,0,0,32.4,clin-pmc8459130,
 res:editor:henkjan huisman,researcher,Henkjan Huisman,psych-behavior,Lister Hill National Center for Biomedical Communications,editor:henkjan huisman,editor,1,1,0,0,0,32.4,psyc-pmc5907772,
+res:editor:henry horng shing lu,researcher,Henry Horng-Shing Lu,ml-compbio,Cleveland State University,editor:henry horng shing lu,editor,1,1,0,0,0,32.4,ml-pmc11478862,
 res:orcid:0000-0003-3320-4328,researcher,Henry Silverman,psych-behavior,University of Maryland Medical Center,0000-0003-3320-4328,author,1,1,0,0,0,32.4,psyc-pmc9017406,
 inst_name:high meadows environmental institute,institution,High Meadows Environmental Institute,applied-econ,,high meadows environmental institute,institution,1,1,0,0,0,32.4,appl-pmc13396729,
 res:name:feldmann_hillary,researcher,Hillary R Feldmann,applied-econ,University of California,name:feldmann_hillary,author,1,1,0,0,0,32.4,appl-pmc6619766,
@@ -3233,6 +3253,7 @@ res:init:joseph_nt,researcher,Joseph NT,nutrition-epi,,init:joseph_nt,author,1,1
 res:name:wu_joshua,researcher,Joshua S Wu,applied-econ,Campbell University,name:wu_joshua,author,1,1,0,0,0,32.4,appl-pmc7323762,
 res:orcid:0000-0002-1112-4987,researcher,Ju-Young M Kang,psych-behavior,University of Hawai'i at Mānoa,0000-0002-1112-4987,author,1,1,0,0,0,32.4,psyc-pmc13404438,
 res:editor:juan carlos oyanedel,researcher,Juan Carlos Oyanedel,education-policy,"Facultad de Ciencias Sociales y Comunicaciones, Universidad Santo Tomas, Concepción, Chile.",editor:juan carlos oyanedel,editor,1,1,0,0,0,32.4,educ-pmc7759514,
+res:editor:juan f orueta,researcher,Juan F. Orueta,nutrition-epi,Neurological Institute,editor:juan f orueta,editor,1,1,0,0,0,32.4,nutr-pmc7418996,
 res:editor:judi hewitt,researcher,Judi Hewitt,ml-compbio,University of California Riverside,editor:judi hewitt,editor,1,1,0,0,0,32.4,ml-pmc9994742,
 res:editor:jun li,researcher,Jun Li,applied-econ,MRC Integrative Epidemiology Unit,editor:jun li,editor,1,1,0,0,0,32.4,appl-pmc5711033,
 res:editor:jussi olli tapani sipila,researcher,Jussi Olli Tapani Sipilä,nutrition-epi,The Ohio State University Wexner Medical Center,editor:jussi olli tapani sipila,editor,1,1,0,0,0,32.4,nutr-pmc11098406,
@@ -3283,6 +3304,7 @@ inst_name:lifespan hospitals and the warren alpert medical school at brown unive
 res:name:lang_lihua,researcher,Lihua Lang,psych-behavior,College of Medicine,name:lang_lihua,author,1,1,0,0,0,32.4,psyc-pmc5883873,
 inst_name:lillehei heart institute and cardiovascular division university of minnesota medical school minneapolis mn usa,institution,Lillehei Heart Institute and Cardiovascular Division University of Minnesota Medical School Minneapolis MN USA,nutrition-epi,,lillehei heart institute and cardiovascular division university of minnesota medical school minneapolis mn usa,institution,1,1,0,0,0,32.4,nutr-pmc12533659,
 res:orcid:0000-0002-0691-3586,researcher,Lily Chu,applied-econ,Stanford University,0000-0002-0691-3586,author,1,1,0,0,0,32.4,appl-pmc6370741,
+res:orcid:0000-0002-1804-4453,researcher,Lin C,education-policy,"Department of Early Childhood Education, School of Education, Central China Normal University, 1309 No. 3 Building of International Zone, No. 152 Luoyu Road, Ho",0000-0002-1804-4453,author,1,1,0,0,0,32.4,educ-pmc13113453,
 res:editor:lin zhang,researcher,Lin Zhang,education-policy,"School of Aerospace Engineering, Xiamen University, Xiamen, China.",editor:lin zhang,editor,1,1,0,0,0,32.4,educ-pmc9619102,
 res:editor:lindsay brown,researcher,Lindsay Brown,clinical-trials,Stanford University,editor:lindsay brown,editor,1,1,0,0,0,32.4,clin-pmc13468415,
 res:editor:lindsay stark,researcher,Lindsay Stark,psych-behavior,Bloomberg School of Public Health,editor:lindsay stark,editor,1,1,0,0,0,32.4,psyc-pmc9894424,
@@ -3616,6 +3638,7 @@ res:orcid:0000-0002-4021-5853,researcher,Vin Tangpricha,nutrition-epi,Emory Univ
 res:orcid:0000-0002-8244-8700,researcher,Vincent-Ruz P,education-policy,"Learning Research and Development Center, University of Pittsburgh, Pittsburgh, USA.",0000-0002-8244-8700,author,1,1,0,0,0,32.4,educ-pmc6310435,
 res:editor:vitomir kovanovic,researcher,Vitomir Kovanovic,psych-behavior,"Institute of Educational Technology, Open University UK, Milton Keynes, United Kingdom",editor:vitomir kovanovic,editor,1,1,0,0,0,32.4,psyc-pmc7292385,
 res:orcid:0000-0003-1635-8050,researcher,Wang Q,education-policy,"School of Education, Syracuse University, Syracuse, NY 13244, USA.",0000-0003-1635-8050,author,1,1,0,0,0,32.4,educ-pmc12382610,
+res:orcid:0009-0007-4850-1428,researcher,Wang X,education-policy,"Department of Early Childhood Education, School of Education, Central China Normal University, 1309 No. 3 Building of International Zone, No. 152 Luoyu Road, Ho",0009-0007-4850-1428,author,1,1,0,0,0,32.4,educ-pmc13113453,
 res:init:wassall_r,researcher,Wassall R,clinical-trials,Royal Brompton and Harefield NHS Foundation Trust,init:wassall_r,author,1,1,0,0,0,32.4,clin-pmc6319251,
 res:init:watson_ajm,researcher,Watson AJM,clinical-trials,,init:watson_ajm,author,1,1,0,0,0,32.4,clin-pmc4956910,
 res:orcid:0000-0003-0054-7148,researcher,Wei A Huang,psych-behavior,University of North Carolina,0000-0003-0054-7148,author,1,1,0,0,0,32.4,psyc-pmc8149416,
@@ -3680,7 +3703,6 @@ res:orcid:0000-0003-0883-2322,researcher,Zhihan Cui,psych-behavior,Louisiana Sta
 res:init:ziadie_ma,researcher,Ziadie MA,education-policy,"Department of Genetics, University of Georgia, Athens, GA 30602.",init:ziadie_ma,author,1,1,0,0,0,32.4,educ-pmc6007767,
 res:orcid:0000-0002-8834-6377,researcher,Zikun Yang,ml-compbio,University of Southern California,0000-0002-8834-6377,author,1,1,0,0,0,32.4,ml-pmc7865008,
 res:orcid:0000-0002-4298-1121,researcher,Zoromba MA,education-policy,"College of Applied Medical Sciences, Prince Sattam Bin Abdulaziz University, Al-Kharj, Saudi Arabia.",0000-0002-4298-1121,author,1,1,0,0,0,32.4,educ-pmc10403062,
-inst:0168r3w48,institution,University of California San Diego,ml-compbio,,0168r3w48,institution,32,11,21,395,4,32.3,clin-pmc12715698; clin-pmc13326766; educ-pmc12789694; ml-pmc10972757; ml-pmc6208001; ml-pmc8219731; ml-pmc9447932; nutr-pmc13390837; nutr-pmc13653217; psyc-pmc13077717; psyc-pmc6632213,ml-pmc4530010
 res:init:hanauer_di,researcher,Hanauer DI,education-policy,"Department of Biological Sciences, University of Pittsburgh, Pittsburgh, PA 15260.",init:hanauer_di,author,5,2,3,8,0,32.3,educ-pmc3940455; educ-pmc5132351,educ-pmc6007784
 inst:05xnw5k32,institution,Center for Non-Communicable Diseases,nutrition-epi,,05xnw5k32,institution,4,2,2,1,1,32.2,nutr-pmc7343592; prec-pmc5600291,appl-pmc3419820
 res:orcid:0000-0001-9738-9857,researcher,Bethany A. Caruso,nutrition-epi,Rollins School of Public Health,0000-0001-9738-9857,author,4,2,2,1,0,32.2,appl-pmc8850376; psyc-pmc5551193,psyc-pmc4849673
@@ -3702,11 +3724,13 @@ inst:036jqmy94,institution,University of Iowa,nutrition-epi,,036jqmy94,instituti
 inst:05f950310,institution,KU Leuven,ml-compbio,,05f950310,institution,5,2,3,28,6,31.7,clin-pmc7829614; nutr-pmc12823291,appl-pmc3419820
 res:orcid:0000-0001-5632-8150,researcher,Elsayed Z Soliman,nutrition-epi,School of Public Health,0000-0001-5632-8150,author,2,1,1,10,0,31.7,nutr-pmc13493133,nutr-pmc9039424
 res:orcid:0000-0001-8462-5689,researcher,Kelp NC,education-policy,"Department of Biology, Colorado State University, Fort Collins, CO 80523.",0000-0001-8462-5689,author,2,1,1,10,0,31.7,educ-pmc10074279,educ-pmc10117048
-inst:03taz7m60,institution,University of Southern California,nutrition-epi,,03taz7m60,institution,30,10,20,335,5,31.4,appl-pmc12356382; appl-pmc4857892; clin-pmc7327649; ml-pmc7865008; nutr-pmc11246789; nutr-pmc12343919; nutr-pmc9022440; prec-pmc6051730; psyc-pmc13558137; psyc-pmc5668211,ml-pmc4530010
+inst:02r109517,institution,Weill Cornell Medicine,clinical-trials,,02r109517,institution,18,6,12,228,2,31.5,clin-pmc5644286; clin-pmc9671803; ml-pmc12296447; prec-pmc6405297; prec-pmc8901805; psyc-pmc8525598,prec-pmc6322352
+inst_name:institute for quantitative social science,institution,Institute for Quantitative Social Science,psych-behavior,,institute for quantitative social science,institution,2,1,1,14,0,31.5,psyc-pmc12823676,psyc-pmc8097094
+inst:0168r3w48,institution,University of California San Diego,ml-compbio,,0168r3w48,institution,33,11,22,394,4,31.4,clin-pmc12715698; clin-pmc13326766; educ-pmc12789694; ml-pmc10972757; ml-pmc6208001; ml-pmc8219731; ml-pmc9447932; nutr-pmc13390837; nutr-pmc13653217; psyc-pmc13077717; psyc-pmc6632213,ml-pmc4530010
 res:orcid:0000-0002-6731-347x,researcher,Benjamin Bowe,nutrition-epi,College for Public Health and Social Justice,0000-0002-6731-347x,author,5,2,3,6,0,31.4,nutr-pmc8016176; psyc-pmc9307472,appl-pmc8938267
 res:orcid:0000-0003-4062-5788,researcher,Thomas Clasen,nutrition-epi,Rollins School of Public Health,0000-0003-4062-5788,author,5,2,3,6,0,31.4,appl-pmc8850376; psyc-pmc5551193,clin-pmc7228119
 inst:05v62cm79,institution,University of Reading,nutrition-epi,,05v62cm79,institution,4,2,2,8,0,31.4,nutr-pmc7616803; nutr-pmc7616807,huma-pagel-2007-3c6e96
-inst:05a0ya142,institution,Broad Institute of MIT and Harvard,ml-compbio,,05a0ya142,institution,48,16,32,425,14,31.3,alzh-pmc3498958; alzh-pmc5656389; alzh-pmc6865822; appl-pmc11040462; appl-pmc5940825; clin-pmc6898227; ml-pmc11645266; ml-pmc6288145; ml-pmc9010379; nutr-pmc11821532; nutr-pmc12263990; prec-pmc5600291; prec-pmc6405297; prec-pmc9156717; psyc-pmc5722862; psyc-pmc5934326,alzh-pmc6774262
+inst:05a0ya142,institution,Broad Institute of MIT and Harvard,ml-compbio,,05a0ya142,institution,48,16,32,425,13,31.3,alzh-pmc3498958; alzh-pmc5656389; alzh-pmc6865822; appl-pmc11040462; appl-pmc5940825; clin-pmc6898227; ml-pmc11645266; ml-pmc6288145; ml-pmc9010379; nutr-pmc11821532; nutr-pmc12263990; prec-pmc5600291; prec-pmc6405297; prec-pmc9156717; psyc-pmc5722862; psyc-pmc5934326,alzh-pmc6774262
 inst_name:fred hutchinson cancer research center,institution,Fred Hutchinson Cancer Research Center,clinical-trials,,fred hutchinson cancer research center,institution,15,5,10,79,0,31.3,appl-pmc7850547; clin-pmc7327649; clin-pmc7673220; clin-pmc9172784; psyc-pmc7906338,clin-pmc5893371
 res:orcid:0000-0003-2434-4206,researcher,David Moher,nutrition-epi,Ottawa Hospital Research Institute,0000-0003-2434-4206,author,9,4,5,0,0,31.3,clin-pmc4921029; nutr-pmc2707010; nutr-pmc2714672; nutr-pmc2844943,
 res:orcid:0000-0002-8756-8525,researcher,Chirag J Patel,clinical-trials,Harvard Medical School,0000-0002-8756-8525,author,2,1,1,9,1,31.3,clin-pmc13099396,ml-pmc12569274
@@ -3728,11 +3752,12 @@ res:orcid:0000-0002-0041-5500,researcher,Knight JK,education-policy,,0000-0002-0
 res:orcid:0000-0002-8113-8428,researcher,Michael L Alosco,nutrition-epi,School of Public Health,0000-0002-8113-8428,author,2,1,1,8,0,30.8,nutr-pmc9462682,nutr-pmc13420610
 res:orcid:0000-0002-7994-9870,researcher,Timothy M Pawlik,nutrition-epi,The Ohio State University Wexner Medical Center and James Comprehensive Cancer Center,0000-0002-7994-9870,author,2,1,1,8,0,30.8,nutr-pmc13072402,nutr-pmc12290923
 inst_name:oklahoma state university center for health sciences,institution,Oklahoma State University Center for Health Sciences,clinical-trials,,oklahoma state university center for health sciences,institution,2,1,1,14,0,30.6,clin-pmc13599894,clin-pmc13560966
-inst:00za53h95,institution,Johns Hopkins University,nutrition-epi,,00za53h95,institution,86,28,58,669,9,30.5,appl-pmc10263318; appl-pmc12043080; appl-pmc12459635; appl-pmc5940825; appl-pmc7188216; clin-pmc4984914; clin-pmc6153381; clin-pmc6293965; clin-pmc6296740; clin-pmc7181188; clin-pmc7673220; clin-pmc7794660; clin-pmc8054157; ml-pmc6438700; ml-pmc8567335; ml-pmc9278031; nutr-pmc10874872; nutr-pmc12263990; nutr-pmc12823291; nutr-pmc13311861; nutr-pmc6548991; nutr-pmc8863502; psyc-pmc12604431; psyc-pmc13787747; psyc-pmc4281298; psyc-pmc6117047; psyc-pmc7298029; psyc-pmc9899129,prec-pmc6322352
+inst:00za53h95,institution,Johns Hopkins University,nutrition-epi,,00za53h95,institution,86,28,58,669,8,30.5,appl-pmc10263318; appl-pmc12043080; appl-pmc12459635; appl-pmc5940825; appl-pmc7188216; clin-pmc4984914; clin-pmc6153381; clin-pmc6293965; clin-pmc6296740; clin-pmc7181188; clin-pmc7673220; clin-pmc7794660; clin-pmc8054157; ml-pmc6438700; ml-pmc8567335; ml-pmc9278031; nutr-pmc10874872; nutr-pmc12263990; nutr-pmc12823291; nutr-pmc13311861; nutr-pmc6548991; nutr-pmc8863502; psyc-pmc12604431; psyc-pmc13787747; psyc-pmc4281298; psyc-pmc6117047; psyc-pmc7298029; psyc-pmc9899129,prec-pmc6322352
 inst:00p991c53,institution,Huazhong University of Science and Technology,clinical-trials,,00p991c53,institution,5,2,3,11,0,30.5,clin-pmc9491115; ml-pmc7311917,clin-pmc9013935
 inst:05tkyf982,institution,Ben-Gurion University of the Negev,nutrition-epi,,05tkyf982,institution,4,2,2,2,0,30.5,appl-pmc5940825; nutr-pmc8099315,huma-pmc9525128
 inst_name:department of psychology and behavioral sciences zhejiang university hangzhou china,institution,"Department of Psychology and Behavioral Sciences, Zhejiang University, Hangzhou, China.",education-policy,,department of psychology and behavioral sciences zhejiang university hangzhou china,institution,4,2,2,2,0,30.5,educ-pmc10421878; educ-pmc9240028,educ-pmc13067412
 inst:03k3p7647,institution,Universidade Federal da Bahia,nutrition-epi,,03k3p7647,institution,4,2,2,2,0,30.5,nutr-pmc12274115; nutr-pmc8687670,nutr-pmc10415673
+inst:03taz7m60,institution,University of Southern California,nutrition-epi,,03taz7m60,institution,31,10,21,334,4,30.4,appl-pmc12356382; appl-pmc4857892; clin-pmc7327649; ml-pmc7865008; nutr-pmc11246789; nutr-pmc12343919; nutr-pmc9022440; prec-pmc6051730; psyc-pmc13558137; psyc-pmc5668211,ml-pmc4530010
 inst_name:the ohio state university wexner medical center and james comprehensive cancer center,institution,The Ohio State University Wexner Medical Center and James Comprehensive Cancer Center,nutrition-epi,,the ohio state university wexner medical center and james comprehensive cancer center,institution,2,1,1,8,0,30.4,nutr-pmc13072402,nutr-pmc12290923
 inst:01rmh9n78,institution,University of New Hampshire,applied-econ,,01rmh9n78,institution,2,1,1,22,0,30.4,appl-pmc13198505,appl-pmc12003321
 res:orcid:0000-0002-1901-8265,researcher,Soumya Raychaudhuri,ml-compbio,Broad Institute of MIT and Harvard,0000-0002-1901-8265,author,2,1,1,7,5,30.3,ml-pmc9010379,ml-pmc6884693
@@ -3740,11 +3765,13 @@ res:orcid:0000-0001-5599-6237,researcher,Elliot M Tucker-Drob,education-policy,"
 res:orcid:0000-0002-1793-6003,researcher,Ruanne V Barnabas,clinical-trials,University of Washington,0000-0002-1793-6003,author,2,1,1,7,1,30.3,clin-pmc9172784,clin-pmc13760030
 res:orcid:0000-0002-6055-5636,researcher,Florence Martin,education-policy,"Educational Leadership, University of North Carolina Charlotte, 9201 University City Blvd, Charlotte, NC, 28223, USA.",0000-0002-6055-5636,author,2,1,1,7,0,30.3,educ-pmc7480742,educ-ej1313393
 res:orcid:0000-0002-9605-6337,researcher,Kelly M Bakulski,nutrition-epi,School of Public Health,0000-0002-9605-6337,author,2,1,1,7,0,30.3,nutr-pmc12181447,nutr-pmc10011423
+res:orcid:0000-0002-3750-9789,researcher,Mikhail N Kosiborod,nutrition-epi,University of Missouri-Kansas City,0000-0002-3750-9789,author,2,1,1,7,0,30.3,nutr-pmc8604725,clin-pmc10504076
 res:orcid:0000-0001-6668-0908,researcher,Nora D Volkow,psych-behavior,National Institute on Drug Abuse,0000-0001-6668-0908,author,2,1,1,7,0,30.3,psyc-pmc7675495,ml-pmc11412894
 res:orcid:0000-0002-9187-1201,researcher,Núñez JC,education-policy,"Department of Psychology, University of A Coruña, A Coruña, Spain.",0000-0002-9187-1201,author,2,1,1,7,0,30.3,educ-pmc7248269,educ-pmc4603246
+res:orcid:0000-0002-9027-4253,researcher,Richard G Cowden,psych-behavior,Harvard T.H. Chan School of Public Health,0000-0002-9027-4253,author,2,1,1,7,0,30.3,psyc-pmc12823676,appl-pmc12042347
 inst:04cqn7d42,institution,University of Colorado Cancer Center,clinical-trials,,04cqn7d42,institution,2,1,1,17,0,30.3,clin-pmc9671803,clin-pmc5609503
 inst_name:university of wisconsin school of medicine and public health,institution,University of Wisconsin School of Medicine and Public Health,psych-behavior,,university of wisconsin school of medicine and public health,institution,5,2,3,39,0,30.2,nutr-pmc13558311; psyc-pmc5648830,clin-pmc12618250
-inst:002pd6e78,institution,Massachusetts General Hospital,nutrition-epi,,002pd6e78,institution,84,27,57,655,27,30.1,alzh-pmc3498958; alzh-pmc5656389; appl-pmc11040462; appl-pmc13779393; appl-pmc5751831; appl-pmc5940825; appl-pmc5947845; appl-pmc6581254; clin-pmc11683118; clin-pmc13017498; clin-pmc8147925; clin-pmc8192829; clin-pmc9172784; clin-pmc9714926; ml-pmc11143329; ml-pmc7054214; nutr-pmc12262163; nutr-pmc13452176; nutr-pmc6107638; nutr-pmc8989396; prec-pmc5600291; psyc-pmc5722862; psyc-pmc5934326; psyc-pmc6219621; psyc-pmc6499417; psyc-pmc7343392; psyc-pmc8059819,alzh-pmc6774262
+inst:002pd6e78,institution,Massachusetts General Hospital,nutrition-epi,,002pd6e78,institution,84,27,57,655,26,30.1,alzh-pmc3498958; alzh-pmc5656389; appl-pmc11040462; appl-pmc13779393; appl-pmc5751831; appl-pmc5940825; appl-pmc5947845; appl-pmc6581254; clin-pmc11683118; clin-pmc13017498; clin-pmc8147925; clin-pmc8192829; clin-pmc9172784; clin-pmc9714926; ml-pmc11143329; ml-pmc7054214; nutr-pmc12262163; nutr-pmc13452176; nutr-pmc6107638; nutr-pmc8989396; prec-pmc5600291; psyc-pmc5722862; psyc-pmc5934326; psyc-pmc6219621; psyc-pmc6499417; psyc-pmc7343392; psyc-pmc8059819,alzh-pmc6774262
 res:orcid:0000-0003-0450-1606,researcher,Montgomery AA,clinical-trials,University of Nottingham,0000-0003-0450-1606,author,7,3,4,0,0,30.1,clin-pmc5854459; clin-pmc6294731; clin-pmc6620599,
 inst:056ffv270,institution,Imperial College Healthcare NHS Trust,clinical-trials,,056ffv270,institution,4,2,2,1,0,30.0,clin-pmc7262592; clin-pmc7619345,nutr-pmc9691047
 inst:05aspc753,institution,Mario Negri Institute for Pharmacological Research,nutrition-epi,,05aspc753,institution,4,2,2,1,0,30.0,nutr-pmc2707010; nutr-pmc2714672,nutr-pmc7102589
@@ -3762,6 +3789,7 @@ res:orcid:0000-0003-4566-0822,researcher,Jiajia Zhang,clinical-trials,Bloomberg-
 res:name:morris_jill,researcher,Jill K Morris,clinical-trials,University of Kansas Medical Center,name:morris_jill,author,2,1,1,6,0,29.8,clin-pmc7808620,clin-pmc5302785
 res:orcid:0000-0001-8031-279x,researcher,Kristina Sundquist,nutrition-epi,Icahn School of Medicine at Mount Sinai,0000-0001-8031-279x,author,2,1,1,6,0,29.8,nutr-pmc7436341,nutr-pmc9890184
 res:name:rosenthal_mark,researcher,M Zachary Rosenthal,education-policy,"Department of Psychiatry and Behavioral Sciences, Duke University Medical Center, Durham, NC 27710.",name:rosenthal_mark,author,2,1,1,6,0,29.8,educ-pmc6755223,psyc-pmc8511674
+res:orcid:0000-0002-9114-3896,researcher,R Noah Padgett,psych-behavior,Harvard T.H. Chan School of Public Health,0000-0002-9114-3896,author,2,1,1,6,0,29.8,psyc-pmc12823676,appl-pmc12042347
 res:orcid:0000-0001-9124-9618,researcher,Salomeh Keyhani,nutrition-epi,University of California San Francisco,0000-0001-9124-9618,author,2,1,1,6,0,29.8,nutr-pmc12681257,clin-pmc5241252
 res:orcid:0000-0001-7760-4724,researcher,Thomas Powles,clinical-trials,Leeds Teaching Hospitals NHS Trust,0000-0001-7760-4724,author,2,1,1,6,0,29.8,clin-pmc7181180,prec-pmc6028240
 inst:0190ak572,institution,New York University,ml-compbio,,0190ak572,institution,16,5,11,250,3,29.7,appl-pmc11040462; ml-pmc10338337; nutr-pmc13390837; psyc-pmc13004860; psyc-pmc4965044,prec-pmc5864239
@@ -3775,6 +3803,7 @@ inst:05h992307,institution,Pacific Northwest National Laboratory,ml-compbio,,05h
 inst:0317dzj93,institution,Tisch Cancer Institute,clinical-trials,,0317dzj93,institution,5,2,3,25,0,29.4,educ-pmc13532971; nutr-pmc7439969,clin-pmc12092244
 res:orcid:0000-0003-1622-9857,researcher,Vinod Menon,education-policy,"1Department of Psychiatry & Behavioral Sciences, Stanford University School of Medicine, Stanford, CA USA.",0000-0003-1622-9857,author,5,2,3,3,0,29.4,educ-pmc3369194; educ-pmc6220196,psyc-pmc6021386
 inst_name:school of public health and tropical medicine,institution,School of Public Health and Tropical Medicine,nutrition-epi,,school of public health and tropical medicine,institution,2,1,1,15,0,29.4,nutr-pmc5424298,nutr-pmc8439461
+inst:03r0ha626,institution,University of Utah,clinical-trials,,03r0ha626,institution,13,4,9,195,1,29.3,appl-pmc5940825; appl-pmc9250203; nutr-pmc13653217; psyc-pmc7790395,nutr-pmc13534713
 res:orcid:0000-0002-2457-9382,researcher,Yan Xie,nutrition-epi,College for Public Health and Social Justice,0000-0002-2457-9382,author,6,2,4,14,0,29.3,nutr-pmc8016176; psyc-pmc9307472,appl-pmc8938267
 inst:023wh8b50,institution,Public Health Scotland,nutrition-epi,,023wh8b50,institution,5,2,3,3,0,29.3,nutr-pmc8064669; nutr-pmc8687670,appl-pmc8482308
 res:orcid:0000-0002-6019-3380,researcher,Angela D Bryan,clinical-trials,University of Colorado Boulder,0000-0002-6019-3380,author,8,3,5,1,0,29.2,clin-pmc12066606; clin-pmc12941097; clin-pmc13406359,nutr-pmc10166585
@@ -3793,6 +3822,7 @@ res:orcid:0000-0001-9572-2169,researcher,Saira Afzal,nutrition-epi,Institute for
 res:editor:sanjay basu,researcher,Sanjay Basu,applied-econ,University of North Carolina at Chapel Hill,editor:sanjay basu,editor,4,2,2,0,0,29.2,appl-pmc6581254; appl-pmc8148332,
 res:orcid:0000-0002-8553-2641,researcher,Simon de Lusignan,clinical-trials,University of Oxford,0000-0002-8553-2641,author,4,2,2,0,0,29.2,clin-pmc7972318; nutr-pmc8064669,
 res:orcid:0000-0001-6593-9092,researcher,Srinivasa Vittal Katikireddi,nutrition-epi,University of Edinburgh,0000-0001-6593-9092,author,4,2,2,0,0,29.2,nutr-pmc8064669; nutr-pmc8687670,
+inst_name:saint luke s mid america heart institute,institution,Saint Luke's Mid America Heart Institute,nutrition-epi,,saint luke s mid america heart institute,institution,2,1,1,9,0,29.2,nutr-pmc8604725,clin-pmc10504076
 inst:042nb2s44,institution,Massachusetts Institute of Technology,alzheimers-neuro,,042nb2s44,institution,26,8,18,281,4,29.1,alzh-pmc3498958; alzh-pmc5656389; alzh-pmc6865822; appl-pmc5940825; appl-pmc7433859; clin-pmc9714926; nutr-pmc7725386; prec-pmc6405297,alzh-pmc6774262
 inst:01mcrxx35,institution,Houston Methodist Research Institute,ml-compbio,,01mcrxx35,institution,2,1,1,39,1,29.1,ml-pmc11221891,prec-pmc6322352
 res:orcid:0000-0002-0237-8758,researcher,Lei Yu,nutrition-epi,Rush University Medical Center,0000-0002-0237-8758,author,2,1,1,5,1,29.1,psyc-pmc8232345,nutr-pmc9005347
@@ -3812,13 +3842,12 @@ res:orcid:0000-0002-7340-7974,researcher,Saintila J,education-policy,"Escuela de
 res:name:schmitt_sara,researcher,Schmitt SA,education-policy,"Extension Family and Community Health Program, Oregon State University, Corvallis, OR, United States.",name:schmitt_sara,author,2,1,1,5,0,29.1,educ-pmc6817624,psyc-pmc6952251
 res:orcid:0000-0001-6978-6484,researcher,Schuchardt A,psych-behavior,Texas State University,0000-0001-6978-6484,author,2,1,1,5,0,29.1,psyc-pmc9017902,educ-pmc6757217
 res:orcid:0000-0002-1148-1976,researcher,Wesley K Thompson,ml-compbio,University of California San Diego,0000-0002-1148-1976,author,2,1,1,5,0,29.1,ml-pmc6208001,ml-pmc6676481
-inst:03vek6s52,institution,Harvard Medical School,nutrition-epi,,03vek6s52,institution,146,45,100,1364,59,29.0,alzh-pmc3498958; alzh-pmc6865822; appl-pmc11040462; appl-pmc12718571; appl-pmc13401724; appl-pmc13779393; appl-pmc5940825; appl-pmc6886755; appl-pmc7076948; appl-pmc7360574; appl-pmc8183588; appl-pmc8240014; appl-pmc8546498; appl-pmc9633462; appl-pmc9789380; clin-pmc12823426; clin-pmc13099396; clin-pmc13268917; clin-pmc5884496; clin-pmc6898227; clin-pmc9714926; educ-pmc12770468; ml-pmc11143329; ml-pmc11645266; ml-pmc12686399; ml-pmc7054214; ml-pmc7993749; ml-pmc8144394; nutr-pmc12262163; nutr-pmc12263990; nutr-pmc13293927; nutr-pmc6107638; nutr-pmc6440018; nutr-pmc7272159; nutr-pmc7844929; nutr-pmc8755080; nutr-pmc8989396; nutr-pmc9758170; prec-pmc9156717; psyc-pmc12075408; psyc-pmc5271609; psyc-pmc5387810; psyc-pmc5722862; psyc-pmc6499417; psyc-pmc7343392,appl-pmc6277197
+inst:03vek6s52,institution,Harvard Medical School,nutrition-epi,,03vek6s52,institution,146,45,100,1364,60,29.0,alzh-pmc3498958; alzh-pmc6865822; appl-pmc11040462; appl-pmc12718571; appl-pmc13401724; appl-pmc13779393; appl-pmc5940825; appl-pmc6886755; appl-pmc7076948; appl-pmc7360574; appl-pmc8183588; appl-pmc8240014; appl-pmc8546498; appl-pmc9633462; appl-pmc9789380; clin-pmc12823426; clin-pmc13099396; clin-pmc13268917; clin-pmc5884496; clin-pmc6898227; clin-pmc9714926; educ-pmc12770468; ml-pmc11143329; ml-pmc11645266; ml-pmc12686399; ml-pmc7054214; ml-pmc7993749; ml-pmc8144394; nutr-pmc12262163; nutr-pmc12263990; nutr-pmc13293927; nutr-pmc6107638; nutr-pmc6440018; nutr-pmc7272159; nutr-pmc7844929; nutr-pmc8755080; nutr-pmc8989396; nutr-pmc9758170; prec-pmc9156717; psyc-pmc12075408; psyc-pmc5271609; psyc-pmc5387810; psyc-pmc5722862; psyc-pmc6499417; psyc-pmc7343392,appl-pmc6277197
 inst_name:department of biology university of washington seattle wa 98195,institution,"Department of Biology, University of Washington, Seattle, WA 98195.",education-policy,,department of biology university of washington seattle wa 98195,institution,10,3,7,17,0,29.0,educ-pmc4152207; educ-pmc4152209; educ-pmc4710406,educ-pmc5589421
 inst:02vm5rt34,institution,Vanderbilt University,ml-compbio,,02vm5rt34,institution,23,7,16,179,4,28.9,appl-pmc12636258; byop-unconscious-integr-952634; clin-pmc12244068; educ-pmc4748544; ml-pmc13012505; ml-pmc6528967; ml-pmc6701816,appl-pmc3419820
 inst:042xt5161,institution,University Health Network,nutrition-epi,,042xt5161,institution,5,2,3,6,1,28.9,nutr-pmc9671743; psyc-pmc7343392,prec-pmc6322352
 inst_name:samuel oschin comprehensive cancer institute,institution,Samuel Oschin Comprehensive Cancer Institute,psych-behavior,,samuel oschin comprehensive cancer institute,institution,2,1,1,15,0,28.9,psyc-pmc13796196,clin-pmc6382401
 inst:05ykr0121,institution,San Francisco State University,ml-compbio,,05ykr0121,institution,2,1,1,16,0,28.9,ml-pmc9994742,psyc-pmc13069054
-inst:01j7c0b24,institution,Rush University Medical Center,nutrition-epi,,01j7c0b24,institution,10,3,7,87,1,28.7,alzh-pmc6865822; nutr-pmc10249989; psyc-pmc8232345,nutr-pmc9005347
 inst:006gksa02,institution,"Department of Psychology, University of Oviedo, Oviedo, Spain.",education-policy,,006gksa02,institution,2,1,1,9,1,28.7,educ-pmc6497780,prec-pmc5864239
 inst:01dbbht76,institution,National Center for PTSD,nutrition-epi,,01dbbht76,institution,2,1,1,9,1,28.7,nutr-pmc8245339,nutr-pmc9005347
 inst:00f54p054,institution,Stanford University,clinical-trials,,00f54p054,institution,77,23,53,706,12,28.4,appl-pmc12864511; appl-pmc5940825; appl-pmc6370741; clin-pmc13096771; clin-pmc13099396; clin-pmc13468415; clin-pmc13726918; clin-pmc13768157; clin-pmc4015721; clin-pmc4699702; clin-pmc5883397; clin-pmc8050319; clin-pmc8423936; clin-pmc9005383; ml-pmc11645266; ml-pmc8971130; nutr-pmc5558259; nutr-pmc6542253; nutr-pmc9246704; psyc-pmc12798574; psyc-pmc5333800; psyc-pmc6516797; psyc-pmc8196355,ml-pmc4530010
@@ -3930,7 +3959,6 @@ inst_name:the scripps research institute,institution,The Scripps Research Instit
 res:orcid:0000-0003-2349-0009,researcher,Themistocles L. Assimes,nutrition-epi,Duke University,0000-0003-2349-0009,author,2,1,1,3,0,27.4,nutr-pmc5558259,nutr-pmc5940111
 inst:03nawhv43,institution,University of California Riverside,ml-compbio,,03nawhv43,institution,2,1,1,21,0,27.4,ml-pmc9994742,nutr-pmc9981160
 res:orcid:0000-0001-8552-6850,researcher,Wei Perng,clinical-trials,Massachusetts General Hospital,0000-0001-8552-6850,author,2,1,1,3,0,27.4,clin-pmc13017498,nutr-pmc12264560
-inst_name:brigham and women s hospital and harvard medical school,institution,Brigham and Women's Hospital and Harvard Medical School,nutrition-epi,,brigham and women s hospital and harvard medical school,institution,21,6,15,134,6,27.3,appl-pmc4353277; ml-pmc12644763; nutr-pmc5424298; nutr-pmc6427452; nutr-pmc7719907; nutr-pmc8098931,prec-pmc10651487
 inst_name:ann robert h lurie children s hospital of chicago,institution,Ann & Robert H. Lurie Children's Hospital of Chicago,clinical-trials,,ann robert h lurie children s hospital of chicago,institution,2,1,1,16,0,27.3,clin-pmc5415660,clin-pmc5447825
 inst:00g651r29,institution,Maimonides Medical Center,clinical-trials,,00g651r29,institution,2,1,1,14,0,27.3,clin-pmc12873659,nutr-pmc8857688
 inst:030atj633,institution,Ministry of Health,nutrition-epi,,030atj633,institution,2,1,1,3,0,27.3,nutr-pmc7155742,nutr-pmc7270596
@@ -3951,7 +3979,6 @@ inst:024mrxd33,institution,University of Leeds,nutrition-epi,,024mrxd33,institut
 inst:023331s46,institution,The George Institute for Global Health,applied-econ,,023331s46,institution,5,2,3,1,0,26.8,appl-pmc10155963; appl-pmc5852833,appl-pmc4147708
 inst:0080acb59,institution,John Radcliffe Hospital,nutrition-epi,,0080acb59,institution,2,1,1,4,1,26.6,nutr-pmc7938377,nutr-pmc9005347
 inst_name:escuela de psicologia y filosofia universidad de tarapaca arica chile,institution,"Escuela de Psicología y Filosofía, Universidad de Tarapacá, Arica, Chile.",education-policy,,escuela de psicologia y filosofia universidad de tarapaca arica chile,institution,2,1,1,4,0,26.6,educ-pmc6503076,educ-pmc8764162
-inst_name:emory university rollins school of public health,institution,Emory University Rollins School of Public Health,applied-econ,,emory university rollins school of public health,institution,5,2,3,26,0,26.5,appl-pmc13177206; clin-pmc6296740,psyc-pmc9798356
 inst:023b0x485,institution,Johannes Gutenberg University Mainz,psych-behavior,,023b0x485,institution,2,1,1,3,2,26.5,byop-unconscious-integr-952634,appl-pmc3419820
 inst:01zgy1s35,institution,University Medical Center Hamburg-Eppendorf,nutrition-epi,,01zgy1s35,institution,2,1,1,3,2,26.5,nutr-pmc12823291,prec-pmc6322352
 inst:01c27hj86,institution,University of Lisbon,clinical-trials,,01c27hj86,institution,2,1,1,3,2,26.5,clin-pmc7829614,prec-pmc5864239
@@ -3960,9 +3987,11 @@ inst_name:graduate school of education stanford university stanford ca 94305,ins
 inst:00zn2c847,institution,Great Ormond Street Hospital,clinical-trials,,00zn2c847,institution,2,1,1,3,0,26.5,clin-pmc9779781,clin-pmc9040710
 inst_name:institute of sport science university of bern bern switzerland,institution,"Institute of Sport Science, University of Bern, Bern, Switzerland.",education-policy,,institute of sport science university of bern bern switzerland,institution,2,1,1,3,0,26.5,educ-pmc6402646,educ-pmc4270126
 inst:05y33vv83,institution,Universidad del Desarrollo,nutrition-epi,,05y33vv83,institution,2,1,1,3,0,26.5,nutr-pmc8863502,nutr-pmc9753767
+inst_name:harvard th chan school of public health,institution,Harvard T.H. Chan School of Public Health,nutrition-epi,,harvard th chan school of public health,institution,76,21,54,697,22,26.3,appl-pmc13658612; appl-pmc5421751; appl-pmc5751831; appl-pmc5947845; appl-pmc6829981; appl-pmc8330902; nutr-pmc10777570; nutr-pmc11437643; nutr-pmc13452176; nutr-pmc5424298; nutr-pmc5743454; nutr-pmc6427452; nutr-pmc7534670; nutr-pmc7719907; nutr-pmc9758170; psyc-pmc12823676; psyc-pmc5907772; psyc-pmc6219621; psyc-pmc6353549; psyc-pmc6499417; psyc-pmc8059819,appl-pmc10471941
 inst:00rs6vg23,institution,The Ohio State University,psych-behavior,,00rs6vg23,institution,11,3,8,265,1,26.3,clin-pmc12178890; psyc-pmc13615244; psyc-pmc8939766,prec-pmc6322352
 inst:05je2tx78,institution,National Center for Immunization and Respiratory Diseases,clinical-trials,,05je2tx78,institution,5,2,3,13,0,26.3,clin-pmc10985839; clin-pmc11099471,appl-pmc4916381
 inst:04n0g0b29,institution,Universitat Pompeu Fabra,ml-compbio,,04n0g0b29,institution,5,2,3,13,0,26.3,appl-pmc5940825; nutr-pmc3372921,huma-kennedy-2005-2f36c4
+inst_name:brigham and women s hospital and harvard medical school,institution,Brigham and Women's Hospital and Harvard Medical School,nutrition-epi,,brigham and women s hospital and harvard medical school,institution,22,6,16,133,6,26.2,appl-pmc4353277; ml-pmc12644763; nutr-pmc5424298; nutr-pmc6427452; nutr-pmc7719907; nutr-pmc8098931,prec-pmc10651487
 inst:03kk52s14,institution,Stanford Cardiovascular Institute,ml-compbio,,03kk52s14,institution,5,2,3,8,0,26.2,ml-pmc13658019; nutr-pmc5558259,ml-pmc13471189
 res:orcid:0000-0001-6346-1646,researcher,Beryl B. Cummings,applied-econ,University of North Carolina at Chapel Hill,0000-0001-6346-1646,author,2,1,1,2,1,26.2,appl-pmc5940825,nutr-pmc9005347
 inst:01y7pzx08,institution,Blizard Institute,nutrition-epi,,01y7pzx08,institution,2,1,1,2,1,26.2,nutr-pmc9671743,prec-pmc6322352
@@ -3977,9 +4006,11 @@ res:name:egbe_alexander,researcher,Alexander C Egbe,nutrition-epi,Mayo Clinic Ro
 res:orcid:0000-0002-5287-627x,researcher,Alexis J. Battle,applied-econ,SIB Swiss Institute of Bioinformatics,0000-0002-5287-627x,author,2,1,1,2,0,26.2,appl-pmc5940825,ml-pmc12621394
 res:orcid:0000-0002-1758-8205,researcher,Andrew Brown,applied-econ,SIB Swiss Institute of Bioinformatics,0000-0002-1758-8205,author,2,1,1,2,0,26.2,appl-pmc5940825,clin-pmc4619258
 res:orcid:0000-0002-3549-6232,researcher,Andrew C Hayward,clinical-trials,University College London,0000-0002-3549-6232,author,2,1,1,2,0,26.2,clin-pmc6429626,nutr-pmc9691073
+res:orcid:0000-0001-9375-0596,researcher,Barry A Borlaug,nutrition-epi,University of Missouri-Kansas City,0000-0001-9375-0596,author,2,1,1,2,0,26.2,nutr-pmc8604725,clin-pmc10504076
 res:orcid:0000-0002-0556-5241,researcher,Beilock SL,education-policy,"Department of Psychology, University of Chicago, Chicago, Illinois, USA. imlyons@uchicago.edu",0000-0002-0556-5241,author,2,1,1,2,0,26.2,educ-pmc3485285,huma-pmc2978768
 res:orcid:0000-0003-4228-2889,researcher,Brian E Roe,applied-econ,SIB Swiss Institute of Bioinformatics,0000-0003-4228-2889,author,2,1,1,2,0,26.2,appl-pmc5940825,clin-pmc13078348
 res:orcid:0000-0001-7415-895x,researcher,Bright Opoku Ahinkorah,nutrition-epi,University of Washington,0000-0001-7415-895x,author,2,1,1,2,0,26.2,nutr-pmc8358924,educ-pmc6961934
+res:orcid:0000-0003-0468-8271,researcher,Cara Joyce,psych-behavior,Rush University Medical Center,0000-0003-0468-8271,author,2,1,1,2,0,26.2,psyc-pmc13293599,psyc-pmc13404136
 res:orcid:0000-0003-3765-8562,researcher,Chee Leong Goh,clinical-trials,Royal Marsden NHS Foundation Trust,0000-0003-3765-8562,author,2,1,1,2,0,26.2,clin-pmc7616389,educ-ej1183756
 res:orcid:0000-0002-9277-5705,researcher,Dingyu Zhang,nutrition-epi,Capital Medical University,0000-0002-9277-5705,author,2,1,1,2,0,26.2,nutr-pmc7121492,prec-pmc7092803
 res:orcid:0000-0001-6112-3002,researcher,Doris D Wang,ml-compbio,Medical Research Council,0000-0001-6112-3002,author,2,1,1,2,0,26.2,ml-pmc8434942,ml-pmc12904197
@@ -4042,7 +4073,6 @@ inst_name:university of california at san diego,institution,University of Califo
 inst_name:university of iowa carver college of medicine,institution,University of Iowa Carver College of Medicine,nutrition-epi,,university of iowa carver college of medicine,institution,2,1,1,17,0,26.1,nutr-pmc13558311,appl-pmc5059727
 inst_name:university of texas at dallas,institution,University of Texas at Dallas,psych-behavior,,university of texas at dallas,institution,2,1,1,14,0,26.1,psyc-pmc8979545,appl-pmc5916883
 inst_name:university of wisconsin madison school of medicine and public health,institution,University of Wisconsin-Madison School of Medicine and Public Health,nutrition-epi,,university of wisconsin madison school of medicine and public health,institution,2,1,1,15,0,26.1,nutr-pmc13599065,appl-pmc7218519
-inst:02qp3tb03,institution,Mayo Clinic,clinical-trials,,02qp3tb03,institution,40,11,29,576,2,26.0,appl-pmc11616879; appl-pmc7415629; clin-pmc10792518; clin-pmc10984970; clin-pmc12988192; clin-pmc4452757; clin-pmc5152707; ml-pmc8434942; nutr-pmc2844943; nutr-pmc8793996; psyc-pmc9348751,prec-pmc6322352
 inst:021rths28,institution,National Center for Chronic Disease Prevention and Health Promotion,nutrition-epi,,021rths28,institution,2,1,1,11,0,26.0,nutr-pmc10718084,appl-pmc5108680
 inst_name:bouve college of health sciences,institution,Bouvé College of Health Sciences,nutrition-epi,,bouve college of health sciences,institution,1,0,0,15,0,26.0,,nutr-pmc9017888
 inst_name:college of health sciences,institution,College of Health Sciences,clinical-trials,,college of health sciences,institution,1,0,0,47,0,26.0,,nutr-pmc9163167
@@ -4061,8 +4091,8 @@ inst:03c4mmv16,institution,University of Ottawa,nutrition-epi,,03c4mmv16,institu
 res:orcid:0000-0002-9322-1050,researcher,Olimpo JT,education-policy,"School of Biological Sciences, University of Northern Colorado, Greeley, CO 80639.",0000-0002-9322-1050,author,3,1,2,19,0,25.6,educ-pmc5132369,educ-pmc8697643
 inst_name:department of research evaluation kaiser permanente southern california pasadena ca usa,institution,"Department of Research & Evaluation, Kaiser Permanente Southern California, Pasadena, CA, USA",nutrition-epi,,department of research evaluation kaiser permanente southern california pasadena ca usa,institution,2,1,1,5,0,25.6,nutr-pmc9022440,nutr-pmc12949228
 inst:042twtr12,institution,Centers for Disease Control and Prevention,clinical-trials,,042twtr12,institution,17,5,12,6,0,25.5,clin-pmc10985839; clin-pmc11099471; clin-pmc9860215; nutr-pmc6730869; nutr-pmc8046510,nutr-pmc7270596
-inst_name:harvard th chan school of public health,institution,Harvard T.H. Chan School of Public Health,nutrition-epi,,harvard th chan school of public health,institution,75,20,54,698,20,25.4,appl-pmc13658612; appl-pmc5421751; appl-pmc5751831; appl-pmc5947845; appl-pmc6829981; appl-pmc8330902; nutr-pmc10777570; nutr-pmc11437643; nutr-pmc13452176; nutr-pmc5424298; nutr-pmc5743454; nutr-pmc6427452; nutr-pmc7534670; nutr-pmc7719907; nutr-pmc9758170; psyc-pmc5907772; psyc-pmc6219621; psyc-pmc6353549; psyc-pmc6499417; psyc-pmc8059819,appl-pmc10471941
 inst:03czfpz43,institution,Emory University,nutrition-epi,,03czfpz43,institution,30,8,22,246,4,25.4,appl-pmc7360574; clin-pmc12125686; clin-pmc13459248; nutr-pmc10991684; nutr-pmc7146199; nutr-pmc7155742; prec-pmc6376799; psyc-pmc5342313,alzh-pmc6774262
+inst:02qp3tb03,institution,Mayo Clinic,clinical-trials,,02qp3tb03,institution,41,11,30,575,2,25.3,appl-pmc11616879; appl-pmc7415629; clin-pmc10792518; clin-pmc10984970; clin-pmc12988192; clin-pmc4452757; clin-pmc5152707; ml-pmc8434942; nutr-pmc2844943; nutr-pmc8793996; psyc-pmc9348751,prec-pmc6322352
 res:orcid:0000-0002-1407-8314,researcher,George Davey Smith,applied-econ,University of Bristol,0000-0002-1407-8314,author,25,8,17,1,0,25.2,appl-pmc3917707; appl-pmc4516908; appl-pmc5434863; appl-pmc5711033; appl-pmc6734942; appl-pmc8159796; appl-pmc8546498; psyc-pmc7717538,educ-pmc4642349
 inst:03mstc592,institution,European Molecular Biology Laboratory,applied-econ,,03mstc592,institution,2,1,1,3,0,25.2,appl-pmc5940825,prec-pmc6250425
 inst:0456r8d26,institution,Gates Foundation,clinical-trials,,0456r8d26,institution,6,2,4,3,0,25.1,appl-pmc10263318; clin-pmc9860215,nutr-pmc8121493
@@ -4098,6 +4128,7 @@ inst:02c2f8975,institution,University of Ulsan,applied-econ,,02c2f8975,instituti
 res:orcid:0000-0003-2134-4227,researcher,W. M. Monique Verschuren,nutrition-epi,Lund University,0000-0003-2134-4227,author,2,1,1,1,1,24.5,nutr-pmc5899998,appl-pmc3419820
 res:orcid:0000-0002-6377-2564,researcher,Alaa Alashi,nutrition-epi,Northwestern University,0000-0002-6377-2564,author,2,1,1,1,0,24.5,nutr-pmc6137540,ml-pmc12617840
 res:editor:alexander muacevic,researcher,Alexander Muacevic,nutrition-epi,Drexel University College of Medicine,editor:alexander muacevic,editor,2,1,1,1,0,24.5,nutr-pmc13242072,nutr-pmc13627452
+res:orcid:0000-0002-4986-4753,researcher,Ali Azarbarzin,psych-behavior,Brigham and Women's Hospital,0000-0002-4986-4753,author,2,1,1,1,0,24.5,psyc-pmc13315775,nutr-pmc12051718
 res:orcid:0000-0002-7043-8898,researcher,Amit Baumel,psych-behavior,The Zucker Hillside Hospital,0000-0002-7043-8898,author,2,1,1,1,0,24.5,psyc-pmc6785720,psyc-pmc5380814
 res:orcid:0000-0001-7361-719x,researcher,Andrew John Pollard,clinical-trials,"Oxford Vaccine Group, Department of Paediatrics, University of Oxford and the NIHR Oxford Biomedical Research Centre",0000-0001-7361-719x,author,2,1,1,1,0,24.5,clin-pmc5720597,nutr-pmc8676417
 res:name:gibson_andrew,researcher,Andrew K Gibson,nutrition-epi,College for Public Health and Social Justice,name:gibson_andrew,author,2,1,1,1,0,24.5,nutr-pmc8016176,prec-pmc13668506
@@ -4224,7 +4255,6 @@ res:orcid:0000-0002-1233-7642,researcher,Xueling Sim,nutrition-epi,Harvard T.H. 
 res:orcid:0000-0001-7964-712x,researcher,Yiran E Liu,applied-econ,Yale University School of Public Health,0000-0001-7964-712x,author,2,1,1,1,0,24.5,appl-pmc9904090,appl-pmc13258141
 res:name:kim_yungil,researcher,Yungil Kim,applied-econ,SIB Swiss Institute of Bioinformatics,name:kim_yungil,author,2,1,1,1,0,24.5,appl-pmc5940825,psyc-pmc5877409
 inst_name:david geffen school of medicine,institution,David Geffen School of Medicine,applied-econ,,david geffen school of medicine,institution,12,3,9,174,0,24.4,appl-pmc13099643; clin-pmc12988192; ml-pmc11424508,prec-pmc9206229
-inst:03r0ha626,institution,University of Utah,clinical-trials,,03r0ha626,institution,12,3,9,196,1,24.3,appl-pmc5940825; nutr-pmc13653217; psyc-pmc7790395,nutr-pmc13534713
 res:editor:javad sarvestan,researcher,Javad Sarvestan,clinical-trials,Stanford University,editor:javad sarvestan,editor,6,2,3,0,0,24.3,clin-pmc13096771; psyc-pmc12222559,
 res:orcid:0000-0002-5690-5365,researcher,Theo Vos,nutrition-epi,Institute for Health Metrics and Evaluation,0000-0002-5690-5365,author,6,2,4,2,0,24.3,appl-pmc7811204; nutr-pmc9998097,psyc-pmc7973414
 res:name:deen_amanda,researcher,Amanda Deen,nutrition-epi,Institute for Health Metrics and Evaluation,name:deen_amanda,author,5,2,3,0,0,24.3,nutr-pmc8500697; nutr-pmc9998097,
@@ -4246,6 +4276,7 @@ inst:02mb95055,institution,"Birkbeck, University of London",humanities,,02mb9505
 inst_name:houston methodist hospital,institution,Houston Methodist Hospital,clinical-trials,,houston methodist hospital,institution,2,1,1,28,0,24.2,clin-pmc13135162,appl-pmc6284261
 inst:01an7q238,institution,University of California Berkeley,nutrition-epi,,01an7q238,institution,19,5,14,75,1,24.1,appl-pmc9789380; clin-pmc13463355; clin-pmc5687546; ml-pmc7935997; psyc-pmc13079222,prec-pmc7612213
 inst:008s83205,institution,University of Alabama at Birmingham,clinical-trials,,008s83205,institution,16,4,12,261,1,24.1,appl-pmc13588142; clin-pmc12713387; clin-pmc12784215; clin-pmc13426472,nutr-pmc9005347
+inst_name:duke university medical center,institution,Duke University Medical Center,clinical-trials,,duke university medical center,institution,12,3,9,105,0,24.1,clin-pmc4593067; psyc-pmc5116348; psyc-pmc6986792,prec-pmc7770056
 res:editor:amaryllis mavragani,researcher,Amaryllis Mavragani,applied-econ,University of California,editor:amaryllis mavragani,editor,9,3,6,0,0,24.1,appl-pmc9118017; psyc-pmc13387593; psyc-pmc13737348,
 inst:00hj54h04,institution,The University of Texas at Austin,psych-behavior,,00hj54h04,institution,7,2,5,147,1,24.1,appl-pmc4881872; psyc-pmc13387593,nutr-pmc9005347
 inst:02j1m6098,institution,Duke-NUS Medical School,nutrition-epi,,02j1m6098,institution,6,2,4,11,0,24.1,nutr-pmc7434477; psyc-pmc8021922,psyc-pmc6534566
@@ -4254,8 +4285,8 @@ inst:040gcmg81,institution,National Cancer Institute,nutrition-epi,,040gcmg81,in
 inst:02b6qw903,institution,University of South Carolina,clinical-trials,,02b6qw903,institution,7,2,5,86,1,24.0,clin-pmc10193370; clin-pmc13676487,psyc-pmc6768340
 res:orcid:0000-0002-9426-7595,researcher,JoAnn E Manson,clinical-trials,Brigham and Women's Hospital,0000-0002-9426-7595,author,3,1,2,11,1,24.0,clin-pmc4452757,clin-pmc7217747
 inst_name:icahn school of medicine,institution,Icahn School of Medicine,nutrition-epi,,icahn school of medicine,institution,2,1,1,13,0,24.0,nutr-pmc6110194,ml-pmc9937466
+inst_name:neurological institute,institution,Neurological Institute,nutrition-epi,,neurological institute,institution,2,1,1,13,0,24.0,nutr-pmc7418996,clin-pmc10504081
 inst:01y2jtd41,institution,University of Wisconsin-Madison,psych-behavior,,01y2jtd41,institution,24,6,18,321,2,23.9,appl-pmc5947845; clin-pmc5811649; ml-pmc13012505; ml-pmc7288430; psyc-pmc5648830; psyc-pmc8881800,ml-pmc4530010
-inst_name:duke university medical center,institution,Duke University Medical Center,clinical-trials,,duke university medical center,institution,12,3,9,105,0,23.9,clin-pmc4593067; psyc-pmc5116348; psyc-pmc6986792,prec-pmc7770056
 inst_name:michigan state university college of human medicine,institution,Michigan State University College of Human Medicine,nutrition-epi,,michigan state university college of human medicine,institution,2,1,1,11,0,23.9,nutr-pmc8789799,clin-pmc6160434
 inst:02qskvh78,institution,University of Maryland Baltimore County,applied-econ,,02qskvh78,institution,2,1,1,11,0,23.9,byop-pmc10235066,ml-pmc7906913
 inst_name:university of michigan health system,institution,University of Michigan Health System,nutrition-epi,,university of michigan health system,institution,2,1,1,12,0,23.9,nutr-pmc10682563,psyc-pmc6345864
@@ -4281,6 +4312,7 @@ inst:008cfmj78,institution,Wyss Institute for Biologically Inspired Engineering,
 inst_name:the university of utah,institution,The University of Utah,psych-behavior,,the university of utah,institution,1,0,0,8,0,23.2,,clin-pmc13127915
 inst:02jzgtq86,institution,Dana-Farber Cancer Institute,clinical-trials,,02jzgtq86,institution,33,8,25,333,4,23.1,alzh-pmc3498958; appl-pmc5751831; appl-pmc7360574; appl-pmc9633462; clin-pmc10060155; clin-pmc5452069; nutr-pmc6440018; prec-pmc9156717,appl-pmc6277197
 inst_name:stanford university school of medicine,institution,Stanford University School of Medicine,clinical-trials,,stanford university school of medicine,institution,33,8,25,413,2,23.1,clin-pmc13497253; clin-pmc13726918; ml-pmc11564093; ml-pmc13658019; nutr-pmc6207919; nutr-pmc7191342; nutr-pmc7877611; psyc-pmc10545115,clin-pmc11381625
+inst:04b6x2g63,institution,Loyola University Chicago,applied-econ,,04b6x2g63,institution,7,2,5,36,1,23.1,appl-pmc5940825; educ-pmc13532900,prec-pmc6322352
 res:orcid:0000-0002-6585-1610,researcher,Susan Redline,nutrition-epi,Brigham and Women's Hospital,0000-0002-6585-1610,author,3,1,2,8,1,23.1,psyc-pmc13315775,nutr-pmc13089488
 res:orcid:0000-0002-5547-5084,researcher,Erin D Michos,nutrition-epi,Johns Hopkins University School of Medicine,0000-0002-5547-5084,author,4,1,2,8,0,23.1,nutr-pmc13558688,clin-pmc8408620
 inst:03q21mh05,institution,Cairo University,nutrition-epi,,03q21mh05,institution,2,1,1,3,0,23.1,nutr-pmc8358924,clin-pmc12903588
@@ -4291,7 +4323,7 @@ inst:00hj8s172,institution,Columbia University,psych-behavior,,00hj8s172,institu
 inst_name:yale university school of medicine,institution,Yale University School of Medicine,clinical-trials,,yale university school of medicine,institution,21,5,16,184,0,23.0,appl-pmc5358512; clin-pmc11405272; clin-pmc4396171; prec-pmc9018425; psyc-pmc5373497,prec-pmc9008115
 res:orcid:0000-0003-0787-5363,researcher,Jennifer Tetzlaff,nutrition-epi,University of Ottawa,0000-0003-0787-5363,author,6,2,4,1,0,23.0,nutr-pmc2707010; nutr-pmc2714672,nutr-pmc6959565
 inst:01yc7t268,institution,Washington University in St. Louis,nutrition-epi,,01yc7t268,institution,21,5,16,215,8,22.9,appl-pmc5940825; clin-pmc11949036; clin-pmc9671803; prec-pmc6376799; psyc-pmc12960516,ml-pmc4530010
-inst:05g3dte14,institution,Florida State University,psych-behavior,,05g3dte14,institution,3,1,2,75,2,22.9,psyc-pmc7431543,prec-pmc6322352
+inst:05g3dte14,institution,Florida State University,psych-behavior,,05g3dte14,institution,3,1,2,75,1,22.9,psyc-pmc7431543,prec-pmc6322352
 inst:034m6ke32,institution,Africa Health Research Institute,applied-econ,,034m6ke32,institution,2,1,1,2,0,22.9,appl-pmc10263318,psyc-pmc8635331
 inst_name:center for primary care,institution,Center for Primary Care,psych-behavior,,center for primary care,institution,2,1,1,2,0,22.9,psyc-pmc12905459,psyc-pmc6605853
 inst:05tcsqz68,institution,FIND,nutrition-epi,,05tcsqz68,institution,2,1,1,2,0,22.9,nutr-pmc11246789,nutr-pmc10154003
@@ -4305,8 +4337,8 @@ res:orcid:0000-0003-3689-554x,researcher,David Alan Bennett,alzheimers-neuro,Rus
 res:orcid:0000-0002-1522-8054,researcher,Ghassan K Abou-Alfa,clinical-trials,Memorial Sloan Kettering Cancer Center,0000-0002-1522-8054,author,3,1,2,7,0,22.8,clin-pmc6656521,clin-pmc11095598
 inst:0293rh119,institution,University of Oregon,applied-econ,,0293rh119,institution,3,1,2,54,0,22.8,appl-pmc11996998,ml-pmc8185074
 res:orcid:0000-0002-5099-0714,researcher,Ziad Ahmed Memish,nutrition-epi,Alfaisal University,0000-0002-5099-0714,author,3,1,2,7,0,22.8,nutr-pmc7155742,nutr-pmc7270596
-inst:04b6x2g63,institution,Loyola University Chicago,applied-econ,,04b6x2g63,institution,7,2,5,36,1,22.7,appl-pmc5940825; educ-pmc13532900,prec-pmc6322352
 inst:02k40bc56,institution,Indiana University Bloomington,applied-econ,,02k40bc56,institution,7,2,5,38,0,22.7,appl-pmc6886755; clin-pmc13822057,appl-pmc8344397
+inst_name:emory university rollins school of public health,institution,Emory University Rollins School of Public Health,applied-econ,,emory university rollins school of public health,institution,6,2,4,25,0,22.7,appl-pmc13177206; clin-pmc6296740,nutr-pmc9751124
 inst_name:department of biology teaching and learning university of minnesota minneapolis mn 55455,institution,"Department of Biology Teaching and Learning, University of Minnesota, Minneapolis, MN 55455.",education-policy,,department of biology teaching and learning university of minnesota minneapolis mn 55455,institution,3,1,2,13,0,22.7,educ-pmc5749958,educ-pmc5459265
 inst:02nkdxk79,institution,Virginia Commonwealth University,psych-behavior,,02nkdxk79,institution,13,3,10,152,0,22.6,appl-pmc5940825; psyc-pmc11226125; psyc-pmc5387810,appl-pmc6715650
 inst:00baak391,institution,National Human Genome Research Institute,ml-compbio,,00baak391,institution,7,2,5,29,0,22.6,appl-pmc5940825; ml-pmc7759466,huma-pmc5101944
@@ -4331,7 +4363,6 @@ inst_name:boston university school of medicine,institution,Boston University Sch
 res:orcid:0000-0001-5567-3147,researcher,Paul F Jacques,nutrition-epi,Tufts University,0000-0001-5567-3147,author,3,1,2,6,0,22.3,nutr-pmc8755080,nutr-pmc8417925
 inst:051fd9666,institution,Case Western Reserve University,clinical-trials,,051fd9666,institution,8,2,6,122,2,22.2,appl-pmc13588142; nutr-pmc8148035,prec-pmc6322352
 inst:01kta7d96,institution,McLean Hospital,ml-compbio,,01kta7d96,institution,3,1,2,27,3,22.2,ml-pmc12686399,alzh-pmc2173445
-inst:03xjacd83,institution,Cleveland Clinic,clinical-trials,,03xjacd83,institution,8,2,6,123,1,22.0,clin-pmc12713387; clin-pmc5359787,nutr-pmc9005347
 inst:047272k79,institution,The University of Western Australia,nutrition-epi,,047272k79,institution,7,2,5,12,1,21.9,clin-pmc7581899; clin-pmc7906655,prec-pmc6322352
 res:orcid:0000-0002-5355-8636,researcher,Gina M Peloso,nutrition-epi,Massachusetts General Hospital,0000-0002-5355-8636,author,3,1,2,5,2,21.9,nutr-pmc6107638,appl-pmc3419820
 res:orcid:0000-0002-7100-512x,researcher,Susan R. Heckbert,nutrition-epi,The Ohio State University Wexner Medical Center,0000-0002-7100-512x,author,3,1,2,5,2,21.9,nutr-pmc11098406,nutr-pmc9005347
@@ -4782,6 +4813,7 @@ res:name:secrest_scott,researcher,Scott Secrest,psych-behavior,Saint Louis Unive
 res:orcid:0000-0002-4922-2603,researcher,Sean P. David,nutrition-epi,Massachusetts General Hospital,0000-0002-4922-2603,author,2,1,1,0,0,21.6,nutr-pmc8989396,
 inst:003hsr719,institution,Sefako Makgatho Health Sciences University,nutrition-epi,,003hsr719,institution,2,1,1,0,0,21.6,nutr-pmc8137309,
 res:orcid:0000-0001-7074-9197,researcher,Senthil N Sambandam,nutrition-epi,University of Texas Southwestern Medical Center,0000-0001-7074-9197,author,2,1,1,0,0,21.6,nutr-pmc12754024,
+res:orcid:0000-0001-5202-9065,researcher,Serpil Cem Erzurum,nutrition-epi,Cleveland Clinic,0000-0001-5202-9065,author,2,1,1,0,0,21.6,nutr-pmc7418996,
 res:orcid:0009-0008-1432-8249,researcher,Seva Kashin,applied-econ,SIB Swiss Institute of Bioinformatics,0009-0008-1432-8249,author,2,1,1,0,0,21.6,appl-pmc5940825,
 res:orcid:0000-0002-1576-5394,researcher,Sharon A McGrath-Morrow,nutrition-epi,Children's Hospital of Philadelphia Division of Pulmonary Medicine and Sleep and Perelman School of Medicine,0000-0002-1576-5394,author,2,1,1,0,0,21.6,nutr-pmc13752825,
 inst:020rzx487,institution,Sheba Medical Center,nutrition-epi,,020rzx487,institution,2,1,1,0,0,21.6,nutr-pmc8863502,
@@ -4900,7 +4932,6 @@ inst_name:the children s hospital of philadelphia,institution,The Children's Hos
 inst:030qtrs05,institution,MRC Integrative Epidemiology Unit,applied-econ,,030qtrs05,institution,20,5,15,4,0,20.5,appl-pmc4516908; appl-pmc5434863; appl-pmc5711033; appl-pmc6734942; appl-pmc8159796,clin-pmc7610724
 inst:01tm6cn81,institution,University of Gothenburg,applied-econ,,01tm6cn81,institution,3,1,2,16,1,20.5,appl-pmc3538954,prec-pmc6322352
 res:orcid:0000-0001-8480-0977,researcher,Jean‐Marc Dewaele,humanities,"Birkbeck, University of London",0000-0001-8480-0977,author,4,1,3,31,0,20.5,huma-dewaele-2020-cdd88e,huma-saito-2018-fba3ea
-res:orcid:0000-0002-6112-0239,researcher,Tyler J VanderWeele,applied-econ,Harvard Medical School,0000-0002-6112-0239,author,4,1,3,21,0,20.5,appl-pmc8546498,nutr-pmc7590147
 inst:038p1ty61,institution,Jinyintan Hospital,nutrition-epi,,038p1ty61,institution,3,1,2,3,0,20.5,nutr-pmc8389999,prec-pmc7095418
 inst_name:the university of texas,institution,The University of Texas,clinical-trials,,the university of texas,institution,3,1,2,14,0,20.5,clin-pmc11612811,ml-pmc6783552
 inst:02t274463,institution,University of California Santa Barbara,applied-econ,,02t274463,institution,3,1,2,15,0,20.5,educ-pmc13532971,prec-pmc5500003
@@ -4920,7 +4951,6 @@ res:orcid:0000-0002-4621-9628,researcher,Yuyin Xiao,applied-econ,Stanford Univer
 inst:021018s57,institution,Universitat de Barcelona,nutrition-epi,,021018s57,institution,8,2,6,9,2,19.9,appl-pmc5940825; nutr-pmc12274115,prec-pmc6322352
 inst:03dbr7087,institution,University of Toronto,nutrition-epi,,03dbr7087,institution,15,3,12,46,4,19.8,clin-pmc9671803; educ-pmc13532971; nutr-pmc9671743,prec-pmc6322352
 inst:036wvzt09,institution,"Agency for Science, Technology and Research",nutrition-epi,,036wvzt09,institution,3,1,2,3,1,19.8,nutr-pmc7434477,prec-pmc6322352
-inst:04b6nzv94,institution,Brigham and Women's Hospital,nutrition-epi,,04b6nzv94,institution,73,15,57,530,31,19.7,appl-pmc4508075; appl-pmc5421751; appl-pmc5947845; appl-pmc6829981; appl-pmc7083974; clin-pmc12823426; clin-pmc4452757; ml-pmc12686399; ml-pmc9010379; nutr-pmc12550829; nutr-pmc13293927; nutr-pmc6157824; nutr-pmc9758170; psyc-pmc13315775; psyc-pmc8232345,ml-pmc4530010
 res:orcid:0000-0002-2664-5769,researcher,John A. Stamatoyannopoulos,ml-compbio,MIT Computer Science and Artificial Intelligence Laboratory,0000-0002-2664-5769,author,3,1,2,2,1,19.7,appl-pmc5940825,ml-pmc4530010
 res:orcid:0000-0002-8323-2514,researcher,Julian P. T. Higgins,applied-econ,University of Bristol,0000-0002-8323-2514,author,3,1,2,2,1,19.7,appl-pmc8546498,nutr-pmc8437678
 res:orcid:0000-0002-6197-9860,researcher,Ann Marie Navar,nutrition-epi,Northwestern University Chicago IL USA,0000-0002-6197-9860,author,3,1,2,2,0,19.7,nutr-pmc12132766,nutr-pmc8143399
@@ -4935,6 +4965,7 @@ inst_name:college of public health,institution,College of Public Health,nutritio
 inst:050q0kv47,institution,Centro de Investigación Biomédica en Red de Epidemiología y Salud Pública,nutrition-epi,,050q0kv47,institution,3,1,2,2,1,19.6,nutr-pmc12274115,appl-pmc3419820
 inst:00c7kvd80,institution,"Christian Medical College, Vellore",nutrition-epi,,00c7kvd80,institution,3,1,2,2,0,19.6,nutr-pmc7618301,nutr-pmc7832461
 inst_name:university of chicago medicine,institution,University of Chicago Medicine,nutrition-epi,,university of chicago medicine,institution,3,1,2,14,0,19.6,nutr-pmc7721629,clin-pmc11485243
+inst:04b6nzv94,institution,Brigham and Women's Hospital,nutrition-epi,,04b6nzv94,institution,74,15,58,529,31,19.5,appl-pmc4508075; appl-pmc5421751; appl-pmc5947845; appl-pmc6829981; appl-pmc7083974; clin-pmc12823426; clin-pmc4452757; ml-pmc12686399; ml-pmc9010379; nutr-pmc12550829; nutr-pmc13293927; nutr-pmc6157824; nutr-pmc9758170; psyc-pmc13315775; psyc-pmc8232345,ml-pmc4530010
 inst:02zhqgq86,institution,University of Hong Kong,nutrition-epi,,02zhqgq86,institution,8,2,6,16,0,19.5,clin-pmc7211500; psyc-pmc13079222,nutr-pmc7124523
 inst_name:oakland university,institution,Oakland University,psych-behavior,,oakland university,institution,3,1,2,11,0,19.5,appl-pmc12380269,psyc-pmc8996075
 inst:02g7kd627,institution,Villanova University,ml-compbio,,02g7kd627,institution,3,1,2,10,0,19.5,ml-pmc13012505,clin-pmc12983927
@@ -4958,7 +4989,7 @@ inst:00ae7jd04,institution,World Bank,nutrition-epi,,00ae7jd04,institution,3,1,2
 inst:01xf55557,institution,Altius Institute for Biomedical Sciences,ml-compbio,,01xf55557,institution,3,1,2,2,0,18.7,appl-pmc5940825,ml-pmc7422677
 inst:03rn0z073,institution,Ministry of Public Health,clinical-trials,,03rn0z073,institution,3,1,2,2,0,18.7,clin-pmc12784215,nutr-pmc8497022
 inst:05rrz2q74,institution,University of Kinshasa,nutrition-epi,,05rrz2q74,institution,3,1,2,2,0,18.7,nutr-pmc12823291,psyc-pmc8635331
-inst_name:university of illinois at urbana champaign,institution,University of Illinois at Urbana-Champaign,psych-behavior,,university of illinois at urbana champaign,institution,4,1,3,91,0,18.6,psyc-pmc6974516,psyc-pmc6336505
+inst_name:university of illinois at urbana champaign,institution,University of Illinois at Urbana-Champaign,psych-behavior,,university of illinois at urbana champaign,institution,4,1,3,91,1,18.6,psyc-pmc6974516,ml-pmc7713130
 inst:047426m28,institution,University of Illinois Urbana-Champaign,psych-behavior,,047426m28,institution,9,2,7,100,0,18.5,educ-pmc13229122; psyc-pmc6168033,ml-pmc7056644
 inst_name:fielding school of public health,institution,Fielding School of Public Health,psych-behavior,,fielding school of public health,institution,4,1,3,87,0,18.5,ml-pmc11424508,psyc-pmc6366976
 inst:054225q67,institution,Cancer Research UK,nutrition-epi,,054225q67,institution,3,1,2,1,1,18.4,nutr-pmc2020496,prec-pmc5864239
@@ -4992,6 +5023,7 @@ res:orcid:0000-0002-4994-3339,researcher,Ali H. Mokdad,nutrition-epi,University 
 res:orcid:0000-0002-3029-0462,researcher,Lijing L Yan,nutrition-epi,Duke Global Health Institute,0000-0002-3029-0462,author,4,1,3,6,0,17.9,psyc-pmc8168868,clin-pmc8115798
 res:orcid:0000-0002-5078-2173,researcher,Suman Chakrabarti,nutrition-epi,Institute for Health Metrics and Evaluation,0000-0002-5078-2173,author,4,1,3,6,0,17.9,nutr-pmc8500697,appl-pmc5724821
 inst:041kmwe10,institution,Imperial College London,nutrition-epi,,041kmwe10,institution,32,6,26,29,2,17.8,appl-pmc10155963; appl-pmc5434863; clin-pmc7619345; clin-pmc9631239; nutr-pmc7272159; nutr-pmc7453906,prec-pmc6322352
+inst:05xcyt367,institution,Loyola University Medical Center,clinical-trials,,05xcyt367,institution,3,1,2,8,0,17.8,psyc-pmc13293599,psyc-pmc6215963
 inst_name:washington university in saint louis,institution,Washington University in Saint Louis,nutrition-epi,,washington university in saint louis,institution,3,1,2,8,0,17.8,nutr-pmc8016176,prec-pmc7806634
 inst:04sjchr03,institution,Université Laval,psych-behavior,,04sjchr03,institution,4,1,3,6,1,17.7,psyc-pmc7751982,prec-pmc6322352
 inst:04vmvtb21,institution,Tulane University,psych-behavior,,04vmvtb21,institution,4,1,3,58,0,17.7,psyc-pmc7199703,nutr-pmc7440877
@@ -5044,6 +5076,7 @@ inst_name:washington university school of medicine in st louis,institution,Washi
 inst:01pxwe438,institution,McGill University,applied-econ,,01pxwe438,institution,10,2,8,24,2,16.4,appl-pmc5940825; appl-pmc8546498,appl-pmc3419820
 inst:03h2bh287,institution,Oxford University Hospitals NHS Trust,clinical-trials,,03h2bh287,institution,9,2,7,2,0,16.3,clin-pmc7619345; clin-pmc8439620,clin-pmc8648333
 inst:02jqj7156,institution,George Mason University,nutrition-epi,,02jqj7156,institution,4,1,3,76,0,16.3,ml-pmc10517008,psyc-pmc3589397
+inst_name:us department of veterans affairs,institution,U.S. Department of Veterans Affairs,nutrition-epi,,us department of veterans affairs,institution,4,1,3,12,0,16.3,nutr-pmc7877611,nutr-pmc7657526
 inst:02rjj2m04,institution,Vanderbilt-Ingram Cancer Center,clinical-trials,,02rjj2m04,institution,4,1,3,10,0,16.3,clin-pmc9671803,clin-pmc9018426
 inst:01e6qks80,institution,Dalhousie University,nutrition-epi,,01e6qks80,institution,4,1,3,7,0,16.2,clin-pmc8700283,nutr-pmc8676417
 res:orcid:0000-0003-3317-1319,researcher,Abdu A. Adamu,nutrition-epi,University of Washington,0000-0003-3317-1319,author,3,1,2,0,0,16.2,nutr-pmc8358924,
@@ -5139,7 +5172,6 @@ res:orcid:0000-0003-2069-2684,researcher,Nick J Andrews,nutrition-epi,London Sch
 res:orcid:0000-0003-0875-7596,researcher,Quique Bassat,nutrition-epi,Hospital Sant Joan de Déu Barcelona,0000-0003-0875-7596,author,4,1,3,2,0,15.7,nutr-pmc12274115,nutr-pmc7832073
 inst:01tgyzw49,institution,National University of Singapore,nutrition-epi,,01tgyzw49,institution,11,2,9,25,2,15.6,nutr-pmc7434477; psyc-pmc8021922,prec-pmc6322352
 inst:019621n74,institution,Public Health Institute,applied-econ,,019621n74,institution,4,1,3,11,0,15.6,appl-pmc5395172,nutr-pmc8676417
-inst_name:us department of veterans affairs,institution,U.S. Department of Veterans Affairs,nutrition-epi,,us department of veterans affairs,institution,4,1,3,12,0,15.6,nutr-pmc7877611,nutr-pmc7657526
 inst:02e7b5302,institution,Nanyang Technological University,nutrition-epi,,02e7b5302,institution,4,1,3,8,0,15.5,nutr-pmc7434477,prec-pmc7846766
 inst:02catss52,institution,European Bioinformatics Institute,applied-econ,,02catss52,institution,4,1,3,6,0,15.4,appl-pmc5940825,ml-pmc8387240
 inst:05qwgg493,institution,Boston University,ml-compbio,,05qwgg493,institution,12,2,10,191,5,15.3,ml-pmc9209452; nutr-pmc13629049,appl-pmc3419820
@@ -5197,7 +5229,7 @@ inst:03kgsv495,institution,Bar-Ilan University,psych-behavior,,03kgsv495,institu
 inst:02rhp5f96,institution,Mulago Hospital,clinical-trials,,02rhp5f96,institution,4,1,3,1,0,13.5,nutr-pmc12823291,psyc-pmc13052229
 inst:02yqqv993,institution,Sechenov University,clinical-trials,,02yqqv993,institution,4,1,3,1,0,13.5,clin-pmc7471804,prec-pmc7102627
 inst_name:texas institute for discovery education in science college of natural sciences university of texas at austin austin tx 78712,institution,"Texas Institute for Discovery Education in Science, College of Natural Sciences, University of Texas at Austin, Austin, TX 78712.",education-policy,,texas institute for discovery education in science college of natural sciences university of texas at austin austin tx 78712,institution,4,1,3,1,0,13.5,educ-pmc4710398,educ-pmc9508923
-inst:00cvxb145,institution,University of Washington,nutrition-epi,,00cvxb145,institution,99,14,85,766,14,13.4,appl-pmc5940825; appl-pmc9118017; clin-pmc12435667; clin-pmc12784215; clin-pmc7673220; clin-pmc9172784; nutr-pmc6961838; nutr-pmc7538106; nutr-pmc7616807; nutr-pmc8358924; nutr-pmc9998097; prec-pmc13412984; psyc-pmc5868812; psyc-pmc7790395,ml-pmc4530010
+inst:00cvxb145,institution,University of Washington,nutrition-epi,,00cvxb145,institution,99,14,85,766,13,13.4,appl-pmc5940825; appl-pmc9118017; clin-pmc12435667; clin-pmc12784215; clin-pmc7673220; clin-pmc9172784; nutr-pmc6961838; nutr-pmc7538106; nutr-pmc7616807; nutr-pmc8358924; nutr-pmc9998097; prec-pmc13412984; psyc-pmc5868812; psyc-pmc7790395,ml-pmc4530010
 res:orcid:0000-0002-1875-1801,researcher,Aleksandr Y. Aravkin,nutrition-epi,Institute for Health Metrics and Evaluation,0000-0002-1875-1801,author,11,2,9,1,0,13.4,nutr-pmc11120204; nutr-pmc8500697,appl-pmc8687557
 res:orcid:0000-0001-5365-8760,researcher,Stephen Burgess,applied-econ,MRC Integrative Epidemiology Unit,0000-0001-5365-8760,author,6,1,5,9,0,13.4,appl-pmc4516908,appl-pmc5506233
 res:name:abate_yohannes,researcher,Yohannes Habtegiorgis Abate,nutrition-epi,Institute for Health Metrics and Evaluation,name:abate_yohannes,author,10,2,8,0,0,13.3,nutr-pmc11120204; nutr-pmc11703702,
@@ -5489,6 +5521,7 @@ res:orcid:0000-0001-8358-8345,researcher,Charles B. Epstein,ml-compbio,Universit
 res:orcid:0000-0002-6090-7099,researcher,Chloé Sarnowski,ml-compbio,National Institutes of Health,0000-0002-6090-7099,author,1,0,1,1,1,0.0,,nutr-pmc9005347
 res:orcid:0000-0002-2318-0062,researcher,Chris Gardiner,nutrition-epi,Massachusetts General Hospital,0000-0002-2318-0062,author,1,0,1,1,1,0.0,,prec-pmc6322352
 res:orcid:0000-0002-6517-2984,researcher,Christophe Tzourio,ml-compbio,University of Eastern Finland,0000-0002-6517-2984,author,1,0,1,2,1,0.0,,nutr-pmc9005347
+res:orcid:0000-0002-2667-8624,researcher,Christopher J O'Donnell,psych-behavior,Brigham and Women's Hospital,0000-0002-2667-8624,author,1,0,1,2,1,0.0,,appl-pmc3419820
 res:name:weekes_colin,researcher,Colin D Weekes,clinical-trials,Memorial Sloan Kettering Cancer Center,name:weekes_colin,author,1,0,1,1,1,0.0,,clin-pmc12618236
 inst:02gfc7t72,institution,Consejo Superior de Investigaciones Científicas,nutrition-epi,,02gfc7t72,institution,1,0,1,2,1,0.0,,prec-pmc5864239
 res:orcid:0000-0002-2374-9204,researcher,Cornelia M. van Duijn,ml-compbio,Broad Institute of MIT and Harvard,0000-0002-2374-9204,author,1,0,1,2,1,0.0,,nutr-pmc9005347
@@ -5560,7 +5593,7 @@ res:orcid:0000-0003-3320-554x,researcher,Jaume Marrugat,ml-compbio,University of
 res:orcid:0000-0002-7046-6688,researcher,Jeffrey R. O’Connell,ml-compbio,National Institutes of Health,0000-0002-7046-6688,author,1,0,1,1,1,0.0,,nutr-pmc9005347
 res:orcid:0000-0002-3575-5468,researcher,Jennifer A Smith,ml-compbio,National Institutes of Health,0000-0002-3575-5468,author,1,0,1,5,1,0.0,,nutr-pmc9005347
 res:orcid:0000-0001-5678-4068,researcher,Jennifer Daubenmier,clinical-trials,University of California,0000-0001-5678-4068,author,1,0,1,3,1,0.0,,huma-pmc3096919
-res:orcid:0000-0002-2839-2611,researcher,John A. Spertus,applied-econ,Saint Luke's Mid America Heart Institute,0000-0002-2839-2611,author,1,0,1,2,1,0.0,,appl-pmc3419820
+res:orcid:0000-0002-2839-2611,researcher,John A. Spertus,applied-econ,Washington University,0000-0002-2839-2611,author,1,0,1,2,1,0.0,,appl-pmc3419820
 res:orcid:0000-0001-6124-439x,researcher,John F. Powell,nutrition-epi,Massachusetts General Hospital,0000-0001-6124-439x,author,1,0,1,1,1,0.0,,nutr-pmc9005347
 res:orcid:0000-0003-1158-6791,researcher,John N. Danesh,applied-econ,University of North Carolina at Chapel Hill,0000-0003-1158-6791,author,1,0,1,1,1,0.0,,appl-pmc3419820
 res:orcid:0000-0002-0585-9119,researcher,John W. Whitaker,ml-compbio,University of California San Diego,0000-0002-0585-9119,author,1,0,1,2,1,0.0,,ml-pmc4530010
@@ -5723,6 +5756,7 @@ res:orcid:0000-0002-5766-6247,researcher,Wonil Chung,psych-behavior,Harvard T.H.
 inst:02md09461,institution,World Bank Group,nutrition-epi,,02md09461,institution,1,0,1,2,1,0.0,,nutr-pmc7332255
 res:orcid:0000-0002-1196-5401,researcher,Wouter R. A. Meuleman,ml-compbio,University of California San Diego,0000-0002-1196-5401,author,1,0,1,2,1,0.0,,ml-pmc4530010
 res:orcid:0000-0001-6299-3763,researcher,Xuan-Mai T Nguyen,nutrition-epi,Harvard Medical School,0000-0001-6299-3763,author,1,0,1,1,1,0.0,,nutr-pmc12899092
+res:orcid:0000-0003-2120-3328,researcher,Yunfeng Huang,psych-behavior,Brigham and Women's Hospital,0000-0003-2120-3328,author,1,0,1,2,1,0.0,,nutr-pmc9005347
 res:orcid:0000-0002-0188-8094,researcher,Yuriko Katsumata,nutrition-epi,University of Kentucky,0000-0002-0188-8094,author,1,0,1,3,1,0.0,,nutr-pmc9005347
 res:orcid:0000-0002-4605-435x,researcher,Yvonne T. van der Schouw,ml-compbio,University of Münster,0000-0002-4605-435x,author,1,0,1,1,1,0.0,,appl-pmc3419820
 res:orcid:0000-0003-1202-4037,researcher,Zhizhuo Zhang,ml-compbio,University of California San Diego,0000-0003-1202-4037,author,1,0,1,2,1,0.0,,ml-pmc4530010
@@ -5836,6 +5870,7 @@ res:orcid:0000-0002-4215-9218,researcher,Brian Claggett,nutrition-epi,Harvard Me
 inst:04v54gj93,institution,Cambridge University Hospitals NHS Foundation Trust,clinical-trials,,04v54gj93,institution,4,0,4,0,0,0.0,,
 res:orcid:0000-0001-5317-968x,researcher,Christopher Paciorek,nutrition-epi,Imperial College London,0000-0001-5317-968x,author,4,0,4,0,0,0.0,,
 res:orcid:0000-0002-1408-7907,researcher,Christopher T Rentsch,nutrition-epi,London School of Hygiene & Tropical Medicine,0000-0002-1408-7907,author,4,0,4,4,0,0.0,,nutr-pmc7657526
+inst:02x4b0932,institution,Cleveland Clinic Lerner College of Medicine,alzheimers-neuro,,02x4b0932,institution,4,0,4,31,0,0.0,,alzh-pmc10210334
 inst_name:college of veterinary medicine,institution,College of Veterinary Medicine,applied-econ,,college of veterinary medicine,institution,4,0,4,155,0,0.0,,appl-pmc8260353
 res:orcid:0000-0001-6341-9595,researcher,David Watkins,nutrition-epi,University of Washington,0000-0001-6341-9595,author,4,0,4,1,0,0.0,,clin-pmc13059167
 res:orcid:0000-0002-9170-8447,researcher,Derrick Bennett,nutrition-epi,University of Oxford,0000-0002-9170-8447,author,4,0,4,0,0,0.0,,
@@ -5969,7 +6004,6 @@ res:orcid:0000-0002-1984-4014,researcher,Christopher Green,clinical-trials,NIHR 
 res:orcid:0000-0003-4181-2315,researcher,Christopher James Arthur Duncan,clinical-trials,Sheffield Teaching Hospitals NHS Foundation Trust,0000-0003-4181-2315,author,3,0,3,1,0,0.0,,clin-pmc8648333
 res:name:troeger_christopher,researcher,Christopher Troeger,nutrition-epi,Institute for Health Metrics and Evaluation,name:troeger_christopher,author,3,0,3,1,0,0.0,,ml-pmc8110547
 res:orcid:0000-0001-8259-9245,researcher,Clary B. Clish,ml-compbio,Broad Institute of MIT and Harvard,0000-0001-8259-9245,author,3,0,3,3,0,0.0,,prec-pmc13742171
-inst:02x4b0932,institution,Cleveland Clinic Lerner College of Medicine,alzheimers-neuro,,02x4b0932,institution,3,0,3,32,0,0.0,,alzh-pmc10210334
 res:orcid:0000-0001-6897-3157,researcher,Cory N Spencer,nutrition-epi,University of Washington,0000-0001-6897-3157,author,3,0,3,0,0,0.0,,
 res:name:erickson_craig,researcher,Craig A Erickson,clinical-trials,University of Cincinnati College of Medicine,name:erickson_craig,author,3,0,3,3,0,0.0,,psyc-pmc10061375
 res:orcid:0000-0003-3510-0709,researcher,Cyrus C. Cooper,nutrition-epi,Sun Yat-sen University,0000-0003-3510-0709,author,3,0,3,0,0,0.0,,
@@ -6332,6 +6366,7 @@ res:name:harris_ashley,researcher,Ashley A Harris,nutrition-epi,Babcock Universi
 res:name:akrami_ashley,researcher,Ashley E Akrami,nutrition-epi,University of Washington,name:akrami_ashley,author,2,0,2,0,0,0.0,,
 res:orcid:0000-0003-4770-9319,researcher,Ashraf N. Abdalla,nutrition-epi,Massachusetts General Hospital,0000-0003-4770-9319,author,2,0,2,0,0,0.0,,
 res:orcid:0000-0001-6433-1931,researcher,Atte Meretoja,nutrition-epi,University of Occupational and Environmental Health Japan,0000-0001-6433-1931,author,2,0,2,0,0,0.0,,
+res:name:malhotra_atul,researcher,Atul Malhotra,applied-econ,University of California San Diego,name:malhotra_atul,author,2,0,2,5,0,0.0,,clin-pmc12931678
 res:orcid:0000-0001-7739-1300,researcher,Aung Soe Htet,ml-compbio,The University of Western Australia,0000-0001-7739-1300,author,2,0,2,0,0,0.0,,
 res:orcid:0000-0001-6428-6755,researcher,Aurelio Tobías,nutrition-epi,World Bank,0000-0001-6428-6755,author,2,0,2,0,0,0.0,,
 res:name:gray_authia,researcher,Authia P Gray,nutrition-epi,University of Washington,name:gray_authia,author,2,0,2,3,0,0.0,,nutr-pmc8841637
@@ -6886,7 +6921,6 @@ res:orcid:0000-0003-1503-0264,researcher,Lope Hugo Barrero,nutrition-epi,Univers
 res:orcid:0000-0001-7774-548x,researcher,Lorenzo Monasta,nutrition-epi,University of Occupational and Environmental Health Japan,0000-0001-7774-548x,author,2,0,2,0,0,0.0,,
 res:orcid:0000-0002-8513-2218,researcher,Louisa J Degenhardt,nutrition-epi,University of Occupational and Environmental Health Japan,0000-0002-8513-2218,author,2,0,2,0,0,0.0,,
 inst_name:loyola university,institution,Loyola University,clinical-trials,,loyola university,institution,2,0,2,1,0,0.0,,psyc-pmc6593869
-inst:05xcyt367,institution,Loyola University Medical Center,clinical-trials,,05xcyt367,institution,2,0,2,9,0,0.0,,psyc-pmc6215963
 res:orcid:0000-0001-5710-3914,researcher,Luca Ronfani,nutrition-epi,University of Occupational and Environmental Health Japan,0000-0001-5710-3914,author,2,0,2,1,0,0.0,,nutr-pmc8617338
 res:name:earl_lucas,researcher,Lucas Earl,nutrition-epi,University of Washington,name:earl_lucas,author,2,0,2,0,0,0.0,,
 res:orcid:0000-0003-3230-4909,researcher,Lucia Hug,psych-behavior,"Division of Data, Analytics, Planning and Monitoring, UNICEF, New York, NY, USA",0000-0003-3230-4909,author,2,0,2,0,0,0.0,,
@@ -7648,6 +7682,7 @@ res:orcid:0000-0003-4549-5177,researcher,Amy L McKenzie,clinical-trials,The Ohio
 res:orcid:0000-0003-3832-2024,researcher,Amy M Valent,clinical-trials,Oregon Health & Science University,0000-0003-3832-2024,author,1,0,1,2,0,0.0,,nutr-pmc13344307
 res:editor:amy michelle debaets,researcher,Amy Michelle DeBaets,psych-behavior,Rollins School of Public Health,editor:amy michelle debaets,editor,1,0,1,0,0,0.0,,
 res:orcid:0000-0002-4961-3954,researcher,Amy R Sterling,ml-compbio,Princeton Neuroscience Institute,0000-0002-4961-3954,author,1,0,1,0,0,0.0,,
+res:orcid:0000-0002-1216-1448,researcher,Amy S Nowacki,applied-econ,Cleveland Clinic Lerner College of Medicine,0000-0002-1216-1448,author,1,0,1,1,0,0.0,,nutr-pmc6107177
 res:name:bowles_amy,researcher,Amy S. Bowles,clinical-trials,Newcastle University,name:bowles_amy,author,1,0,1,1,0,0.0,,educ-ej1131516
 res:orcid:0000-0001-8670-3644,researcher,Ana C Ricardo,nutrition-epi,College of Nursing,0000-0001-8670-3644,author,1,0,1,1,0,0.0,,nutr-pmc5976857
 res:orcid:0000-0001-6854-140x,researcher,Ana M Abrantes,clinical-trials,Women & Infants Hospital of Rhode Island,0000-0001-6854-140x,author,1,0,1,2,0,0.0,,clin-pmc12415028
@@ -7696,6 +7731,7 @@ res:orcid:0000-0001-6182-4677,researcher,Ankit N Khambhati,psych-behavior,Univer
 inst_name:ann robert lurie children s hospital of chicago,institution,Ann & Robert Lurie Children's Hospital of Chicago,applied-econ,,ann robert lurie children s hospital of chicago,institution,1,0,1,0,0,0.0,,
 res:editor:ann duerr,researcher,Ann Duerr,clinical-trials,Boston University School of Medicine,editor:ann duerr,editor,1,0,1,0,0,0.0,,
 res:orcid:0000-0002-7948-8349,researcher,Ann K Lal,clinical-trials,Loyola University Medical Center,0000-0002-7948-8349,author,1,0,1,0,0,0.0,,
+res:orcid:0000-0001-5683-3923,researcher,Anna C Ferreira,psych-behavior,Medical University of South Carolina (MUSC),0000-0001-5683-3923,author,1,0,1,1,0,0.0,,clin-pmc13079437
 res:orcid:0000-0001-8086-0331,researcher,Anna C Schapiro,psych-behavior,University of Wisconsin-Madison,0000-0001-8086-0331,author,1,0,1,1,0,0.0,,psyc-pmc5591792
 res:orcid:0000-0001-6916-4255,researcher,Anna C Snavely,clinical-trials,University of Maryland,0000-0001-6916-4255,author,1,0,1,2,0,0.0,,psyc-pmc13385343
 res:name:chang_anna,researcher,Anna C-S Chang,clinical-trials,Stanford University,name:chang_anna,author,1,0,1,4,0,0.0,,educ-ej1015754
@@ -7757,7 +7793,6 @@ res:name:amidi_asra,researcher,Asra Amidi,applied-econ,Old Dominion University,n
 res:name:ferrara_assiamira,researcher,Assiamira Ferrara,clinical-trials,"Division of Research, Kaiser Permanente Northern California, Oakland, CA, USA",name:ferrara_assiamira,author,1,0,1,3,0,0.0,,nutr-pmc13445271
 res:orcid:0000-0002-6263-1436,researcher,Atsushi Nakajima,clinical-trials,University of California San Diego,0000-0002-6263-1436,author,1,0,1,0,0,0.0,,
 res:orcid:0000-0002-2130-1246,researcher,Atul Deodhar,psych-behavior,Swedish Medical Center and University of Washington,0000-0002-2130-1246,author,1,0,1,4,0,0.0,,clin-pmc5850296
-res:name:malhotra_atul,researcher,Atul Malhotra,applied-econ,University of California San Diego,name:malhotra_atul,author,1,0,1,6,0,0.0,,clin-pmc12920140
 inst_name:autism and neurodevelopmental disorders institute,institution,Autism and Neurodevelopmental Disorders Institute,clinical-trials,,autism and neurodevelopmental disorders institute,institution,1,0,1,0,0,0.0,,
 res:orcid:0000-0003-4864-4182,researcher,Ayaga Agula Bawah,applied-econ,Harvard School of Public Health,0000-0003-4864-4182,author,1,0,1,2,0,0.0,,nutr-pmc7470795
 res:orcid:0000-0002-8441-1741,researcher,Ayah Zirikly,ml-compbio,George Washington University,0000-0002-8441-1741,author,1,0,1,3,0,0.0,,ml-pmc13507256
@@ -7777,7 +7812,6 @@ res:name:khaidakov_barbara,researcher,Barbara Khaidakov,clinical-trials,Clevelan
 res:orcid:0000-0002-7335-1325,researcher,Barbara L Andersen,psych-behavior,Ohio State University Comprehensive Cancer Center,0000-0002-7335-1325,author,1,0,1,0,0,0.0,,
 res:orcid:0000-0002-2168-3117,researcher,Bardach L,education-policy,"University of Potsdam, Education Department, Potsdam, Germany.",0000-0002-2168-3117,author,1,0,1,1,0,0.0,,educ-pmc11217503
 res:init:barlow_g,researcher,Barlow G,clinical-trials,,init:barlow_g,author,1,0,1,1,0,0.0,,educ-pmc11198754
-res:orcid:0000-0001-9375-0596,researcher,Barry A Borlaug,clinical-trials,Mayo Clinic,0000-0001-9375-0596,author,1,0,1,3,0,0.0,,nutr-pmc8604725
 res:name:graubard_barry,researcher,Barry I Graubard,nutrition-epi,National Cancer Institute,name:graubard_barry,author,1,0,1,5,0,0.0,,psyc-pmc6098142
 res:orcid:0000-0002-7618-3144,researcher,Barton W Palmer,nutrition-epi,Sam and Rose Stein Institute for Research on Aging,0000-0002-7618-3144,author,1,0,1,0,0,0.0,,
 res:name:kuppermann_baruch,researcher,Baruch D Kuppermann,clinical-trials,Gavin Herbert Eye Institute,name:kuppermann_baruch,author,1,0,1,0,0,0.0,,
@@ -7794,6 +7828,7 @@ res:orcid:0000-0003-4544-3158,researcher,Benjamin D Pollock,nutrition-epi,Mayo C
 res:orcid:0000-0001-5399-1483,researcher,Benjamin D Renelus,nutrition-epi,Wake Forest School of Medicine,0000-0001-5399-1483,author,1,0,1,0,0,0.0,,
 res:orcid:0000-0001-9652-6653,researcher,Benjamin Daniels,nutrition-epi,Johns Hopkins University,0000-0001-9652-6653,author,1,0,1,1,0,0.0,,appl-pmc9188269
 res:orcid:0000-0002-6856-6575,researcher,Benjamin H Strauss,applied-econ,Princeton,0000-0002-6856-6575,author,1,0,1,0,0,0.0,,
+res:editor:benjamin henwood,researcher,Benjamin Henwood,applied-econ,Carl H. Lindner College of Business,editor:benjamin henwood,editor,1,0,1,0,0,0.0,,
 res:orcid:0000-0002-7647-1808,researcher,Benjamin Littenberg,nutrition-epi,University of Vermont College of Medicine,0000-0002-7647-1808,author,1,0,1,1,0,0.0,,appl-pmc5487054
 res:editor:benjamin lopman,researcher,Benjamin Lopman,applied-econ,University of North Carolina,editor:benjamin lopman,editor,1,0,1,0,0,0.0,,
 res:orcid:0000-0003-2610-2884,researcher,Benjamin Parrell,psych-behavior,University of Wisconsin-Madison,0000-0003-2610-2884,author,1,0,1,0,0,0.0,,
@@ -7920,11 +7955,11 @@ inst:01j8e0j24,institution,California State University San Marcos,applied-econ,,
 res:init:cameron_ce,researcher,Cameron CE,education-policy,"Center for Advanced Study of Teaching and Learning, University of Virginia Charlottesville, VA, USA.",init:cameron_ce,author,1,0,1,1,0,0.0,,educ-pmc10809402
 res:orcid:0000-0003-4456-3780,researcher,Caporale N,education-policy,"Center for the Study of Higher & Postsecondary Education, University of Michigan, 2117 School of Education Building, 610 E University Ave, Ann Arbor, MI 48109 U",0000-0003-4456-3780,author,1,0,1,5,0,0.0,,educ-pmc6007775
 res:orcid:0000-0001-8920-8075,researcher,Cara C Lewis,psych-behavior,University of Montana,0000-0001-8920-8075,author,1,0,1,5,0,0.0,,psyc-pmc5956960
-res:orcid:0000-0003-0468-8271,researcher,Cara Joyce,nutrition-epi,Rush University Medical Center,0000-0003-0468-8271,author,1,0,1,3,0,0.0,,psyc-pmc13293599
 res:orcid:0000-0002-9959-5221,researcher,Cari Jo Clark,applied-econ,Emory University,0000-0002-9959-5221,author,1,0,1,1,0,0.0,,psyc-pmc6978474
 inst_name:carilion clinic,institution,Carilion Clinic,clinical-trials,,carilion clinic,institution,1,0,1,2,0,0.0,,clin-pmc12599932
 res:name:cascio_carissa,researcher,Carissa J Cascio,psych-behavior,Vanderbilt University,name:cascio_carissa,author,1,0,1,2,0,0.0,,psyc-pmc9355318
 res:orcid:0000-0001-5053-958x,researcher,Carissa L Lange,nutrition-epi,Icahn School of Medicine at Mount Sinai,0000-0001-5053-958x,author,1,0,1,0,0,0.0,,
+inst_name:carl h lindner college of business,institution,Carl H. Lindner College of Business,applied-econ,,carl h lindner college of business,institution,1,0,1,0,0,0.0,,
 inst_name:carle illinois college of medicine,institution,Carle Illinois College of Medicine,applied-econ,,carle illinois college of medicine,institution,1,0,1,19,0,0.0,,clin-pmc10460693
 res:orcid:0000-0002-6895-6071,researcher,Carlos King Ho Wong,nutrition-epi,Laboratory of Data Discovery for Health,0000-0002-6895-6071,author,1,0,1,1,0,0.0,,appl-pmc13284438
 res:editor:carlton evans,researcher,Carlton Evans,nutrition-epi,Johns Hopkins University,editor:carlton evans,editor,1,0,1,0,0,0.0,,
@@ -7933,7 +7968,7 @@ res:orcid:0000-0002-1903-4345,researcher,Carly Moser,clinical-trials,Vanderbilt 
 res:orcid:0000-0003-2700-9593,researcher,Carmen R Isasi,psych-behavior,University of North Carolina,0000-0003-2700-9593,author,1,0,1,3,0,0.0,,nutr-pmc13847108
 inst_name:carney institute for brain science,institution,Carney Institute for Brain Science,psych-behavior,,carney institute for brain science,institution,1,0,1,11,0,0.0,,psyc-pmc7884731
 res:name:malte_carol,researcher,Carol A Malte,applied-econ,University of Utah School of Medicine,name:malte_carol,author,1,0,1,1,0,0.0,,appl-pmc12267076
-res:name:decker_carole,researcher,Carole Decker,applied-econ,Saint Luke's Mid America Heart Institute,name:decker_carole,author,1,0,1,0,0,0.0,,
+res:name:decker_carole,researcher,Carole Decker,applied-econ,Washington University,name:decker_carole,author,1,0,1,0,0,0.0,,
 res:orcid:0000-0002-7489-0232,researcher,Caroline Atyeo,preclinical-bio,Massachusetts General Hospital,0000-0002-7489-0232,author,1,0,1,2,0,0.0,,ml-pmc9067624
 res:orcid:0000-0002-5514-9502,researcher,Caroline Brall,psych-behavior,Stanford University,0000-0002-5514-9502,author,1,0,1,0,0,0.0,,
 res:orcid:0000-0002-8029-1922,researcher,Caroline M Apovian,clinical-trials,Tufts Medical Center,0000-0002-8029-1922,author,1,0,1,2,0,0.0,,appl-pmc8252728
@@ -8120,7 +8155,7 @@ res:editor:dan hart,researcher,Dan Hart,education-policy,Southwest University,ed
 res:orcid:0000-0002-4066-3058,researcher,Dan Sperber,humanities,Centre National de la Recherche Scientifique,0000-0002-4066-3058,author,1,0,1,6,0,0.0,,huma-sperber-2002-102870
 inst_name:dana farber cancer institute boston massachusetts usa,institution,Dana Farber Cancer Institute Boston Massachusetts USA,clinical-trials,,dana farber cancer institute boston massachusetts usa,institution,1,0,1,1,0,0.0,,nutr-pmc13418855
 res:orcid:0000-0002-9259-8817,researcher,Dana Pe'er,ml-compbio,Cornell University,0000-0002-9259-8817,author,1,0,1,3,0,0.0,,ml-pmc7549125
-res:orcid:0009-0005-1894-5373,researcher,Dana Saleh,nutrition-epi,Morsani College of Medicine,0009-0005-1894-5373,author,1,0,1,3,0,0.0,,nutr-pmc13675406
+res:orcid:0009-0005-1894-5373,researcher,Dana Saleh,nutrition-epi,Morsani College of Medicine,0009-0005-1894-5373,author,1,0,1,3,0,0.0,,nutr-pmc13181701
 res:orcid:0000-0001-9844-0597,researcher,Daniel A Enquobahrie,nutrition-epi,University of Washington,0000-0001-9844-0597,author,1,0,1,4,0,0.0,,nutr-pmc9269995
 res:orcid:0000-0003-2351-9115,researcher,Daniel A Mulrooney,clinical-trials,St. Jude Children's Research Hospital,0000-0003-2351-9115,author,1,0,1,0,0,0.0,,
 res:orcid:0000-0001-7682-6106,researcher,Daniel A Rodriguez,nutrition-epi,Drexel Dornsife School of Public Health,0000-0001-7682-6106,author,1,0,1,2,0,0.0,,ml-pmc6981133
@@ -8826,7 +8861,6 @@ inst_name:institute for healthcare policy innovation,institution,Institute for H
 inst_name:institute for immunology,institution,Institute for Immunology,applied-econ,,institute for immunology,institution,1,0,1,18,0,0.0,,prec-pmc6713202
 inst_name:institute for implementation science in population health isph,institution,Institute for Implementation Science in Population Health (ISPH),nutrition-epi,,institute for implementation science in population health isph,institution,1,0,1,2,0,0.0,,nutr-pmc11669810
 inst_name:institute for informatics,institution,Institute for Informatics,nutrition-epi,,institute for informatics,institution,1,0,1,11,0,0.0,,psyc-pmc7410237
-inst_name:institute for quantitative social science,institution,Institute for Quantitative Social Science,psych-behavior,,institute for quantitative social science,institution,1,0,1,15,0,0.0,,psyc-pmc8097094
 inst_name:institute for regenerative medicine texas a m university college of medicine,institution,"Institute for Regenerative Medicine, Texas A&M University College of Medicine",psych-behavior,,institute for regenerative medicine texas a m university college of medicine,institution,1,0,1,0,0,0.0,,
 inst_name:institute for school development research ifs technical university of dortmund dortmund germany,institution,"Institute for School Development Research (IFS), Technical University of Dortmund Dortmund, Germany.",education-policy,,institute for school development research ifs technical university of dortmund dortmund germany,institution,1,0,1,0,0,0.0,,
 inst_name:institute for systems genetics,institution,Institute for Systems Genetics,clinical-trials,,institute for systems genetics,institution,1,0,1,6,0,0.0,,prec-pmc6386581
@@ -8907,6 +8941,7 @@ res:orcid:0000-0001-7675-8879,researcher,Janell L Mensinger,psych-behavior,M. Lo
 res:orcid:0000-0002-9121-886x,researcher,Janet A Novotny,clinical-trials,College of Health Sciences,0000-0002-9121-886x,author,1,0,0,2,0,0.0,,appl-pmc12430103
 res:editor:janet batzli,researcher,Janet Batzli,education-policy,"Department of Biological Sciences, University of Calgary, Calgary, AB T2N 1N4, Canada.",editor:janet batzli,editor,1,0,1,0,0,0.0,,
 res:name:tate_janet,researcher,Janet P Tate,nutrition-epi,U.S. Department of Veterans Affairs,name:tate_janet,author,1,0,1,2,0,0.0,,nutr-pmc7657526
+res:orcid:0000-0002-4177-6986,researcher,Jared N Schachner,applied-econ,Carl H. Lindner College of Business,0000-0002-4177-6986,author,1,0,1,0,0,0.0,,
 res:orcid:0000-0002-2285-9356,researcher,Jared T Beaver,applied-econ,and Fisheries Management Texas A&M University College Station Texas USA,0000-0002-2285-9356,author,1,0,1,1,0,0.0,,appl-pmc12798857
 res:orcid:0000-0003-2562-2394,researcher,Jasmine L Hect,psych-behavior,Tilburg University,0000-0003-2562-2394,author,1,0,1,2,0,0.0,,psyc-pmc8357800
 res:orcid:0000-0002-5020-4189,researcher,Jason C You,psych-behavior,Thomas Jefferson University,0000-0002-5020-4189,author,1,0,1,0,0,0.0,,
@@ -9483,6 +9518,7 @@ res:editor:matteo rota,researcher,Matteo Rota,applied-econ,Institute for Health 
 res:orcid:0000-0002-4237-7872,researcher,Matthew B. Winn,applied-econ,University of Minnesota,0000-0002-4237-7872,author,1,0,1,1,0,0.0,,appl-pmc5051669
 res:orcid:0000-0002-0229-3199,researcher,Matthew Butler,clinical-trials,Oregon Health & Science University,0000-0002-0229-3199,author,1,0,1,3,0,0.0,,appl-pmc8211081
 res:orcid:0000-0002-2273-2160,researcher,Matthew C Lohman,nutrition-epi,Dartmouth-Hitchcock Medical Center,0000-0002-2273-2160,author,1,0,1,4,0,0.0,,appl-pmc5334729
+res:orcid:0000-0003-0362-1526,researcher,Matthew D Alvin,applied-econ,Cleveland Clinic Lerner College of Medicine,0000-0003-0362-1526,author,1,0,1,0,0,0.0,,
 res:orcid:0000-0001-7655-9378,researcher,Matthew D Galsky,clinical-trials,Tisch Cancer Institute,0000-0001-7655-9378,author,1,0,1,4,0,0.0,,clin-pmc12353837
 res:name:mchugh_matthew,researcher,Matthew D McHugh,applied-econ,University of Pennsylvania,name:mchugh_matthew,author,1,0,1,5,0,0.0,,psyc-pmc7828279
 res:orcid:0009-0008-3661-2689,researcher,Matthew E Hays,psych-behavior,Indiana University School of Medicine,0009-0008-3661-2689,author,1,0,1,1,0,0.0,,psyc-pmc13331749
@@ -9523,6 +9559,7 @@ inst_name:medical psychological center the second xiangya hospital central south
 inst_name:medical psychological institute central south university changsha china,institution,"Medical Psychological Institute, Central South University, Changsha, China.",education-policy,,medical psychological institute central south university changsha china,institution,1,0,1,1,0,0.0,,educ-pmc7578736
 inst_name:medical research council integrative epidemiology unit university of bristol bristol bs8 2bn uk,institution,"Medical Research Council Integrative Epidemiology Unit, University of Bristol, Bristol, BS8 2BN, UK.",education-policy,,medical research council integrative epidemiology unit university of bristol bristol bs8 2bn uk,institution,1,0,1,0,0,0.0,,
 inst_name:medical university innsbruck,institution,Medical University Innsbruck,clinical-trials,,medical university innsbruck,institution,1,0,1,0,0,0.0,,
+inst_name:medical university of south carolina musc,institution,Medical University of South Carolina (MUSC),psych-behavior,,medical university of south carolina musc,institution,1,0,1,3,0,0.0,,clin-pmc10518503
 res:editor:meena m balgopal etp,researcher,"Meena M. Balgopal EtP,",education-policy,Western Michigan University,editor:meena m balgopal etp,editor,1,0,1,0,0,0.0,,
 res:orcid:0000-0002-4227-5833,researcher,Megan Cherewick,psych-behavior,Colorado School of Public Health,0000-0002-4227-5833,author,1,0,1,1,0,0.0,,psyc-pmc11687749
 res:orcid:0000-0001-7937-5304,researcher,Megan E Crawford,applied-econ,Bon Secours Mercy Health-St. Mary's Hospital,0000-0001-7937-5304,author,1,0,1,0,0,0.0,,
@@ -9887,7 +9924,7 @@ res:name:chan_pui,researcher,Pui Ying Chan,applied-econ,New York City Department
 res:orcid:0000-0002-0274-6653,researcher,Puja Agarwal,nutrition-epi,Rush Institute for Healthy Aging,0000-0002-0274-6653,author,1,0,1,5,0,0.0,,nutr-pmc11497672
 res:orcid:0000-0001-5988-2894,researcher,Purnima Menon,nutrition-epi,Johns Hopkins University,0000-0001-5988-2894,author,1,0,1,9,0,0.0,,clin-pmc5079648
 res:name:shivaram_pushpa,researcher,Pushpa Shivaram,clinical-trials,Children's Hospital Los Angeles,name:shivaram_pushpa,author,1,0,1,0,0,0.0,,
-res:orcid:0009-0005-4075-6173,researcher,Puya Alikhani,nutrition-epi,Morsani College of Medicine,0009-0005-4075-6173,author,1,0,1,4,0,0.0,,nutr-pmc13675406
+res:orcid:0009-0005-4075-6173,researcher,Puya Alikhani,nutrition-epi,Morsani College of Medicine,0009-0005-4075-6173,author,1,0,1,4,0,0.0,,nutr-pmc13181701
 res:name:jung_pyunggang,researcher,Pyung-Gang Jung,education-policy,,name:jung_pyunggang,author,1,0,1,1,0,0.0,,educ-ej1146377
 res:name:alizai_qaidar,researcher,Qaidar Alizai,nutrition-epi,The Ohio State University Wexner Medical Center and James Comprehensive Cancer Center,name:alizai_qaidar,author,1,0,1,2,0,0.0,,appl-pmc13588366
 res:orcid:0000-0003-1343-1494,researcher,Qi Dai,nutrition-epi,Tennessee State University,0000-0003-1343-1494,author,1,0,1,2,0,0.0,,clin-pmc12799418
@@ -9975,7 +10012,6 @@ res:orcid:0000-0002-4912-4499,researcher,Richard C Kevin,psych-behavior,The Univ
 res:orcid:0000-0001-6587-0582,researcher,Richard D Palmiter,applied-econ,Howard Hughes Medical Institute,0000-0001-6587-0582,author,1,0,1,2,0,0.0,,prec-pmc2840225
 res:editor:richard david evans,researcher,Richard David Evans,psych-behavior,Massachusetts General Hospital,editor:richard david evans,editor,1,0,1,0,0,0.0,,
 res:editor:richard g,researcher,Richard G,psych-behavior,Harvard Medical School,editor:richard g,editor,1,0,1,0,0,0.0,,
-res:orcid:0000-0002-9027-4253,researcher,Richard G Cowden,ml-compbio,Harvard Medical School,0000-0002-9027-4253,author,1,0,1,8,0,0.0,,appl-pmc12042347
 res:orcid:0000-0003-3478-4483,researcher,Richard J Zeifman,clinical-trials,USA. jordan.sloshower@yale.edu,0000-0003-3478-4483,author,1,0,1,3,0,0.0,,clin-pmc9009076
 res:name:scheffler_richard,researcher,Richard M Scheffler,applied-econ,Institute for Health and Aging,name:scheffler_richard,author,1,0,1,2,0,0.0,,appl-pmc5291995
 res:editor:richard m shiffrin,researcher,Richard M. Shiffrin,education-policy,"Empirical Inference Department, Max Planck Institute for Intelligent Systems, 72076 Tübingen, Germany.",editor:richard m shiffrin,editor,1,0,1,0,0,0.0,,
@@ -10073,7 +10109,6 @@ res:orcid:0000-0003-4095-2180,researcher,Sai Datta Mikkilineni,psych-behavior,Un
 res:orcid:0000-0002-9785-7929,researcher,Sai Ma,ml-compbio,Yale University,0000-0002-9785-7929,author,1,0,1,4,0,0.0,,ml-pmc11839466
 res:orcid:0000-0002-8992-2946,researcher,Saif Khairat,applied-econ,University of North Carolina at Chapel Hill,0000-0002-8992-2946,author,1,0,1,5,0,0.0,,clin-pmc12856392
 res:editor:saima aleem,researcher,Saima Aleem,psych-behavior,University of Wisconsin-Madison,editor:saima aleem,editor,1,0,1,0,0,0.0,,
-inst_name:saint luke s mid america heart institute,institution,Saint Luke's Mid America Heart Institute,applied-econ,,saint luke s mid america heart institute,institution,1,0,1,10,0,0.0,,nutr-pmc8604725
 res:editor:sakamuri v reddy,researcher,Sakamuri V. Reddy,psych-behavior,Boston University School of Medicine,editor:sakamuri v reddy,editor,1,0,1,0,0,0.0,,
 res:orcid:0000-0003-0180-349x,researcher,Salim S Hayek,nutrition-epi,University of Michigan,0000-0003-0180-349x,author,1,0,1,4,0,0.0,,clin-pmc7525342
 res:name:davies_sally,researcher,Sally C. Davies,clinical-trials,,name:davies_sally,author,1,0,1,2,0,0.0,,appl-pmc7524538
@@ -10340,6 +10375,7 @@ res:name:belle_steven,researcher,Steven H Belle,clinical-trials,Washington Unive
 res:name:shaha_steven,researcher,Steven H. Shaha,education-policy,,name:shaha_steven,author,1,0,1,5,0,0.0,,educ-ej1050979
 res:orcid:0000-0002-2504-7601,researcher,Steven K Sutton,nutrition-epi,"Department of Health Outcomes & Behavior, Moffitt Cancer Center, 12902 USF Magnolia Drive, Tampa, FL, 33612, U",0000-0002-2504-7601,author,1,0,1,3,0,0.0,,clin-pmc11966069
 res:orcid:0000-0001-5928-2127,researcher,Steven P Cohen,applied-econ,University of Kansas Medical Center,0000-0001-5928-2127,author,1,0,1,4,0,0.0,,psyc-pmc7362874
+res:name:schmidt_steven,researcher,Steven Schmidt,applied-econ,Carl H. Lindner College of Business,name:schmidt_steven,author,1,0,1,0,0,0.0,,
 res:orcid:0000-0002-8439-4312,researcher,Steven Sparagana,clinical-trials,Cincinnati Children's Hospital Medical Center,0000-0002-8439-4312,author,1,0,1,0,0,0.0,,
 res:init:stevens_lm,researcher,Stevens LM,education-policy,"Department of Biology and The Graduate Center, City College of the City University of New York, USA. shoskins@ccny.cuny.edu",init:stevens_lm,author,1,0,1,1,0,0.0,,educ-pmc4041501
 inst_name:stevenson university,institution,Stevenson University,applied-econ,,stevenson university,institution,1,0,1,0,0,0.0,,
@@ -10474,6 +10510,7 @@ res:orcid:0000-0001-6541-3787,researcher,Tonia Poteat,psych-behavior,Johns Hopki
 res:orcid:0000-0002-1936-5574,researcher,Tor D Wager,ml-compbio,Dartmouth College,0000-0002-1936-5574,author,1,0,1,4,0,0.0,,ml-pmc3146590
 inst_name:touro university california,institution,Touro University California,psych-behavior,,touro university california,institution,1,0,1,6,0,0.0,,psyc-pmc7787466
 inst_name:towson university,institution,Towson University,applied-econ,,towson university,institution,1,0,1,13,0,0.0,,psyc-pmc7387713
+res:orcid:0000-0003-3109-9106,researcher,Tracy T Smith,psych-behavior,Medical University of South Carolina (MUSC),0000-0003-3109-9106,author,1,0,1,4,0,0.0,,clin-pmc10518503
 res:orcid:0000-0002-6861-1452,researcher,Traficante D,education-policy,"Department of Psychology, Catholic University of Milan, Milan, Italy.",0000-0002-6861-1452,author,1,0,1,1,0,0.0,,educ-pmc8301169
 inst_name:transfer centre for neuroscience and education ulm university ulm germany,institution,"Transfer Centre for Neuroscience and Education, Ulm University, Ulm, Germany.",education-policy,,transfer centre for neuroscience and education ulm university ulm germany,institution,1,0,1,0,0,0.0,,
 res:orcid:0000-0001-8813-3171,researcher,Travis C Porco,clinical-trials,University of Utah,0000-0001-8813-3171,author,1,0,1,2,0,0.0,,nutr-pmc5577881
