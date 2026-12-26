@@ -1,13 +1,13 @@
 key,label,audited_papers,confirmed_finding_papers,clean_reproduced_papers,retracted_papers,prior_scrutiny_papers,finding_rate,wilson_ci95_low,wilson_ci95_high,median_turnaround_days,tier1_findings,tier2_findings,tier3_findings,affects_headline_papers,dominant_model,dominant_model_share,dominant_stratum,dominant_stratum_share
-epidemiology,Epidemiology,461,131,326,0,25,0.2842,0.2449,0.327,156.5,9,117,5,1,claude-haiku-5-5,0.542,stratified_random,1.0
-medicine,Medicine,454,127,326,0,29,0.2797,0.2404,0.3227,108.5,13,100,14,4,claude-haiku-5-5,0.518,stratified_random,0.998
-psychology,Psychology,398,122,274,0,24,0.3065,0.2633,0.3535,114.5,16,93,13,5,claude-haiku-5-5,0.487,stratified_random,1.0
-economics,Economics,305,94,210,0,16,0.3082,0.259,0.3621,158.5,16,69,9,2,claude-haiku-5-5,0.495,stratified_random,1.0
+epidemiology,Epidemiology,464,132,328,0,26,0.2845,0.2453,0.3272,156.5,9,118,5,1,claude-haiku-5-5,0.543,stratified_random,1.0
+medicine,Medicine,458,131,326,0,30,0.286,0.2466,0.3291,108.5,13,103,15,4,claude-haiku-5-5,0.513,stratified_random,0.998
+psychology,Psychology,401,124,275,0,24,0.3092,0.266,0.3561,114.5,16,94,14,5,claude-haiku-5-5,0.486,stratified_random,1.0
+economics,Economics,309,97,211,0,17,0.3139,0.2647,0.3677,158.5,16,72,9,2,claude-haiku-5-5,0.489,stratified_random,1.0
 global health & epidemiology,Global Health & Epidemiology,292,79,213,1,79,0.2705,0.2228,0.3242,,4,61,14,0,gemini-3-pro,0.997,community_added,1.0
 clinical trials & interventional medicine,Clinical Trials & Interventional Medicine,201,76,125,0,50,0.3781,0.314,0.4468,,2,57,17,0,gemini-3-pro,0.97,community_added,1.0
-computer science,Computer Science,160,61,99,0,15,0.3812,0.3096,0.4585,175.0,12,41,8,2,claude-haiku-5-5,0.444,stratified_random,0.994
-stem & higher-ed pedagogy,STEM & Higher-Ed Pedagogy,132,63,69,0,1,0.4773,0.3939,0.5619,148.0,14,40,9,6,Antigravity,0.5,community_added,1.0
-"early literacy, math & achievement","Early Literacy, Math & Achievement",125,61,64,0,2,0.488,0.402,0.5747,188.0,16,38,7,5,claude-haiku-5-5,0.296,community_added,1.0
+computer science,Computer Science,161,62,99,0,15,0.3851,0.3134,0.4621,175.0,12,42,8,2,claude-haiku-5-5,0.441,stratified_random,0.994
+stem & higher-ed pedagogy,STEM & Higher-Ed Pedagogy,133,64,69,0,1,0.4812,0.398,0.5654,148.0,14,40,10,6,Antigravity,0.496,community_added,1.0
+"early literacy, math & achievement","Early Literacy, Math & Achievement",126,62,64,0,2,0.4921,0.4063,0.5783,188.0,16,39,7,5,claude-haiku-5-5,0.294,community_added,1.0
 educational psychology & learning sciences,Educational Psychology & Learning Sciences,99,46,53,0,3,0.4646,0.3696,0.5624,100.0,12,30,4,4,claude-haiku-5-5,0.364,community_added,1.0
 education policy & equity,Education Policy & Equity,90,45,44,0,2,0.5,0.3988,0.6012,116.0,12,29,4,3,Antigravity,0.356,community_added,1.0
 molecular biology,Molecular Biology,44,16,28,0,9,0.3636,0.2378,0.5113,191.5,10,4,2,3,antigravity-hourly,0.523,stratified_random,0.841

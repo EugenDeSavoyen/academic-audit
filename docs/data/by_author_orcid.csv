@@ -455,6 +455,7 @@ key,label,audited_papers,confirmed_finding_papers,clean_reproduced_papers,retrac
 0000-0003-2787-7091,Jos Kleijnen,2,2,0,0,0,1.0,0.3424,1.0,,0,0,2,0,antigravity-top10,1.0,stratified_random,1.0,False
 0000-0002-3291-171X,Joshua G Parmenter,2,2,0,0,0,1.0,0.3424,1.0,,1,1,0,1,OpenAI Codex GPT-6,1.0,stratified_random,1.0,False
 0000-0001-8212-4354,Karen M Switkowski,2,2,0,0,0,1.0,0.3424,1.0,260.0,0,2,0,0,claude-opus-5-6,0.5,stratified_random,1.0,False
+0000-0002-0613-4929,Lindsay M Sabik,2,2,0,0,0,1.0,0.3424,1.0,155.0,1,1,0,0,claude-opus-5-6,0.5,stratified_random,1.0,False
 0000-0002-8452-667X,Lisa A Beck,2,2,0,0,1,1.0,0.3424,1.0,286.0,0,2,0,0,claude-opus-5-6,0.5,stratified_random,1.0,False
 0000-0002-5535-2674,Lorna E Thorpe,2,2,0,0,1,1.0,0.3424,1.0,,0,1,1,0,claude-haiku-5-5,1.0,stratified_random,1.0,False
 0000-0003-0902-4212,M Farokhnia,2,2,0,0,1,1.0,0.3424,1.0,,0,1,1,0,claude-opus-5-6,1.0,stratified_random,1.0,False
@@ -664,6 +665,7 @@ key,label,audited_papers,confirmed_finding_papers,clean_reproduced_papers,retrac
 0000-0002-9186-7077,Jakob Tarp,2,1,1,0,1,0.5,0.0945,0.9055,,0,1,0,0,gemini-3-pro,0.5,stratified_random,1.0,False
 0000-0003-2958-7493,James Studnicki,2,1,1,0,1,0.5,0.0945,0.9055,70.0,1,0,0,1,claude-haiku-5-5,0.5,stratified_random,0.5,False
 0000-0003-2787-8828,James W.F. Catto,2,1,1,0,0,0.5,0.0945,0.9055,,0,0,1,0,claude-haiku-5-5,0.5,stratified_random,0.5,False
+0009-0007-6734-777X,Janardan Devkota,2,1,1,0,0,0.5,0.0945,0.9055,,0,0,1,0,claude-opus-5-6,0.5,stratified_random,1.0,False
 0000-0002-8625-5762,Jared L. Nedzel,2,1,1,0,1,0.5,0.0945,0.9055,,0,1,0,0,Antigravity,1.0,stratified_random,1.0,False
 0000-0002-9737-5516,Jean Monlong,2,1,1,0,1,0.5,0.0945,0.9055,,0,1,0,0,Antigravity,1.0,stratified_random,1.0,False
 0000-0002-4848-3334,Jeffery P. Struewing,2,1,1,0,1,0.5,0.0945,0.9055,,0,1,0,0,Antigravity,1.0,stratified_random,1.0,False
@@ -673,12 +675,15 @@ key,label,audited_papers,confirmed_finding_papers,clean_reproduced_papers,retrac
 0000-0001-9186-7547,Jelte Kelchtermans,2,1,1,0,0,0.5,0.0945,0.9055,,0,1,0,0,claude-opus-5-6,0.5,stratified_random,1.0,False
 0000-0002-1454-8187,Jennifer A. Doherty,2,1,1,0,1,0.5,0.0945,0.9055,,0,1,0,0,Antigravity,1.0,stratified_random,1.0,False
 0000-0003-2813-3297,Jeremy N Bailenson,2,1,1,0,0,0.5,0.0945,0.9055,,0,1,0,0,claude-opus-5-6,0.5,stratified_random,1.0,False
+0000-0003-3936-3936,Jessika Suescun,2,1,1,0,0,0.5,0.0945,0.9055,,0,0,1,0,claude-opus-5-6,0.5,stratified_random,1.0,False
 0000-0001-7445-0168,Jie Quan,2,1,1,0,1,0.5,0.0945,0.9055,,0,1,0,0,Antigravity,1.0,stratified_random,1.0,False
 0000-0003-0713-1399,Jin Billy Li,2,1,1,0,1,0.5,0.0945,0.9055,,0,1,0,0,Antigravity,1.0,stratified_random,1.0,False
 0000-0001-6432-6964,Jinsoo Seo,2,1,1,0,2,0.5,0.0945,0.9055,,1,0,0,1,Antigravity,1.0,community_added,1.0,False
 0000-0002-5328-0451,Joanne Chan,2,1,1,0,1,0.5,0.0945,0.9055,,0,1,0,0,Antigravity,1.0,stratified_random,1.0,False
 0000-0003-2544-388X,Joe R. Davis,2,1,1,0,1,0.5,0.0945,0.9055,,0,1,0,0,Antigravity,1.0,stratified_random,1.0,False
 0000-0002-4067-1859,Joel Gelernter,2,1,1,0,0,0.5,0.0945,0.9055,,0,1,0,0,claude-opus-5-6,0.5,stratified_random,1.0,False
+0000-0001-8929-9579,Johannes Thrul,2,1,1,0,0,0.5,0.0945,0.9055,,0,0,1,0,claude-opus-5-6,0.5,stratified_random,1.0,False
+0000-0002-0429-3133,John DiPersio,2,1,1,0,0,0.5,0.0945,0.9055,,0,1,0,0,claude-opus-5-6,0.5,stratified_random,1.0,False
 0000-0002-2628-9442,John M Kane,2,1,1,0,0,0.5,0.0945,0.9055,,0,1,0,0,claude-opus-5-6,0.5,stratified_random,1.0,False
 0000-0001-6047-0184,John N. Nkengasong,2,1,1,0,1,0.5,0.0945,0.9055,,0,1,0,0,gemini-3-pro,1.0,community_added,1.0,False
 0000-0002-1419-3056,John Palowitch,2,1,1,0,1,0.5,0.0945,0.9055,,0,1,0,0,Antigravity,1.0,stratified_random,1.0,False
@@ -792,6 +797,7 @@ key,label,audited_papers,confirmed_finding_papers,clean_reproduced_papers,retrac
 0000-0002-6229-5057,Oliver van Hecke,2,1,1,0,1,0.5,0.0945,0.9055,,0,0,1,0,gemini-3-pro,1.0,community_added,1.0,False
 0000-0002-5764-1066,Omer Basha,2,1,1,0,1,0.5,0.0945,0.9055,,0,1,0,0,Antigravity,1.0,stratified_random,1.0,False
 0000-0002-1640-7636,Panagiotis Papasaikas,2,1,1,0,1,0.5,0.0945,0.9055,,0,1,0,0,Antigravity,1.0,stratified_random,1.0,False
+0000-0002-8322-475X,Paolo Antonio Ascierto,2,1,1,0,0,0.5,0.0945,0.9055,,0,1,0,0,claude-haiku-5-5,0.5,stratified_random,1.0,False
 0000-0002-4084-8175,Parag Anilkumar Chevli,2,1,1,0,0,0.5,0.0945,0.9055,,0,1,0,0,claude-haiku-5-5,0.5,stratified_random,1.0,False
 0000-0001-9585-3820,Patricia Njuguna,2,1,1,0,0,0.5,0.0945,0.9055,,0,1,0,0,gemini-3-pro,1.0,community_added,1.0,False
 0000-0003-3156-7643,Patrick Y Liu,2,1,1,0,1,0.5,0.0945,0.9055,,0,1,0,0,gemini-3-pro,1.0,community_added,0.5,False
@@ -1679,6 +1685,7 @@ key,label,audited_papers,confirmed_finding_papers,clean_reproduced_papers,retrac
 0000-0002-4986-4753,Ali Azarbarzin,1,1,0,0,0,1.0,0.2065,1.0,,1,0,0,0,claude-haiku-5-5,1.0,stratified_random,1.0,False
 0000-0003-0606-2977,Alice Accorsi,1,1,0,0,0,1.0,0.2065,1.0,371.0,0,1,0,0,Antigravity,1.0,stratified_random,1.0,False
 0000-0001-9923-4912,Alice Beardmore‐Gray,1,1,0,0,0,1.0,0.2065,1.0,,0,0,1,0,gemini-3-pro,1.0,community_added,1.0,False
+0000-0002-5947-3254,Alice M Turner,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,stratified_random,1.0,False
 0000-0001-9674-0457,Alice McGushin,1,1,0,0,1,1.0,0.2065,1.0,,0,1,0,0,gemini-3-pro,1.0,community_added,1.0,False
 0000-0003-2817-4195,Alice R Carter,1,1,0,0,0,1.0,0.2065,1.0,344.0,0,1,0,0,antigravity-hourly,1.0,stratified_random,1.0,False
 0009-0001-1048-6521,Alice Watson,1,1,0,0,0,1.0,0.2065,1.0,148.0,0,1,0,0,unspecified,1.0,stratified_random,1.0,False
@@ -1971,6 +1978,7 @@ key,label,audited_papers,confirmed_finding_papers,clean_reproduced_papers,retrac
 0000-0001-5930-885X,Brady J. Maher,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,antigravity-hourly,1.0,stratified_random,1.0,False
 0000-0002-7215-7635,Branda T. Hu,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,gemini-3-pro,1.0,community_added,1.0,False
 0000-0001-9606-0355,Brandon Nichter,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-5,1.0,stratified_random,1.0,False
+0000-0002-6917-2244,Branko Cuglievan,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,stratified_random,1.0,False
 0000-0003-4809-8812,Brashears JA,1,1,0,0,0,1.0,0.2065,1.0,44.0,1,0,0,0,Antigravity,1.0,community_added,1.0,False
 0000-0002-0337-7159,Breitwieser J,1,1,0,0,0,1.0,0.2065,1.0,,1,0,0,1,OpenAI Codex GPT-6,1.0,community_added,1.0,False
 0000-0002-2587-1123,Brenda Crabtree‐Ramírez,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,gemini-3-pro,1.0,community_added,1.0,False
@@ -2049,6 +2057,7 @@ key,label,audited_papers,confirmed_finding_papers,clean_reproduced_papers,retrac
 0000-0002-2381-7879,Catherine A. Shaw,1,1,0,0,1,1.0,0.2065,1.0,,0,1,0,0,gemini-3-pro,1.0,community_added,1.0,False
 0000-0003-0512-4339,Catherine Arundel,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,gemini-3-pro,1.0,community_added,1.0,False
 0000-0002-3367-0655,Catherine Chen,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,stratified_random,1.0,False
+0000-0002-3077-239X,Catherine E Slavik,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,stratified_random,1.0,False
 0000-0002-0415-3536,Catherine Elizabeth Hewitt,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,gemini-3-pro,1.0,community_added,1.0,False
 0009-0006-2484-316X,Catherine Heath,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,gemini-3-pro,1.0,community_added,1.0,False
 0000-0003-4340-4702,Catherine Henderson,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,gemini-3-pro,1.0,community_added,1.0,False
@@ -2114,6 +2123,7 @@ key,label,audited_papers,confirmed_finding_papers,clean_reproduced_papers,retrac
 0000-0002-5373-7933,Christine S O'Connell,1,1,0,0,0,1.0,0.2065,1.0,,1,0,0,0,OpenAI Codex GPT-6,1.0,stratified_random,1.0,False
 0000-0002-6695-9535,Christof Karmonik,1,1,0,0,0,1.0,0.2065,1.0,173.0,1,0,0,0,unspecified,1.0,stratified_random,1.0,False
 0000-0002-0097-9971,Christopher A Haiman,1,1,0,0,1,1.0,0.2065,1.0,,0,0,1,0,claude-opus-5-6,1.0,stratified_random,1.0,False
+0000-0001-8847-2501,Christopher Adams,1,1,0,0,0,1.0,0.2065,1.0,,0,0,1,0,claude-opus-5-6,1.0,stratified_random,1.0,False
 0000-0001-9139-2721,Christopher B Barrett,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,antigravity-hourly,1.0,stratified_random,1.0,False
 0000-0002-3718-0880,Christopher Craver,1,1,0,0,1,1.0,0.2065,1.0,70.0,1,0,0,1,gemini-4,1.0,nominated,1.0,False
 0000-0002-3785-5008,Christopher D. Brown,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,Antigravity,1.0,stratified_random,1.0,False
@@ -2198,8 +2208,10 @@ key,label,audited_papers,confirmed_finding_papers,clean_reproduced_papers,retrac
 0000-0002-1131-5572,Dan Yamin,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,stratified_random,1.0,False
 0000-0002-9370-0668,Dandan Wang,1,1,0,0,0,1.0,0.2065,1.0,258.0,1,0,0,1,antigravity-hourly,1.0,weighted,1.0,False
 0000-0002-3637-6208,Dane K Wukich,1,1,0,0,0,1.0,0.2065,1.0,,1,0,0,1,claude-opus-5-5,1.0,stratified_random,1.0,False
+0000-0001-9895-9284,Daniel A Chapman,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,stratified_random,1.0,False
 0000-0001-9258-6579,Daniel Bushey,1,1,0,0,0,1.0,0.2065,1.0,459.0,0,1,0,0,antigravity-hourly,1.0,priority_queue,1.0,False
 0000-0002-6974-5620,Daniel Chandramohan,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,gemini-3-pro,1.0,community_added,1.0,False
+0000-0002-9357-9511,Daniel D Penrice,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-haiku-5-5,1.0,stratified_random,1.0,False
 0000-0002-5017-328X,Daniel D. Karp,1,1,0,0,0,1.0,0.2065,1.0,84.0,0,0,1,0,antigravity-hourly,1.0,stratified_random,1.0,False
 0000-0002-1665-9323,Daniel E. Neafsey,1,1,0,0,0,1.0,0.2065,1.0,284.0,0,1,0,0,antigravity-hourly,1.0,weighted,1.0,False
 0000-0001-8456-5647,Daniel Glen,1,1,0,0,0,1.0,0.2065,1.0,,1,0,0,1,antigravity-hourly,1.0,stratified_random,1.0,False
@@ -2338,6 +2350,7 @@ key,label,audited_papers,confirmed_finding_papers,clean_reproduced_papers,retrac
 0000-0001-8425-6510,Donna MacKinnon‐Cameron,1,1,0,0,1,1.0,0.2065,1.0,,0,1,0,0,gemini-3-pro,1.0,community_added,1.0,False
 0000-0001-6363-6813,Donovan DA,1,1,0,0,0,1.0,0.2065,1.0,273.0,0,1,0,0,Antigravity,1.0,community_added,1.0,False
 0000-0002-4620-6712,Dooyoung Choi,1,1,0,0,0,1.0,0.2065,1.0,,1,0,0,1,claude-haiku-5-5,1.0,stratified_random,1.0,False
+0000-0003-4095-8144,Douglas A Simonetto,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-haiku-5-5,1.0,stratified_random,1.0,False
 0000-0002-3959-7700,Drishya Kurup,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,stratified_random,1.0,False
 0000-0002-9975-3680,Drozdstoy Stoyanov,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,Antigravity,1.0,community_added,1.0,False
 0000-0001-6423-5341,Duck-chul Lee,1,1,0,0,0,1.0,0.2065,1.0,33.0,0,1,0,0,antigravity-hourly,1.0,stratified_random,1.0,False
@@ -2384,6 +2397,7 @@ key,label,audited_papers,confirmed_finding_papers,clean_reproduced_papers,retrac
 0000-0001-8924-5757,Elizabeth M Norell,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,stratified_random,1.0,False
 0000-0003-4286-2111,Elizabeth R Brown,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,stratified_random,1.0,False
 0000-0002-0736-2237,Elizabeth Sully,1,1,0,0,0,1.0,0.2065,1.0,176.0,0,1,0,0,antigravity-hourly,1.0,stratified_random,1.0,False
+0000-0003-0702-6169,Ellen Peters,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,stratified_random,1.0,False
 0000-0001-8566-2289,Ellen W. McGinnis,1,1,0,0,0,1.0,0.2065,1.0,85.0,1,0,0,0,antigravity-hourly,1.0,stratified_random,1.0,False
 0000-0002-0040-369X,Elliot L. Graham,1,1,0,0,0,1.0,0.2065,1.0,28.0,0,1,0,0,antigravity-hourly,1.0,stratified_random,1.0,False
 0000-0001-6146-5395,Elliott SL,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,Antigravity,1.0,community_added,1.0,False
@@ -2558,6 +2572,7 @@ key,label,audited_papers,confirmed_finding_papers,clean_reproduced_papers,retrac
 0000-0002-7925-0488,Geri R Donenberg,1,1,0,0,0,1.0,0.2065,1.0,,0,0,1,0,claude-haiku-5-5,1.0,stratified_random,1.0,False
 0009-0005-3665-0907,Getahun Tsegaye,1,1,0,0,0,1.0,0.2065,1.0,459.0,0,1,0,0,antigravity-hourly,1.0,priority_queue,1.0,False
 0000-0001-5151-9695,Ghaniah Hassan‐Smith,1,1,0,0,0,1.0,0.2065,1.0,,0,0,1,0,gemini-3-pro,1.0,community_added,1.0,False
+0000-0002-4339-8683,Ghayas C Issa,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,stratified_random,1.0,False
 0000-0002-4440-0570,Gideon James Rubin,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,gemini-3-pro,1.0,community_added,1.0,False
 0000-0002-5879-2683,Gilmore C,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,Antigravity,1.0,community_added,1.0,False
 0000-0002-0336-311X,Giorgi Mzhavanadze,1,1,0,0,1,1.0,0.2065,1.0,274.0,1,0,0,0,gemini-4,1.0,nominated,1.0,False
@@ -2664,6 +2679,7 @@ key,label,audited_papers,confirmed_finding_papers,clean_reproduced_papers,retrac
 0000-0002-6695-6350,Helen K Reddel,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,stratified_random,1.0,False
 0000-0002-0782-4964,Helen M. Curley,1,1,0,0,1,1.0,0.2065,1.0,,0,1,0,0,gemini-3-pro,1.0,community_added,1.0,False
 0000-0003-1336-0673,Helena Edith Boene,1,1,0,0,1,1.0,0.2065,1.0,,0,1,0,0,gemini-3-pro,1.0,community_added,1.0,False
+0000-0001-9021-4034,Helena Reyes-Gopar,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,stratified_random,1.0,False
 0000-0002-6644-6027,Helena Vreede,1,1,0,0,0,1.0,0.2065,1.0,201.0,0,1,0,0,antigravity-hourly,1.0,stratified_random,1.0,False
 0009-0002-6172-7898,Heli Majeethia,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-5,1.0,stratified_random,1.0,False
 0000-0001-8208-0291,Helmut Kettenmann,1,1,0,0,0,1.0,0.2065,1.0,36.0,1,0,0,0,antigravity-hourly,1.0,stratified_random,1.0,False
@@ -2749,6 +2765,7 @@ key,label,audited_papers,confirmed_finding_papers,clean_reproduced_papers,retrac
 0000-0003-1425-9614,Isuzu Meyer,1,1,0,0,0,1.0,0.2065,1.0,84.0,0,1,0,0,claude-opus-5-6,1.0,stratified_random,1.0,False
 0000-0003-2390-5286,Iva Veseli,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,stratified_random,1.0,False
 0000-0002-1556-2538,Ivan Fan‐Ngai Hung,1,1,0,0,0,1.0,0.2065,1.0,,0,0,1,0,gemini-3-pro,1.0,community_added,1.0,False
+0000-0001-9612-5454,J Michael Wells,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,stratified_random,1.0,False
 0000-0003-4568-6846,J Philip Miller,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-haiku-5-5,1.0,stratified_random,1.0,False
 0000-0003-3567-485X,J. David Sweatt,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,antigravity-hourly,1.0,stratified_random,1.0,False
 0000-0003-4314-2685,J. R. Taylor,1,1,0,0,0,1.0,0.2065,1.0,,0,0,1,0,gemini-3-pro,1.0,community_added,1.0,False
@@ -2797,6 +2814,7 @@ key,label,audited_papers,confirmed_finding_papers,clean_reproduced_papers,retrac
 0000-0002-3750-7812,Janna W. Wennberg,1,1,0,0,0,1.0,0.2065,1.0,177.0,0,0,1,0,antigravity-hourly,1.0,stratified_random,1.0,False
 0000-0001-5303-1503,Janneke Van't Hooft,1,1,0,0,1,1.0,0.2065,1.0,,0,1,0,0,Antigravity,1.0,stratified_random,1.0,False
 0000-0001-8242-8438,Jared M. Baeten,1,1,0,0,0,1.0,0.2065,1.0,186.0,0,1,0,0,antigravity-hourly,1.0,stratified_random,1.0,False
+0000-0002-8017-1226,Jasmin Jiuying Han,1,1,0,0,0,1.0,0.2065,1.0,,0,0,1,0,claude-opus-5-6,1.0,stratified_random,1.0,False
 0000-0002-4596-6947,Jasmin Rezapour,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-5,1.0,stratified_random,1.0,False
 0000-0003-1494-8786,Jasmine M. Truong,1,1,0,0,0,1.0,0.2065,1.0,,0,0,1,0,OpenAI Codex GPT-6,1.0,community_added,1.0,False
 0000-0002-1182-4908,Jason J. Luke,1,1,0,0,0,1.0,0.2065,1.0,134.0,0,1,0,0,antigravity-hourly,1.0,stratified_random,1.0,False
@@ -2835,6 +2853,7 @@ key,label,audited_papers,confirmed_finding_papers,clean_reproduced_papers,retrac
 0000-0002-1519-5088,Jennifer J. Linderman,1,1,0,0,0,1.0,0.2065,1.0,167.0,1,0,0,1,antigravity-hourly,1.0,stratified_random,1.0,False
 0000-0002-2919-3673,Jennifer L Greenberg,1,1,0,0,0,1.0,0.2065,1.0,,0,0,1,0,claude-opus-5-6,1.0,stratified_random,1.0,False
 0000-0002-8601-3501,Jennifer Lippincott-Schwartz,1,1,0,0,0,1.0,0.2065,1.0,468.0,0,1,0,0,unspecified,1.0,stratified_random,1.0,False
+0000-0002-4056-3305,Jennifer M Mellor,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,stratified_random,1.0,False
 0009-0001-3686-6127,Jennifer M. Whittington,1,1,0,0,0,1.0,0.2065,1.0,28.0,0,1,0,0,antigravity-hourly,1.0,stratified_random,1.0,False
 0000-0003-1383-3100,Jennifer Marie Thomsen,1,1,0,0,1,1.0,0.2065,1.0,146.0,1,0,0,0,gemini-4,1.0,stratified_random,1.0,False
 0000-0003-4754-2221,Jennifer S Rabin,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-5,1.0,stratified_random,1.0,False
@@ -2981,6 +3000,7 @@ key,label,audited_papers,confirmed_finding_papers,clean_reproduced_papers,retrac
 0000-0003-4986-6094,Jorge Nestor Garcia,1,1,0,0,1,1.0,0.2065,1.0,,0,0,1,0,gemini-3-pro,1.0,community_added,1.0,False
 0000-0002-3606-1724,Josep Maria Piulats,1,1,0,0,0,1.0,0.2065,1.0,134.0,0,1,0,0,antigravity-hourly,1.0,stratified_random,1.0,False
 0000-0002-4767-2512,Joseph Ali,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-5,1.0,stratified_random,1.0,False
+0000-0001-6994-2870,Joseph C Ahn,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-haiku-5-5,1.0,stratified_random,1.0,False
 0000-0003-2804-1181,Joseph D Tucker,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,Antigravity,1.0,stratified_random,1.0,False
 0000-0002-0985-5916,Joseph Daniels,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,gemini-3-pro,1.0,community_added,1.0,False
 0000-0001-6742-5319,Joseph F. Bohlen,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,antigravity-hourly,1.0,stratified_random,1.0,False
@@ -3279,7 +3299,6 @@ key,label,audited_papers,confirmed_finding_papers,clean_reproduced_papers,retrac
 0000-0003-2519-5150,Linda Moore,1,1,0,0,0,1.0,0.2065,1.0,173.0,1,0,0,0,unspecified,1.0,stratified_random,1.0,False
 0000-0002-9329-7207,Linden Parkes,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,stratified_random,1.0,False
 0000-0002-7189-5492,Lindley A. Barbee,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,gemini-3-pro,1.0,community_added,1.0,False
-0000-0002-0613-4929,Lindsay M. Sabik,1,1,0,0,0,1.0,0.2065,1.0,155.0,1,0,0,0,antigravity-hourly,1.0,stratified_random,1.0,False
 0000-0001-5804-7651,Lindsey de Vos,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,gemini-3-pro,1.0,community_added,1.0,False
 0009-0008-9900-5915,Line Ganlonon,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,gemini-3-pro,1.0,community_added,1.0,False
 0000-0002-8563-2036,Lingyun Sun,1,1,0,0,0,1.0,0.2065,1.0,258.0,1,0,0,1,antigravity-hourly,1.0,weighted,1.0,False
@@ -3386,6 +3405,7 @@ key,label,audited_papers,confirmed_finding_papers,clean_reproduced_papers,retrac
 0000-0002-1330-6610,Mar Garcia-Aloy,1,1,0,0,0,1.0,0.2065,1.0,319.0,1,0,0,0,antigravity-hourly,1.0,stratified_random,1.0,False
 0000-0001-7363-5574,Marc F. Österdahl,1,1,0,0,0,1.0,0.2065,1.0,,0,0,1,0,gemini-3-pro,1.0,community_added,1.0,False
 0000-0002-5277-8530,Marc Modat,1,1,0,0,0,1.0,0.2065,1.0,,0,0,1,0,gemini-3-pro,1.0,community_added,1.0,False
+0000-0002-8132-7069,Marc S Ernstoff,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-haiku-5-5,1.0,stratified_random,1.0,False
 0000-0002-7018-3602,Marcela Tamayo-Ortiz,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,stratified_random,1.0,False
 0000-0001-6157-2502,Marcelina P Martynek,1,1,0,0,0,1.0,0.2065,1.0,,1,0,0,0,OpenAI Codex GPT-6,1.0,stratified_random,1.0,False
 0000-0002-7447-1839,Marcelo Demarzo,1,1,0,0,0,1.0,0.2065,1.0,125.0,1,0,0,0,antigravity-hourly,1.0,stratified_random,1.0,False
@@ -3512,6 +3532,7 @@ key,label,audited_papers,confirmed_finding_papers,clean_reproduced_papers,retrac
 0000-0001-5430-7890,Melissa Harris,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,stratified_random,1.0,False
 0009-0005-8997-4358,Melissa M. Batt,1,1,0,0,0,1.0,0.2065,1.0,81.0,0,1,0,0,antigravity-hourly,1.0,stratified_random,1.0,False
 0000-0002-1932-9442,Melissa M. Higdon,1,1,0,0,1,1.0,0.2065,1.0,,0,0,1,0,gemini-3-pro,1.0,community_added,1.0,False
+0000-0002-3064-8313,Melissa McInerney,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,stratified_random,1.0,False
 0000-0002-8830-8055,Meng SQ,1,1,0,0,0,1.0,0.2065,1.0,,1,0,0,0,claude-haiku-5-5,1.0,community_added,1.0,False
 0000-0003-4795-9297,Mengfan Yan,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-haiku-5-5,1.0,stratified_random,1.0,False
 0000-0003-1579-087X,Mengjie Chen,1,1,0,0,0,1.0,0.2065,1.0,325.0,0,1,0,0,antigravity-hourly,1.0,stratified_random,1.0,False
@@ -3540,6 +3561,7 @@ key,label,audited_papers,confirmed_finding_papers,clean_reproduced_papers,retrac
 0009-0003-7524-4624,Michael Lioudis,1,1,0,0,0,1.0,0.2065,1.0,,1,0,0,0,claude-opus-5-5,1.0,stratified_random,1.0,False
 0000-0003-0437-2816,Michael Ooko,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,gemini-3-pro,1.0,community_added,1.0,False
 0000-0002-9708-5914,Michael Oppenheimer,1,1,0,0,0,1.0,0.2065,1.0,,1,0,0,0,OpenAI Codex GPT-6,1.0,stratified_random,1.0,False
+0000-0002-2789-5460,Michael R Desjardins,1,1,0,0,0,1.0,0.2065,1.0,,0,0,1,0,claude-opus-5-6,1.0,stratified_random,1.0,False
 0000-0001-5318-9765,Michael S. Tanner,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,gemini-3-pro,1.0,community_added,1.0,False
 0000-0001-8743-0932,Michael V. McConnell,1,1,0,0,0,1.0,0.2065,1.0,88.0,0,1,0,0,antigravity-hourly,1.0,stratified_random,1.0,False
 0000-0003-4329-438X,Michael W Cole,1,1,0,0,0,1.0,0.2065,1.0,,0,0,1,0,unspecified,1.0,stratified_random,1.0,False
@@ -3845,6 +3867,7 @@ key,label,audited_papers,confirmed_finding_papers,clean_reproduced_papers,retrac
 0000-0002-2194-775X,Priscilla Abrafi Opare-Addo,1,1,0,0,0,1.0,0.2065,1.0,,1,0,0,0,claude-haiku-5-5,1.0,stratified_random,1.0,False
 0000-0002-2873-9101,Priya Abraham,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,gemini-3-pro,1.0,community_added,1.0,False
 0000-0001-8320-1112,Prompiengchai S,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,OpenAI Codex GPT-6,1.0,community_added,1.0,False
+0000-0001-7410-488X,Puru Rattan,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-haiku-5-5,1.0,stratified_random,1.0,False
 0000-0002-8370-3638,Pushpinder Bawa,1,1,0,0,1,1.0,0.2065,1.0,243.0,0,1,0,0,unspecified,1.0,stratified_random,1.0,False
 0009-0004-5386-2955,Qiaoyin Tan,1,1,0,0,0,1.0,0.2065,1.0,60.0,0,1,0,0,antigravity-hourly,1.0,stratified_random,1.0,False
 0000-0002-0944-0470,Qihui Chen,1,1,0,0,0,1.0,0.2065,1.0,472.0,0,1,0,0,antigravity-hourly,1.0,stratified_random,1.0,False
@@ -4247,6 +4270,7 @@ key,label,audited_papers,confirmed_finding_papers,clean_reproduced_papers,retrac
 0000-0002-9699-5406,Stefanie L. Moye,1,1,0,0,0,1.0,0.2065,1.0,260.0,1,0,0,0,antigravity-hourly,1.0,stratified_random,1.0,False
 0000-0002-2193-4588,Stephanie A. Simko,1,1,0,0,1,1.0,0.2065,1.0,243.0,0,1,0,0,unspecified,1.0,stratified_random,1.0,False
 0000-0002-1951-7398,Stephanie C. Page,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,antigravity-hourly,1.0,stratified_random,1.0,False
+0000-0003-1912-8349,Stephanie E Cleland,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,stratified_random,1.0,False
 0000-0002-1632-1074,Stephanie E. Cohen,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,gemini-3-pro,1.0,community_added,1.0,False
 0000-0001-7679-2006,Stephanie J. Salyer,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,gemini-3-pro,1.0,community_added,1.0,False
 0000-0002-9144-4277,Stephanie N. Taylor,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,gemini-3-pro,1.0,community_added,1.0,False
@@ -4381,6 +4405,7 @@ key,label,audited_papers,confirmed_finding_papers,clean_reproduced_papers,retrac
 0000-0001-5724-3300,Timothy E Albertson,1,1,0,0,0,1.0,0.2065,1.0,,0,0,1,0,claude-opus-5-6,1.0,stratified_random,1.0,False
 0000-0001-7284-3937,Timothy J Poterucha,1,1,0,0,0,1.0,0.2065,1.0,,0,0,1,0,claude-opus-5-6,1.0,stratified_random,1.0,False
 0000-0002-3095-277X,Timothy John Collier,1,1,0,0,0,1.0,0.2065,1.0,,0,0,1,0,gemini-3-pro,1.0,community_added,1.0,False
+0000-0001-6125-0044,Timothy M Ellmore,1,1,0,0,0,1.0,0.2065,1.0,,0,0,1,0,claude-opus-5-6,1.0,stratified_random,1.0,False
 0000-0002-4101-4535,Ting Shi,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,gemini-3-pro,1.0,community_added,1.0,False
 0000-0002-2294-3291,Ting Yu,1,1,0,0,1,1.0,0.2065,1.0,,1,0,0,0,gemini-3-pro,1.0,community_added,1.0,False
 0000-0002-9569-9357,Ting Zhang,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,gemini-3-pro,1.0,community_added,1.0,False
@@ -4669,6 +4694,7 @@ key,label,audited_papers,confirmed_finding_papers,clean_reproduced_papers,retrac
 0000-0002-1812-8016,Z. Hugh Fan,1,1,0,0,0,1.0,0.2065,1.0,38.0,0,1,0,0,antigravity-hourly,1.0,stratified_random,1.0,False
 0000-0003-3751-5465,Zacariah K. Shannon,1,1,0,0,1,1.0,0.2065,1.0,155.0,0,1,0,0,antigravity-hourly,1.0,stratified_random,1.0,False
 0000-0002-9026-1604,Zachary P Veigulis,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,stratified_random,1.0,False
+0000-0001-5369-7428,Zachary Predmore,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,stratified_random,1.0,False
 0000-0002-8308-5294,Zachary R Popkin-Hall,1,1,0,0,0,1.0,0.2065,1.0,,0,0,1,0,claude-opus-5-6,1.0,stratified_random,1.0,False
 0000-0001-5349-6976,Zachary Visco,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-5,1.0,stratified_random,1.0,False
 0000-0002-0089-4898,Zachory M. Park,1,1,0,0,0,1.0,0.2065,1.0,371.0,0,1,0,0,Antigravity,1.0,stratified_random,1.0,False
@@ -5108,6 +5134,7 @@ key,label,audited_papers,confirmed_finding_papers,clean_reproduced_papers,retrac
 0000-0001-9792-7766,Amal Kaddoumi,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-opus-5-5,1.0,stratified_random,1.0,False
 0000-0001-5104-0318,Amalia De Curtis,1,0,1,0,1,0.0,0.0,0.7935,,0,0,0,0,gemini-3-pro,1.0,stratified_random,1.0,False
 0000-0002-7497-1681,Amalia Karahalios,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,gemini-3-pro,1.0,community_added,1.0,False
+0000-0002-7455-7464,Amanda J Abraham,1,0,1,0,1,0.0,0.0,0.7935,,0,0,0,0,claude-opus-5-6,1.0,stratified_random,1.0,False
 0000-0002-8827-2750,Amanda J Lea,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-haiku-5-5,1.0,stratified_random,1.0,False
 0000-0002-4292-3183,Amanda J. Mason‐Jones,1,0,1,0,1,0.0,0.0,0.7935,,0,0,0,0,gemini-3-pro,1.0,stratified_random,1.0,False
 0000-0001-9478-7745,Amanda J. O’Halloran,1,0,1,0,0,0.0,0.0,0.7935,273.0,0,0,0,0,claude-haiku-5-5,1.0,stratified_random,1.0,False
@@ -5630,6 +5657,7 @@ key,label,audited_papers,confirmed_finding_papers,clean_reproduced_papers,retrac
 0000-0002-3772-2176,Barry S. Zingman,1,0,1,0,1,0.0,0.0,0.7935,,0,0,0,0,claude-haiku-5-5,1.0,stratified_random,1.0,False
 0000-0001-5455-5819,Bart De Strooper,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-haiku-5-5,1.0,community_added,1.0,False
 0000-0002-3963-0195,Bartholomew JB,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,Antigravity,1.0,community_added,1.0,False
+0000-0002-7618-3144,Barton W Palmer,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-opus-5-6,1.0,stratified_random,1.0,False
 0000-0002-9114-8304,Bartosz Miazgowski,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,antigravity-batch50,1.0,stratified_random,1.0,False
 0000-0001-6020-4118,Bartrés-Faz D,1,0,1,0,0,0.0,0.0,0.7935,41.0,0,0,0,0,Antigravity,1.0,community_added,1.0,False
 0000-0002-4682-5927,Basema Ahmad Saddik,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,antigravity-batch50,1.0,stratified_random,1.0,False
@@ -6180,6 +6208,7 @@ key,label,audited_papers,confirmed_finding_papers,clean_reproduced_papers,retrac
 0000-0002-3088-4375,Christina Ellervik,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-haiku-5-5,1.0,stratified_random,1.0,False
 0000-0002-6802-3394,Christina Fitzmaurice,1,0,1,0,1,0.0,0.0,0.7935,,0,0,0,0,gemini-3-pro,1.0,stratified_random,1.0,False
 0000-0003-0002-4734,Christina Howitt,1,0,1,0,1,0.0,0.0,0.7935,,0,0,0,0,gemini-3-pro,1.0,stratified_random,1.0,False
+0000-0002-4153-1604,Christina M Andrews,1,0,1,0,1,0.0,0.0,0.7935,,0,0,0,0,claude-opus-5-6,1.0,stratified_random,1.0,False
 0000-0002-2857-1628,Christina Pagel,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,gemini-3-pro,1.0,community_added,1.0,False
 0000-0002-4571-5910,Christina S. Leslie,1,0,1,0,1,0.0,0.0,0.7935,,0,0,0,0,Antigravity,1.0,stratified_random,1.0,False
 0000-0003-2524-3917,Christinah Mukandavire,1,0,1,0,1,0.0,0.0,0.7935,,0,0,0,0,gemini-3-pro,1.0,community_added,1.0,False
@@ -8118,7 +8147,6 @@ key,label,audited_papers,confirmed_finding_papers,clean_reproduced_papers,retrac
 0009-0008-9544-5614,Jana Kratěnová,1,0,1,0,1,0.0,0.0,0.7935,,0,0,0,0,gemini-3-pro,1.0,stratified_random,1.0,False
 0000-0002-4364-1487,Jana Strohmaier,1,0,1,0,1,0.0,0.0,0.7935,,0,0,0,0,antigravity-batch50,1.0,stratified_random,1.0,False
 0000-0003-4443-0646,Janak N Shah,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-haiku-5-5,1.0,stratified_random,1.0,False
-0009-0007-6734-777X,Janardan Devkota,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-haiku-5-5,1.0,stratified_random,1.0,False
 0000-0001-8691-9226,Jane Armitage,1,0,1,0,1,0.0,0.0,0.7935,,0,0,0,0,gemini-3-pro,1.0,community_added,1.0,False
 0000-0002-8411-1802,Jane Brewin,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,gemini-3-pro,1.0,community_added,1.0,False
 0000-0003-0649-7081,Jane Dagmar Pollo Renner,1,0,1,0,1,0.0,0.0,0.7935,,0,0,0,0,gemini-3-pro,1.0,stratified_random,1.0,False
@@ -8310,7 +8338,6 @@ key,label,audited_papers,confirmed_finding_papers,clean_reproduced_papers,retrac
 0000-0002-6519-8068,Jessica Taubert,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-haiku-5-5,1.0,stratified_random,1.0,False
 0000-0002-7878-7830,Jessica X Hjaltelin,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-haiku-5-5,1.0,stratified_random,1.0,False
 0000-0002-8078-5308,Jessika Adrian,1,0,1,0,1,0.0,0.0,0.7935,,0,0,0,0,Antigravity,1.0,stratified_random,1.0,False
-0000-0003-3936-3936,Jessika Suescun,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-opus-5-5,1.0,stratified_random,1.0,False
 0000-0002-9183-4857,Jesus San-Miguel,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-opus-5-5,1.0,stratified_random,1.0,False
 0000-0002-1382-1153,Jesús D. Melgarejo,1,0,1,0,1,0.0,0.0,0.7935,,0,0,0,0,gemini-3-pro,1.0,stratified_random,1.0,False
 0000-0003-4362-0376,Jesús G Berdeja,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-opus-5-5,1.0,stratified_random,1.0,False
@@ -8444,7 +8471,6 @@ key,label,audited_papers,confirmed_finding_papers,clean_reproduced_papers,retrac
 0000-0003-2506-1072,Johanna P Daily,1,0,1,0,0,0.0,0.0,0.7935,280.0,0,0,0,0,antigravity-hourly,1.0,stratified_random,1.0,False
 0000-0003-4026-4345,Johannes B. Reitsma,1,0,1,0,1,0.0,0.0,0.7935,,0,0,0,0,antigravity-hourly,1.0,stratified_random,1.0,False
 0000-0002-1904-7349,Johannes Brug,1,0,1,0,1,0.0,0.0,0.7935,,0,0,0,0,gemini-3-pro,1.0,stratified_random,1.0,False
-0000-0001-8929-9579,Johannes Thrul,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-haiku-5-5,1.0,stratified_random,1.0,False
 0000-0002-2903-6301,Johansson M,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-haiku-5-5,1.0,community_added,1.0,False
 0000-0001-6710-4195,John A Bernhart,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-haiku-5-5,1.0,stratified_random,1.0,False
 0000-0003-4260-1181,John A Joska,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-opus-5-5,1.0,stratified_random,1.0,False
@@ -8468,7 +8494,6 @@ key,label,audited_papers,confirmed_finding_papers,clean_reproduced_papers,retrac
 0000-0002-8148-753X,John E Ekakoro,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-haiku-5-5,1.0,stratified_random,1.0,False
 0000-0003-0500-6068,John E. Hokanson,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,Antigravity,1.0,stratified_random,1.0,False
 0000-0002-3142-1858,John E. Lazar,1,0,1,0,1,0.0,0.0,0.7935,,0,0,0,0,Antigravity,1.0,stratified_random,1.0,False
-0000-0002-0429-3133,John F. DiPersio,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-haiku-5-5,1.0,stratified_random,1.0,False
 0000-0001-6124-439X,John F. Powell,1,0,1,0,1,0.0,0.0,0.7935,,0,0,0,0,antigravity-batch50,1.0,stratified_random,1.0,False
 0000-0002-2816-2496,John F. Thompson,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-haiku-5-5,1.0,stratified_random,1.0,False
 0000-0001-6952-1726,John H Krystal,1,0,1,0,1,0.0,0.0,0.7935,,0,0,0,0,claude-haiku-5-5,1.0,stratified_random,1.0,False
@@ -10245,6 +10270,7 @@ key,label,audited_papers,confirmed_finding_papers,clean_reproduced_papers,retrac
 0000-0002-5241-2483,Mieczysław Litwin,1,0,1,0,1,0.0,0.0,0.7935,,0,0,0,0,gemini-3-pro,1.0,stratified_random,1.0,False
 0000-0002-9832-7807,Mieraf Taddesse Tolla,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,gemini-3-pro,1.0,community_added,1.0,False
 0000-0003-1709-9521,Migisha R,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-haiku-5-5,1.0,community_added,1.0,False
+0000-0002-0898-2200,Miguel Antonio Garcia Estrada,1,0,1,0,1,0.0,0.0,0.7935,,0,0,0,0,claude-opus-5-6,1.0,stratified_random,1.0,False
 0000-0001-6394-658X,Miguel Brito,1,0,1,0,1,0.0,0.0,0.7935,,0,0,0,0,gemini-3-pro,1.0,stratified_random,1.0,False
 0000-0002-8073-2337,Miguel Cainzos-Achirica,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-opus-5-5,1.0,stratified_random,1.0,False
 0000-0001-8859-5763,Miguel Dias Costa,1,0,1,0,0,0.0,0.0,0.7935,77.0,0,0,0,0,antigravity-hourly,1.0,stratified_random,1.0,False
@@ -10801,7 +10827,6 @@ key,label,audited_papers,confirmed_finding_papers,clean_reproduced_papers,retrac
 0000-0001-9345-691X,Paola M. V. Rancoita,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,gemini-3-pro,1.0,community_added,1.0,False
 0000-0002-1238-0114,Paola Nardone,1,0,1,0,1,0.0,0.0,0.7935,,0,0,0,0,gemini-3-pro,1.0,stratified_random,1.0,False
 0000-0002-3603-0143,Paola Russo,1,0,1,0,1,0.0,0.0,0.7935,,0,0,0,0,gemini-3-pro,1.0,stratified_random,1.0,False
-0000-0002-8322-475X,Paolo A Ascierto,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-opus-5-6,1.0,stratified_random,1.0,False
 0000-0001-5241-4473,Paolo Angelo Cortesi,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,antigravity-batch50,1.0,stratified_random,1.0,False
 0000-0001-8097-366X,Paolo Ivo Cavoretto,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,gemini-3-pro,1.0,community_added,1.0,False
 0000-0001-8756-6813,Paramjit Singh Gill,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,antigravity-batch50,1.0,stratified_random,1.0,False
@@ -11858,6 +11883,7 @@ key,label,audited_papers,confirmed_finding_papers,clean_reproduced_papers,retrac
 0000-0003-3684-6713,Sheila Fernández-Luis,1,0,1,0,1,0.0,0.0,0.7935,,0,0,0,0,gemini-3-pro,1.0,community_added,1.0,False
 0000-0001-9385-0212,Shekhar Saxena,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,gemini-3-pro,1.0,community_added,1.0,False
 0000-0003-1552-378X,Shelby Cagle,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-opus-5-5,1.0,stratified_random,1.0,False
+0000-0002-6615-1843,Shelby R Steuart,1,0,1,0,1,0.0,0.0,0.7935,,0,0,0,0,claude-opus-5-6,1.0,stratified_random,1.0,False
 0000-0002-7035-2082,Sheldon Solomon,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,gemini-3-pro,1.0,community_added,1.0,False
 0000-0001-5730-1822,Shelley A Johns,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-opus-5-5,1.0,stratified_random,1.0,False
 0000-0001-7230-1409,Shelli Farhadian,1,0,1,0,1,0.0,0.0,0.7935,,0,0,0,0,claude-haiku-5-5,1.0,stratified_random,1.0,False
