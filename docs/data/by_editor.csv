@@ -1,8 +1,8 @@
 key,label,audited_papers,confirmed_finding_papers,clean_reproduced_papers,retracted_papers,prior_scrutiny_papers,finding_rate,wilson_ci95_low,wilson_ci95_high,median_turnaround_days,tier1_findings,tier2_findings,tier3_findings,affects_headline_papers,dominant_model,dominant_model_share,dominant_stratum,dominant_stratum_share,meets_display_threshold
 gunther eysenbach|1439-4456,Gunther Eysenbach (Journal of Medical Internet Research),16,5,11,0,0,0.3125,0.1416,0.556,36.0,0,5,0,0,claude-haiku-5-5,0.5,stratified_random,0.938,True
+marie-louise newell|1549-1277,Marie-Louise Newell (PLoS Medicine),7,2,5,0,0,0.2857,0.0822,0.6411,186.0,0,2,0,0,claude-haiku-5-5,0.571,stratified_random,1.0,True
 amaryllis mavragani|2561-326X,Amaryllis Mavragani (JMIR formative research),6,3,3,0,0,0.5,0.1876,0.8124,,0,3,0,1,claude-haiku-5-5,0.5,stratified_random,1.0,True
 graham f. hatfull|1931-7913,Graham F. Hatfull (CBE Life Sciences Education),6,3,3,0,0,0.5,0.1876,0.8124,374.5,0,2,1,0,Antigravity,0.5,community_added,1.0,True
-marie-louise newell|1549-1277,Marie-Louise Newell (PLoS Medicine),6,1,5,0,0,0.1667,0.0301,0.5635,186.0,0,1,0,0,claude-haiku-5-5,0.667,stratified_random,1.0,True
 jesus de la fuente|1664-1078,Jesus de la Fuente (Frontiers in Psychology),5,3,2,0,0,0.6,0.2307,0.8824,114.0,1,1,1,0,Antigravity,0.6,community_added,1.0,True
 debra tomanek|1931-7913,Debra Tomanek (CBE Life Sciences Education),5,2,3,0,0,0.4,0.1176,0.7693,175.0,0,2,0,0,Antigravity,0.8,community_added,1.0,True
 john torous|2368-7959,John Torous (JMIR mental health),4,3,1,0,1,0.75,0.3006,0.9544,121.0,1,1,1,0,claude-opus-5-6,0.5,stratified_random,0.75,False
@@ -14,6 +14,7 @@ derek braun|1931-7913,Derek Braun (CBE Life Sciences Education),4,1,3,0,0,0.25,0
 javad sarvestan|1439-4456,Javad Sarvestan (Journal of Medical Internet Research),4,1,2,0,0,0.25,0.0456,0.6994,,0,1,0,0,claude-opus-5-6,0.5,stratified_random,1.0,False
 nancy pelaez|1931-7913,Nancy Pelaez (CBE Life Sciences Education),4,1,3,0,0,0.25,0.0456,0.6994,62.0,0,0,1,0,claude-haiku-5-5,0.5,community_added,1.0,False
 richard turner|1549-1277,Richard Turner (PLoS Medicine),4,1,3,0,1,0.25,0.0456,0.6994,,0,1,0,0,claude-opus-5-5,0.5,stratified_random,1.0,False
+carol brayne|1549-1277,Carol Brayne (PLoS Medicine),3,3,0,0,0,1.0,0.4385,1.0,,0,3,0,0,claude-opus-5-6,0.667,stratified_random,1.0,False
 hannah sevian|1931-7913,Hannah Sevian (CBE Life Sciences Education),3,2,1,0,0,0.6667,0.2077,0.9385,,0,2,0,0,Antigravity,1.0,community_added,1.0,False
 james hewlett|1931-7913,James Hewlett (CBE Life Sciences Education),3,2,1,0,0,0.6667,0.2077,0.9385,,0,2,0,0,Antigravity,1.0,community_added,1.0,False
 jean adams|1549-1277,Jean Adams (PLoS Medicine),3,2,1,0,1,0.6667,0.2077,0.9385,,1,1,0,0,Antigravity,0.667,stratified_random,1.0,False
@@ -21,6 +22,7 @@ jin eun yoo|1664-1078,Jin Eun Yoo (Frontiers in Psychology),3,2,1,0,1,0.6667,0.2
 peggy brickman|1931-7913,Peggy Brickman (CBE Life Sciences Education),3,2,1,0,0,0.6667,0.2077,0.9385,,0,1,1,0,Antigravity,0.667,community_added,1.0,False
 adya misra|1549-1277,Adya Misra (PLoS Medicine),3,1,2,0,0,0.3333,0.0615,0.7923,,0,1,0,0,Antigravity,0.667,stratified_random,1.0,False
 alexander muacevic|2168-8184,Alexander Muacevic (Cureus),3,1,2,0,0,0.3333,0.0615,0.7923,,0,1,0,0,claude-haiku-5-5,0.667,stratified_random,1.0,False
+alison farrell|1549-1277,Alison Farrell (PLoS Medicine),3,1,2,0,0,0.3333,0.0615,0.7923,,0,1,0,0,claude-haiku-5-5,0.667,stratified_random,1.0,False
 erin l. dolan|1931-7913,Erin L. Dolan (CBE Life Sciences Education),3,1,2,0,0,0.3333,0.0615,0.7923,170.0,1,0,0,0,Antigravity,1.0,community_added,1.0,False
 heng luo|1932-6203,Heng Luo (PLoS ONE),3,1,2,0,0,0.3333,0.0615,0.7923,,1,0,0,1,claude-haiku-5-5,0.333,community_added,1.0,False
 john r adler|2168-8184,John R Adler (Cureus),3,1,2,0,0,0.3333,0.0615,0.7923,,0,1,0,0,claude-haiku-5-5,0.667,stratified_random,1.0,False
@@ -32,7 +34,6 @@ jennifer knight|1931-7913,Jennifer Knight (CBE Life Sciences Education),3,0,3,0,
 michael j frank|2050-084X,Michael J Frank (eLife),3,0,3,0,0,0.0,0.0,0.5615,,0,0,0,0,claude-haiku-5-5,1.0,stratified_random,1.0,False
 roland g roberts|1544-9173,Roland G Roberts (PLoS biology),3,0,3,0,0,0.0,0.0,0.5615,,0,0,0,0,claude-haiku-5-5,0.667,stratified_random,0.667,False
 sergio machado|1664-1078,Sergio Machado (Frontiers in Psychology),3,0,3,0,0,0.0,0.0,0.5615,,0,0,0,0,claude-haiku-5-5,1.0,community_added,0.667,False
-carol brayne|1549-1277,Carol Brayne (PLoS Medicine),2,2,0,0,0,1.0,0.3424,1.0,,0,2,0,0,claude-opus-5-6,0.5,stratified_random,1.0,False
 claudia langenberg|1549-1277,Claudia Langenberg (PLoS Medicine),2,2,0,0,0,1.0,0.3424,1.0,,0,2,0,0,Antigravity,1.0,stratified_random,1.0,False
 j. alberto conejero|1932-6203,J. Alberto Conejero (PLoS ONE),2,2,0,0,0,1.0,0.3424,1.0,,1,1,0,0,OpenAI Codex GPT-6,1.0,community_added,1.0,False
 jacobus p. van wouwe|1932-6203,Jacobus P. van Wouwe (PLoS ONE),2,2,0,0,0,1.0,0.3424,1.0,47.0,0,1,1,0,claude-opus-5-6,0.5,stratified_random,1.0,False
@@ -67,7 +68,6 @@ scott d. lane|2076-328X,Scott D. Lane (Behavioral Sciences),2,1,1,0,0,0.5,0.0945
 scott m. williams|1553-7390,Scott M. Williams (PLoS genetics),2,1,1,0,0,0.5,0.0945,0.9055,,0,1,0,0,claude-opus-5-6,0.5,stratified_random,1.0,False
 stephanie law|2561-326X,Stephanie Law (JMIR formative research),2,1,1,0,0,0.5,0.0945,0.9055,,0,1,0,1,claude-opus-5-6,0.5,stratified_random,1.0,False
 adrien peyrache|2050-084X,Adrien Peyrache (eLife),2,0,2,0,0,0.0,0.0,0.6576,,0,0,0,0,claude-haiku-5-5,0.5,stratified_random,1.0,False
-alison farrell|1549-1277,Alison Farrell (PLoS Medicine),2,0,2,0,0,0.0,0.0,0.6576,,0,0,0,0,claude-haiku-5-5,1.0,stratified_random,1.0,False
 andrew r. dalby|1932-6203,Andrew R. Dalby (PLoS ONE),2,0,2,0,0,0.0,0.0,0.6576,128.0,0,0,0,0,Antigravity,0.5,community_added,0.5,False
 caitlin moyer|1549-1277,Caitlin Moyer (PLoS Medicine),2,0,2,0,0,0.0,0.0,0.6576,,0,0,0,0,claude-haiku-5-5,0.5,stratified_random,1.0,False
 christian büchel|2050-084X,Christian Büchel (eLife),2,0,2,0,0,0.0,0.0,0.6576,218.0,0,0,0,0,claude-haiku-5-5,1.0,stratified_random,1.0,False
@@ -200,6 +200,7 @@ hanna christiansen|1664-1078,Hanna Christiansen (Frontiers in Psychology),1,1,0,
 hans de steur|1932-6203,Hans De Steur (PLoS ONE),1,1,0,0,0,1.0,0.2065,1.0,165.0,1,0,0,0,antigravity-hourly,1.0,stratified_random,1.0,False
 hansani madushika abeywickrama|1932-6203,Hansani Madushika Abeywickrama (PLoS ONE),1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,stratified_random,1.0,False
 haroon lone|2837-8156,Haroon Lone (PLOS mental health),1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,stratified_random,1.0,False
+hedwig eisenbarth|1932-6203,Hedwig Eisenbarth (PLoS ONE),1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,stratified_random,1.0,False
 heng choon oliver chan|2076-328X,Heng Choon Oliver Chan (Behavioral Sciences),1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,community_added,1.0,False
 henkjan huisman|2167-8359,Henkjan Huisman (PeerJ),1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,stratified_random,1.0,False
 henry horng-shing lu|2767-3170,Henry Horng-Shing Lu (PLOS digital health),1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-haiku-5-5,1.0,stratified_random,1.0,False
@@ -287,6 +288,7 @@ maurizio pompili|1664-1078,Maurizio Pompili (Frontiers in Psychology),1,1,0,0,0,
 mazyar zahir|1932-6203,Mazyar Zahir (PLoS ONE),1,1,0,0,0,1.0,0.2065,1.0,,1,0,0,0,claude-opus-5-5,1.0,stratified_random,1.0,False
 mehmet serkan kirgiz|1932-6203,Mehmet Serkan Kirgiz (PLoS ONE),1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,stratified_random,1.0,False
 mete civelek|2297-055X,Mete Civelek (Frontiers in cardiovascular medicine),1,1,0,0,0,1.0,0.2065,1.0,88.0,0,1,0,0,antigravity-hourly,1.0,stratified_random,1.0,False
+michael a. motes|1932-6203,Michael A. Motes (PLoS ONE),1,1,0,0,0,1.0,0.2065,1.0,,0,0,1,0,claude-opus-5-6,1.0,community_added,1.0,False
 michael berger|1661-7827,Michael Berger (International journal of environmental research and public health),1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-haiku-5-5,1.0,stratified_random,1.0,False
 michael s. dempsey|1664-1078,Michael S. Dempsey (Frontiers in Psychology),1,1,0,0,0,1.0,0.2065,1.0,102.0,1,0,0,0,antigravity-hourly,1.0,community_added,1.0,False
 michel botbol|1932-6203,Michel Botbol (PLoS ONE),1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,stratified_random,1.0,False
@@ -301,6 +303,7 @@ myat htut nyunt|1932-6203,Myat Htut Nyunt (PLoS ONE),1,1,0,0,0,1.0,0.2065,1.0,,1
 niccolò tempini|1932-6203,Niccolò Tempini (PLoS ONE),1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,stratified_random,1.0,False
 nicola petrosillo|2036-7430,Nicola Petrosillo (Infectious disease reports),1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-5,1.0,stratified_random,1.0,False
 nidhi chaudhary|2090-0724,Nidhi Chaudhary (Journal of nutrition and metabolism),1,1,0,0,0,1.0,0.2065,1.0,,1,0,0,0,claude-opus-5-6,1.0,stratified_random,1.0,False
+nigel keith stepto|1932-6203,Nigel Keith Stepto (PLoS ONE),1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,stratified_random,1.0,False
 nihar ranjan jana|1932-6203,Nihar Ranjan Jana (PLoS ONE),1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,Antigravity,1.0,community_added,1.0,False
 nori takei|1932-6203,Nori Takei (PLoS ONE),1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,community_added,1.0,False
 norman b. schmidt|1932-6203,Norman B. Schmidt (PLoS ONE),1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,stratified_random,1.0,False
@@ -363,6 +366,7 @@ valerio zupo|2072-6643,Valerio Zupo (Nutrients),1,1,0,0,0,1.0,0.2065,1.0,28.0,0,
 vijayaprasad gopichandran|1932-6203,Vijayaprasad Gopichandran (PLoS ONE),1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,stratified_random,1.0,False
 vikram patel|1549-1277,Vikram Patel (PLoS Medicine),1,1,0,0,0,1.0,0.2065,1.0,50.0,0,0,1,0,antigravity-batch50,1.0,stratified_random,1.0,False
 vitomir kovanovic|1932-6203,Vitomir Kovanovic (PLoS ONE),1,1,0,0,0,1.0,0.2065,1.0,90.0,1,0,0,0,antigravity-hourly,1.0,stratified_random,1.0,False
+walid kamal abdelbasset|1932-6203,Walid Kamal Abdelbasset (PLoS ONE),1,1,0,0,0,1.0,0.2065,1.0,,0,0,1,0,claude-opus-5-6,1.0,stratified_random,1.0,False
 weihua fan|1664-1078,Weihua Fan (Frontiers in Psychology),1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,Antigravity,1.0,community_added,1.0,False
 wendy s garrett|2050-084X,Wendy S Garrett (eLife),1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,stratified_random,1.0,False
 william a. eaton|0027-8424,William A. Eaton (Proceedings of the National Academy of Sciences),1,1,0,0,0,1.0,0.2065,1.0,157.0,0,1,0,0,antigravity-hourly,1.0,stratified_random,1.0,False
@@ -466,6 +470,7 @@ delia d’agostino|1661-7827,Delia D’Agostino (International journal of enviro
 denes szucs|1664-1078,Denes Szucs (Frontiers in Psychology),1,0,1,0,0,0.0,0.0,0.7935,69.0,0,0,0,0,Antigravity,1.0,community_added,1.0,False
 detlef weigel|2050-084X,Detlef Weigel (eLife),1,0,1,0,0,0.0,0.0,0.7935,142.0,0,0,0,0,antigravity-hourly,1.0,stratified_random,1.0,False
 dhanamjayulu c.|1932-6203,Dhanamjayulu C. (PLoS ONE),1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-haiku-5-5,1.0,community_added,1.0,False
+di zou|1932-6203,Di Zou (PLoS ONE),1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-opus-5-6,1.0,community_added,1.0,False
 dr suzanne cannegieter|2475-0379,Dr Suzanne Cannegieter (Research and practice in thrombosis and haemostasis),1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-haiku-5-5,1.0,stratified_random,1.0,False
 ed gregg|1549-1277,Ed Gregg (PLoS Medicine),1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-haiku-5-5,1.0,stratified_random,1.0,False
 edite teixeira-lemos|2072-6643,Edite Teixeira-Lemos (Nutrients),1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-haiku-5-5,1.0,stratified_random,1.0,False
@@ -668,6 +673,7 @@ neftali eduardo antonio-villa|1932-6203,Neftali Eduardo Antonio-Villa (PLoS ONE)
 nicholas j wareham|1549-1277,Nicholas J Wareham (PLoS Medicine),1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,Antigravity,1.0,stratified_random,1.0,False
 nicholas j. wareham|1549-1277,Nicholas J. Wareham (PLoS Medicine),1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-haiku-5-5,1.0,stratified_random,1.0,False
 nicholette d. palmer|1932-6203,Nicholette D. Palmer (PLoS ONE),1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-haiku-5-5,1.0,stratified_random,1.0,False
+nickolas g. kavallieratos|2075-4450,Nickolas G. Kavallieratos (Insects),1,0,1,0,0,0.0,0.0,0.7935,102.0,0,0,0,0,claude-haiku-5-5,1.0,stratified_random,1.0,False
 nicola luigi bragazzi|2072-6643,Nicola Luigi Bragazzi (Nutrients),1,0,0,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-opus-5-6,1.0,stratified_random,1.0,False
 nicola magnavita|2174-8144,"Nicola Magnavita (European journal of investigation in health, psychology and education)",1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-opus-5-5,1.0,stratified_random,1.0,False
 nicola segata|2379-5077,Nicola Segata (mSystems),1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,antigravity-hourly,1.0,stratified_random,1.0,False
@@ -796,6 +802,7 @@ wolfgang einhäuser|1553-734X,Wolfgang Einhäuser (PLoS computational biology),1
 wuxiang xie|2297-055X,Wuxiang Xie (Frontiers in cardiovascular medicine),1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-haiku-5-5,1.0,stratified_random,1.0,False
 y zhan|1932-6203,Y Zhan (PLoS ONE),1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-opus-5-5,1.0,stratified_random,1.0,False
 yanchao bi|2050-084X,Yanchao Bi (eLife),1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-opus-5-5,1.0,stratified_random,1.0,False
+yitagesu habtu aweke|1932-6203,Yitagesu Habtu Aweke (PLoS ONE),1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-haiku-5-5,1.0,community_added,1.0,False
 yoshihiro fukumoto|1932-6203,Yoshihiro Fukumoto (PLoS ONE),1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-opus-5-5,1.0,stratified_random,1.0,False
 yuh-yuh li|1932-6203,Yuh-Yuh Li (PLoS ONE),1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-opus-5-5,1.0,stratified_random,1.0,False
 yun li|1932-6203,Yun Li (PLoS ONE),1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-haiku-5-5,1.0,community_added,1.0,False

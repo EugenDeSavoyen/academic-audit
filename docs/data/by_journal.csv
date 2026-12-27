@@ -1,16 +1,16 @@
 key,label,audited_papers,confirmed_finding_papers,clean_reproduced_papers,retracted_papers,prior_scrutiny_papers,finding_rate,wilson_ci95_low,wilson_ci95_high,median_turnaround_days,tier1_findings,tier2_findings,tier3_findings,affects_headline_papers,dominant_model,dominant_model_share,dominant_stratum,dominant_stratum_share
 0140-6736,The Lancet,532,166,366,1,142,0.312,0.2741,0.3526,,6,128,32,0,gemini-3-pro,0.977,community_added,0.927
-1932-6203,PLoS ONE,288,110,175,0,16,0.3819,0.3277,0.4393,148.0,25,76,9,5,claude-haiku-5-5,0.427,stratified_random,0.747
+1932-6203,PLoS ONE,294,114,177,0,16,0.3878,0.3338,0.4446,148.0,25,78,11,5,claude-haiku-5-5,0.422,stratified_random,0.741
 1664-1078,Frontiers in Psychology,179,83,95,0,6,0.4637,0.3922,0.5367,102.0,19,53,11,8,claude-haiku-5-5,0.374,community_added,0.715
-2041-1723,Nature Communications,121,48,73,0,10,0.3967,0.314,0.4857,280.0,19,25,4,6,claude-haiku-5-5,0.421,stratified_random,0.95
+2041-1723,Nature Communications,122,49,73,0,10,0.4016,0.3189,0.4903,280.0,19,26,4,6,claude-haiku-5-5,0.418,stratified_random,0.951
 1931-7913,CBE Life Sciences Education,115,56,59,0,2,0.487,0.3975,0.5772,183.0,13,34,9,2,Antigravity,0.574,community_added,0.922
-1549-1277,PLoS Medicine,75,25,50,0,4,0.3333,0.2371,0.4458,193.5,4,18,3,0,claude-haiku-5-5,0.413,stratified_random,0.987
+1549-1277,PLoS Medicine,77,27,50,0,4,0.3506,0.2535,0.462,193.5,4,20,3,0,claude-haiku-5-5,0.403,stratified_random,0.987
+2045-2322,Scientific Reports,74,29,45,0,4,0.3919,0.2886,0.5058,180.0,3,21,5,0,claude-haiku-5-5,0.446,stratified_random,0.851
 1078-8956,Nature Medicine,74,17,57,0,9,0.2297,0.1487,0.3375,209.5,0,13,4,0,claude-haiku-5-5,0.554,stratified_random,1.0
-2045-2322,Scientific Reports,73,28,45,0,4,0.3836,0.2805,0.4983,171.0,3,20,5,0,claude-haiku-5-5,0.438,stratified_random,0.849
 0028-0836,Nature,67,28,39,0,24,0.4179,0.3074,0.5373,416.0,15,11,2,4,antigravity-hourly,0.358,stratified_random,0.866
 0959-8138,BMJ,59,18,41,0,9,0.3051,0.2025,0.4315,,1,16,1,0,claude-haiku-5-5,0.492,stratified_random,0.983
 2056-7936,NPJ science of learning,44,23,21,0,1,0.5227,0.3794,0.6625,150.5,9,10,4,4,OpenAI Codex GPT-6,0.568,community_added,0.841
-2072-6643,Nutrients,37,15,20,0,1,0.4054,0.2635,0.5651,28.0,3,12,0,1,claude-haiku-5-5,0.378,stratified_random,0.973
+2072-6643,Nutrients,38,16,20,0,1,0.4211,0.2785,0.5781,28.0,3,12,1,1,claude-haiku-5-5,0.395,stratified_random,0.974
 1439-4456,Journal of Medical Internet Research,27,9,17,0,0,0.3333,0.1864,0.5218,76.0,0,9,0,0,claude-haiku-5-5,0.444,stratified_random,0.963
 2076-328X,Behavioral Sciences,22,11,11,0,1,0.5,0.3072,0.6928,43.0,5,4,2,2,claude-haiku-5-5,0.364,community_added,0.591
 2050-084X,eLife,21,5,16,0,0,0.2381,0.1063,0.4509,119.5,0,4,1,0,claude-haiku-5-5,0.476,stratified_random,1.0
@@ -20,9 +20,9 @@ key,label,audited_papers,confirmed_finding_papers,clean_reproduced_papers,retrac
 1661-7827,International journal of environmental research and public health,17,9,8,0,0,0.5294,0.3096,0.7383,48.5,1,8,0,0,claude-haiku-5-5,0.471,stratified_random,1.0
 unknown journal,Unknown journal,17,7,10,0,3,0.4118,0.2161,0.6399,242.5,2,4,1,0,antigravity-hourly,0.588,stratified_random,0.882
 1935-7885,Journal of microbiology & biology education,15,7,8,0,0,0.4667,0.2481,0.6988,94.0,0,6,1,0,claude-haiku-5-5,0.4,community_added,1.0
+2051-1426,Journal for immunotherapy of cancer,15,6,9,0,3,0.4,0.1982,0.6425,84.0,0,4,2,0,claude-haiku-5-5,0.4,stratified_random,0.933
 0091-6765,Environmental health perspectives,15,5,10,0,1,0.3333,0.1518,0.5829,203.0,0,4,1,0,claude-haiku-5-5,0.667,stratified_random,1.0
 1061-4036,Nature genetics,14,7,7,0,3,0.5,0.268,0.732,,0,6,1,0,claude-opus-5-6,0.5,stratified_random,0.929
-2051-1426,Journal for immunotherapy of cancer,14,5,9,0,3,0.3571,0.1634,0.6124,84.0,0,3,2,0,claude-haiku-5-5,0.429,stratified_random,0.929
 1544-9173,PLoS biology,13,4,9,0,1,0.3077,0.1268,0.5763,125.0,1,2,1,0,claude-haiku-5-5,0.385,stratified_random,0.923
 1552-5260,Alzheimer's & dementia : the journal of the Alzheimer's Association,13,3,10,0,1,0.2308,0.0818,0.5026,117.0,0,2,1,0,claude-haiku-5-5,0.769,stratified_random,1.0
 1573-7608,Education and information technologies,12,7,5,0,1,0.5833,0.3195,0.8067,114.5,1,6,0,1,claude-haiku-5-5,0.583,community_added,0.917
@@ -90,6 +90,7 @@ unknown journal,Unknown journal,17,7,10,0,3,0.4118,0.2161,0.6399,242.5,2,4,1,0,a
 0903-1936,The European respiratory journal,4,2,2,0,0,0.5,0.15,0.85,,0,2,0,0,claude-opus-5-6,0.5,stratified_random,1.0
 0021-9738,The Journal of clinical investigation,4,2,2,0,2,0.5,0.15,0.85,,0,1,1,0,claude-opus-5-6,0.5,stratified_random,1.0
 1945-4589,Aging,4,1,3,0,0,0.25,0.0456,0.6994,,0,1,0,0,claude-haiku-5-5,0.5,stratified_random,1.0
+2045-7634,Cancer medicine,4,1,3,0,0,0.25,0.0456,0.6994,323.0,0,0,1,0,claude-opus-5-5,0.5,stratified_random,1.0
 2072-6694,Cancers,4,1,3,0,0,0.25,0.0456,0.6994,,0,1,0,0,claude-haiku-5-5,0.75,stratified_random,1.0
 0160-4120,Environment international,4,1,3,0,1,0.25,0.0456,0.6994,,0,1,0,0,claude-haiku-5-5,0.5,stratified_random,1.0
 0013-9351,Environmental research,4,1,3,0,0,0.25,0.0456,0.6994,,0,1,0,0,claude-haiku-5-5,0.5,stratified_random,0.75
@@ -117,6 +118,7 @@ unknown journal,Unknown journal,17,7,10,0,3,0.4118,0.2161,0.6399,242.5,2,4,1,0,a
 2379-3708,JCI insight,3,2,1,0,0,0.6667,0.2077,0.9385,156.0,0,2,0,0,claude-opus-5-5,0.333,stratified_random,1.0
 2373-8057,NPJ Parkinson's disease,3,2,1,0,0,0.6667,0.2077,0.9385,,0,2,0,0,claude-opus-5-6,1.0,stratified_random,1.0
 2055-5784,Pilot and feasibility studies,3,2,1,0,0,0.6667,0.2077,0.9385,235.0,0,2,0,0,claude-haiku-5-5,0.667,stratified_random,1.0
+0965-2140,"Addiction (Abingdon, England)",3,1,2,0,0,0.3333,0.0615,0.7923,,0,1,0,0,claude-opus-5-6,0.333,stratified_random,1.0
 1472-6920,BMC medical education,3,1,2,0,0,0.3333,0.0615,0.7923,125.0,1,0,0,0,claude-haiku-5-5,0.667,stratified_random,1.0
 1471-244X,BMC psychiatry,3,1,2,0,0,0.3333,0.0615,0.7923,,0,1,0,0,claude-haiku-5-5,0.667,stratified_random,1.0
 2052-4897,BMJ open diabetes research & care,3,1,2,0,1,0.3333,0.0615,0.7923,,0,1,0,0,claude-haiku-5-5,1.0,stratified_random,1.0
@@ -128,6 +130,7 @@ unknown journal,Unknown journal,17,7,10,0,3,0.4118,0.2161,0.6399,242.5,2,4,1,0,a
 2509-2715,GeroScience,3,1,2,0,0,0.3333,0.0615,0.7923,122.0,0,1,0,0,claude-haiku-5-5,0.667,stratified_random,1.0
 2192-5682,Global spine journal,3,1,2,0,0,0.3333,0.0615,0.7923,,0,1,0,0,claude-haiku-5-5,0.667,stratified_random,1.0
 2227-9032,"Healthcare (Basel, Switzerland)",3,1,2,0,0,0.3333,0.0615,0.7923,106.0,0,1,0,0,claude-opus-5-6,0.333,stratified_random,0.667
+2837-6056,"Imaging neuroscience (Cambridge, Mass.)",3,1,2,0,0,0.3333,0.0615,0.7923,,0,0,1,0,claude-haiku-5-5,0.667,stratified_random,1.0
 2574-3805,JAMA Network Open,3,1,2,0,0,0.3333,0.0615,0.7923,,0,1,0,0,claude-haiku-5-5,0.667,community_added,0.667
 2515-5091,JNCI cancer spectrum,3,1,2,0,0,0.3333,0.0615,0.7923,,0,1,0,0,claude-haiku-5-5,0.667,stratified_random,1.0
 2077-0383,Journal of clinical medicine,3,1,2,0,0,0.3333,0.0615,0.7923,,0,1,0,0,claude-haiku-5-5,0.667,stratified_random,1.0
@@ -140,7 +143,6 @@ unknown journal,Unknown journal,17,7,10,0,3,0.4118,0.2161,0.6399,242.5,2,4,1,0,a
 2352-4642,The Lancet. Child & adolescent health,3,1,2,0,0,0.3333,0.0615,0.7923,,1,0,0,0,claude-haiku-5-5,0.667,stratified_random,1.0
 2150-7511,mBio,3,1,2,0,0,0.3333,0.0615,0.7923,24.0,0,1,0,0,claude-opus-5-6,0.333,stratified_random,1.0
 1465-5411,Breast cancer research : BCR,3,0,3,0,0,0.0,0.0,0.5615,,0,0,0,0,claude-haiku-5-5,1.0,stratified_random,1.0
-2045-7634,Cancer medicine,3,0,3,0,0,0.0,0.0,0.5615,,0,0,0,0,claude-opus-5-5,0.667,stratified_random,1.0
 2752-4191,European heart journal open,3,0,3,0,1,0.0,0.0,0.5615,,0,0,0,0,claude-haiku-5-5,0.667,stratified_random,1.0
 1664-3224,Frontiers in immunology,3,0,3,0,0,0.0,0.0,0.5615,138.0,0,0,0,0,claude-haiku-5-5,0.333,stratified_random,1.0
 0964-6906,Human Molecular Genetics,3,0,3,0,0,0.0,0.0,0.5615,20.5,0,0,0,0,antigravity-batch50,0.667,stratified_random,1.0
@@ -163,6 +165,7 @@ unknown journal,Unknown journal,17,7,10,0,3,0.4118,0.2161,0.6399,242.5,2,4,1,0,a
 2333-7214,Gerontology & geriatric medicine,2,2,0,0,0,1.0,0.3424,1.0,,0,2,0,0,claude-opus-5-6,0.5,stratified_random,1.0
 1201-9712,International journal of infectious diseases : IJID : official publication of the International Society for Infectious Diseases,2,2,0,0,1,1.0,0.3424,1.0,38.0,0,1,1,0,claude-opus-5-6,0.5,stratified_random,1.0
 2291-9694,JMIR medical informatics,2,2,0,0,0,1.0,0.3424,1.0,,0,1,1,0,claude-haiku-5-5,1.0,stratified_random,1.0
+2222-1735,Journal of Education and Practice,2,2,0,0,0,1.0,0.3424,1.0,,1,1,0,1,claude-opus-5-6,0.5,community_added,1.0
 1050-8392,Journal of research on adolescence : the official journal of the Society for Research on Adolescence,2,2,0,0,0,1.0,0.3424,1.0,,0,1,1,0,claude-opus-5-6,0.5,stratified_random,1.0
 0002-8614,Journal of the American Geriatrics Society,2,2,0,0,0,1.0,0.3424,1.0,,0,2,0,0,claude-opus-5-6,1.0,stratified_random,1.0
 2167-8359,PeerJ,2,2,0,0,0,1.0,0.3424,1.0,,0,2,0,0,claude-opus-5-6,1.0,stratified_random,1.0
@@ -193,7 +196,6 @@ unknown journal,Unknown journal,17,7,10,0,3,0.4118,0.2161,0.6399,242.5,2,4,1,0,a
 0390-6078,Haematologica,2,1,1,0,0,0.5,0.0945,0.9055,,0,1,0,0,claude-haiku-5-5,0.5,stratified_random,1.0
 1477-7517,Harm reduction journal,2,1,0,0,0,0.5,0.0945,0.9055,,0,1,0,0,claude-opus-5-6,1.0,stratified_random,1.0
 1477-7525,Health and quality of life outcomes,2,1,1,0,0,0.5,0.0945,0.9055,,0,1,0,0,claude-opus-5-6,0.5,stratified_random,1.0
-2837-6056,"Imaging neuroscience (Cambridge, Mass.)",2,1,1,0,0,0.5,0.0945,0.9055,,0,0,1,0,unspecified,0.5,stratified_random,1.0
 0937-3462,International Urogynecology Journal,2,1,1,0,0,0.5,0.0945,0.9055,84.0,0,1,0,0,claude-opus-5-6,0.5,stratified_random,1.0
 1353-4505,International journal for quality in health care : journal of the International Society for Quality in Health Care,2,1,1,0,0,0.5,0.0945,0.9055,212.0,0,1,0,0,antigravity-hourly,0.5,stratified_random,1.0
 2352-9067,International journal of cardiology. Heart & vasculature,2,1,1,0,0,0.5,0.0945,0.9055,48.0,1,0,0,1,unspecified,0.5,stratified_random,1.0
@@ -210,6 +212,7 @@ unknown journal,Unknown journal,17,7,10,0,3,0.4118,0.2161,0.6399,242.5,2,4,1,0,a
 2378-8038,Laryngoscope investigative otolaryngology,2,1,1,0,0,0.5,0.0945,0.9055,,0,1,0,0,claude-haiku-5-5,0.5,stratified_random,1.0
 0378-5122,Maturitas,2,1,1,0,0,0.5,0.0945,0.9055,,0,1,0,0,claude-opus-5-6,0.5,stratified_random,1.0
 2666-6359,"Med (New York, N.Y.)",2,1,1,0,0,0.5,0.0945,0.9055,,0,1,0,0,claude-haiku-5-5,1.0,stratified_random,1.0
+1525-0016,Molecular therapy : the journal of the American Society of Gene Therapy,2,1,1,0,0,0.5,0.0945,0.9055,,0,0,1,0,claude-haiku-5-5,1.0,stratified_random,1.0
 0885-3185,Movement disorders : official journal of the Movement Disorder Society,2,1,1,0,0,0.5,0.0945,0.9055,,0,0,1,0,claude-opus-5-6,0.5,stratified_random,1.0
 2157-846X,Nature biomedical engineering,2,1,1,0,0,0.5,0.0945,0.9055,,1,0,0,1,antigravity-hourly,0.5,stratified_random,1.0
 1053-8119,NeuroImage,2,1,1,0,0,0.5,0.0945,0.9055,,1,0,0,1,claude-opus-5-5,0.5,stratified_random,1.0
@@ -227,7 +230,6 @@ unknown journal,Unknown journal,17,7,10,0,3,0.4118,0.2161,0.6399,242.5,2,4,1,0,a
 2070-7266,Tobacco induced diseases,2,1,1,0,0,0.5,0.0945,0.9055,,0,1,0,0,claude-opus-5-6,0.5,stratified_random,1.0
 2305-6304,Toxics,2,1,1,0,0,0.5,0.0945,0.9055,23.0,0,1,0,0,antigravity-hourly,0.5,stratified_random,1.0
 1303-6521,Turkish Online Journal of Educational Technology - TOJET,2,1,1,0,0,0.5,0.0945,0.9055,,0,1,0,0,claude-haiku-5-5,0.5,community_added,1.0
-0965-2140,"Addiction (Abingdon, England)",2,0,2,0,0,0.0,0.0,0.6576,,0,0,0,0,claude-opus-5-5,0.5,stratified_random,1.0
 2666-6022,American heart journal plus : cardiology research and practice,2,0,2,0,0,0.0,0.0,0.6576,,0,0,0,0,claude-haiku-5-5,1.0,stratified_random,1.0
 1073-449X,American journal of respiratory and critical care medicine,2,0,2,0,0,0.0,0.0,0.6576,,0,0,0,0,claude-haiku-5-5,1.0,stratified_random,1.0
 2049-0801,Annals of medicine and surgery (2012),2,0,2,0,0,0.0,0.0,0.6576,,0,0,0,0,claude-haiku-5-5,0.5,stratified_random,1.0
@@ -281,6 +283,7 @@ unknown journal,Unknown journal,17,7,10,0,3,0.4118,0.2161,0.6399,242.5,2,4,1,0,a
 2997-3805,Alzheimer's & dementia. Behavior & socioeconomics of aging,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-haiku-5-5,1.0,stratified_random,1.0
 1175-3277,"American journal of cardiovascular drugs : drugs, devices, and other interventions",1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,antigravity-hourly,1.0,stratified_random,1.0
 0890-1171,American journal of health promotion : AJHP,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,stratified_random,1.0
+0883-6612,Annals of behavioral medicine : a publication of the Society of Behavioral Medicine,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,stratified_random,1.0
 1464-4096,BJU international,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,stratified_random,1.0
 1472-6939,BMC medical ethics,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-5,1.0,stratified_random,1.0
 1471-2377,BMC neurology,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-5,1.0,stratified_random,1.0
@@ -323,6 +326,7 @@ unknown journal,Unknown journal,17,7,10,0,3,0.4118,0.2161,0.6399,242.5,2,4,1,0,a
 2673-4842,Frontiers in oral health,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,stratified_random,1.0
 2297-1769,Frontiers in veterinary science,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,stratified_random,1.0
 1479-6694,"Future oncology (London, England)",1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,antigravity-hourly,1.0,stratified_random,1.0
+1098-3600,Genetics in medicine : official journal of the American College of Medical Genetics,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-haiku-5-5,1.0,stratified_random,1.0
 0017-8748,Headache,1,1,0,0,1,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,stratified_random,1.0
 2191-1991,Health economics review,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-haiku-5-5,1.0,stratified_random,1.0
 2471-254X,Hepatology communications,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-haiku-5-5,1.0,stratified_random,1.0
@@ -342,7 +346,6 @@ unknown journal,Unknown journal,17,7,10,0,3,0.4118,0.2161,0.6399,242.5,2,4,1,0,a
 2155-6113,Journal of AIDS & clinical research,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,stratified_random,1.0
 1932-2259,Journal of Cancer Survivorship,1,1,0,0,0,1.0,0.2065,1.0,139.0,0,1,0,0,claude-opus-5-6,1.0,stratified_random,1.0
 0168-7034,Journal of Consumer Policy,1,1,0,0,1,1.0,0.2065,1.0,274.0,1,0,0,0,gemini-4,1.0,nominated,1.0
-2222-1735,Journal of Education and Practice,1,1,0,0,0,1.0,0.2065,1.0,,1,0,0,1,antigravity-hourly,1.0,community_added,1.0
 1305-578X,Journal of Language and Linguistic Studies,1,1,0,0,0,1.0,0.2065,1.0,98.0,1,0,0,1,antigravity-hourly,1.0,community_added,1.0
 2167-8715,Journal of Media Literacy Education,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,community_added,1.0
 1742-2094,Journal of Neuroinflammation,1,1,0,0,0,1.0,0.2065,1.0,83.0,1,0,0,0,antigravity-hourly,1.0,stratified_random,1.0
@@ -392,6 +395,7 @@ unknown journal,Unknown journal,17,7,10,0,3,0.4118,0.2161,0.6399,242.5,2,4,1,0,a
 science immunology,Science Immunology,1,1,0,0,0,1.0,0.2065,1.0,27.0,1,0,0,0,antigravity-hourly,1.0,stratified_random,1.0
 1075-5470,Science communication,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,stratified_random,1.0
 1532-799X,Scientific studies of reading : the official journal of the Society for the Scientific Study of Reading,1,1,0,0,0,1.0,0.2065,1.0,,0,0,1,0,Antigravity,1.0,community_added,1.0
+2632-5012,Sleep advances : a journal of the Sleep Research Society,1,1,0,0,0,1.0,0.2065,1.0,,1,0,0,0,claude-opus-5-6,1.0,stratified_random,1.0
 2352-7218,Sleep health,1,1,0,0,0,1.0,0.2065,1.0,,0,0,1,0,claude-opus-5-6,1.0,stratified_random,1.0
 0962-2802,Statistical Methods in Medical Research,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,antigravity-batch50,1.0,stratified_random,1.0
 1757-6512,Stem cell research & therapy,1,1,0,0,0,1.0,0.2065,1.0,,1,0,0,0,claude-opus-5-6,1.0,stratified_random,1.0
@@ -517,6 +521,7 @@ genomics,Genomics,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,antigravity-audit,1.0,humani
 2662-2211,Implementation science communications,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-haiku-5-5,1.0,stratified_random,1.0
 1353-8047,Injury prevention : journal of the International Society for Child and Adolescent Injury Prevention,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-haiku-5-5,1.0,stratified_random,1.0
 0046-9580,"Inquiry : a journal of medical care organization, provision and financing",1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-opus-5-5,1.0,stratified_random,1.0
+2075-4450,Insects,1,0,1,0,0,0.0,0.0,0.7935,102.0,0,0,0,0,claude-haiku-5-5,1.0,stratified_random,1.0
 2148-7456,International Journal of Assessment Tools in Education,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-haiku-5-5,1.0,community_added,1.0
 2772-4875,International Journal of Cardiology Cardiovascular Risk and Prevention,1,0,1,0,0,0.0,0.0,0.7935,210.0,0,0,0,0,claude-haiku-5-5,1.0,stratified_random,1.0
 2365-9440,International journal of educational technology in higher education,1,0,1,0,0,0.0,0.0,0.7935,100.0,0,0,0,0,Antigravity,1.0,community_added,1.0
@@ -586,7 +591,6 @@ mind language,Mind & Language,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,antigravity-audi
 minnesota law review,Minnesota Law Review,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,antigravity-audit,1.0,historical_law_review_roster,1.0
 2040-2392,Molecular autism,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-opus-5-5,1.0,stratified_random,1.0
 2212-8778,Molecular metabolism,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-haiku-5-5,1.0,stratified_random,1.0
-1525-0016,Molecular therapy : the journal of the American Society of Gene Therapy,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-haiku-5-5,1.0,stratified_random,1.0
 2330-1619,Movement disorders clinical practice,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-haiku-5-5,1.0,stratified_random,1.0
 1352-4585,"Multiple sclerosis (Houndmills, Basingstoke, England)",1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-haiku-5-5,1.0,stratified_random,1.0
 2056-7944,NPJ genomic medicine,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-opus-5-5,1.0,stratified_random,1.0
