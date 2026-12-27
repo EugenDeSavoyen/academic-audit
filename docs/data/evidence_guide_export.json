@@ -2,8 +2,8 @@
   "schema_version": "academic-audit-evidence-guide-export/1",
   "target_exchange_schema": "0.3-draft",
   "license": "https://creativecommons.org/publicdomain/zero/1.0/",
-  "generated_at_utc": "2026-12-27T00:55:51Z",
-  "record_count": 3057,
+  "generated_at_utc": "2026-12-27T02:18:56Z",
+  "record_count": 3077,
   "entries": [
     {
       "idempotency_key": "academic-audit-alzh-pmc10258627-1a99fea8067ed4a9",
@@ -94753,6 +94753,110 @@
       }
     },
     {
+      "idempotency_key": "academic-audit-educ-pmc10740690-78dbef18b2effb40",
+      "work_id": "educ-pmc10740690",
+      "report_url": "https://academicaudit.site/audits/educ-pmc10740690/",
+      "record": {
+        "publication_status": "",
+        "is_retracted": false,
+        "check_ids": [
+          "chk-t2-interaction-cb-t",
+          "chk-t4-male-estimate-in-ci",
+          "chk-lbe-share-conclusion",
+          "chk-lbe-split-percent",
+          "chk-gender-split-percent",
+          "chk-r-lbe-sos",
+          "chk-r-lbe-cb",
+          "chk-r-sos-cb",
+          "chk-t2-m1-lbe-t",
+          "chk-t2-m1-interaction-t",
+          "chk-t2-m2-gender-t",
+          "chk-t2-m2-sos-t",
+          "chk-cb-by-lbe-conservation",
+          "chk-sos-by-lbe-conservation",
+          "chk-cb-by-gender-conservation"
+        ],
+        "schema_version": "0.3-draft",
+        "source_record_id": "academic-audit:educ-pmc10740690",
+        "targets": [
+          {
+            "id": "paper",
+            "kind": "work",
+            "doi": "10.3390/bs13121001",
+            "pmcid": "PMC10740690"
+          }
+        ],
+        "check": {
+          "family": "statistical_consistency",
+          "method": {
+            "name": "Academic Audit Deterministic Forensic Kernel",
+            "uri": "https://academicaudit.site/methods/"
+          },
+          "target_refs": [
+            "paper"
+          ],
+          "coverage": "Examined: JATS full-text XML, published statistics and tables. Not in scope: registry comparison, preprint-to-journal version alignment, citation and reference integrity, funding and competing-interest disclosures, textual overlap and paraphrasing."
+        },
+        "provenance": {
+          "mode": "automated",
+          "producer": {
+            "name": "Academic Audit",
+            "url": "https://academicaudit.site/"
+          },
+          "performed_at": "2026-12-27",
+          "components": [
+            {
+              "kind": "tool",
+              "name": "academic-audit-verifier",
+              "version": "1.0.0",
+              "version_status": "reported",
+              "commit": "a403eac5502792a0e9dece8bc629d074157a2e25",
+              "commit_url": "https://github.com/ambientchiefbridge-cmd/academic-audit/commit/a403eac5502792a0e9dece8bc629d074157a2e25"
+            },
+            {
+              "kind": "model",
+              "name": "claude-opus-5-6",
+              "version": null,
+              "version_status": "reported"
+            }
+          ]
+        },
+        "execution": {
+          "status": "completed"
+        },
+        "result": {
+          "outcome": "flags_reported",
+          "summary": "Among 1,079 Chinese college students, most printed counts, means and test values reproduce, but three printed values do not agree with the rest of the paper. The Conclusions say 46.47% of students had left-behind experiences, while the sample description gives 553 (51.25%). The Table 2 gender-interaction t of 1.47 does not follow from its coefficient 0.13 and standard error 0.19, which give about 0.68. The male indirect effect 0.003 in Table 4 lies outside its own interval of -0.007 to 0.001. None changes the main association the paper reports.",
+          "findings": [
+            {
+              "id": "chk-t2-interaction-cb-t",
+              "code": "REGRESSION_CI_STAT_IMPOSSIBILITY",
+              "check_type": "regression_consistency"
+            },
+            {
+              "id": "chk-t4-male-estimate-in-ci",
+              "code": "REGRESSION_CI_STAT_IMPOSSIBILITY",
+              "check_type": "regression_consistency"
+            },
+            {
+              "id": "chk-lbe-share-conclusion",
+              "code": "CLAIM_CONSISTENCY_MISMATCH",
+              "check_type": "claim_consistency"
+            }
+          ],
+          "evidence": [
+            {
+              "status": "available",
+              "role": "method_output",
+              "uri": "https://academicaudit.site/audits/educ-pmc10740690/",
+              "text": "Deterministic base-branch forensic kernel verification bundle (work_id=educ-pmc10740690, payload_sha256=78dbef18b2effb40)."
+            }
+          ]
+        },
+        "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    },
+    {
       "idempotency_key": "academic-audit-educ-pmc10755297-3b0818a6459d0990",
       "work_id": "educ-pmc10755297",
       "report_url": "https://academicaudit.site/audits/educ-pmc10755297/",
@@ -99298,6 +99402,105 @@
       }
     },
     {
+      "idempotency_key": "academic-audit-educ-pmc11658982-b06869161e83a8a7",
+      "work_id": "educ-pmc11658982",
+      "report_url": "https://academicaudit.site/audits/educ-pmc11658982/",
+      "record": {
+        "publication_status": "",
+        "is_retracted": false,
+        "check_ids": [
+          "chk-1",
+          "chk-2",
+          "chk-3",
+          "chk-4",
+          "chk-5"
+        ],
+        "schema_version": "0.3-draft",
+        "source_record_id": "academic-audit:educ-pmc11658982",
+        "targets": [
+          {
+            "id": "paper",
+            "kind": "work",
+            "doi": "10.3389/fpsyg.2024.1426559",
+            "pmcid": "PMC11658982"
+          }
+        ],
+        "check": {
+          "family": "statistical_consistency",
+          "method": {
+            "name": "Academic Audit Deterministic Forensic Kernel",
+            "uri": "https://academicaudit.site/methods/"
+          },
+          "target_refs": [
+            "paper"
+          ],
+          "coverage": "Examined: JATS full-text XML, published statistics and tables. Not in scope: registry comparison, preprint-to-journal version alignment, citation and reference integrity, funding and competing-interest disclosures, textual overlap and paraphrasing."
+        },
+        "provenance": {
+          "mode": "automated",
+          "producer": {
+            "name": "Academic Audit",
+            "url": "https://academicaudit.site/"
+          },
+          "performed_at": "2026-12-27",
+          "components": [
+            {
+              "kind": "tool",
+              "name": "academic-audit-verifier",
+              "version": "1.0.0",
+              "version_status": "reported",
+              "commit": "a403eac5502792a0e9dece8bc629d074157a2e25",
+              "commit_url": "https://github.com/ambientchiefbridge-cmd/academic-audit/commit/a403eac5502792a0e9dece8bc629d074157a2e25"
+            },
+            {
+              "kind": "model",
+              "name": "claude-opus-5-6",
+              "version": null,
+              "version_status": "reported"
+            }
+          ]
+        },
+        "execution": {
+          "status": "completed"
+        },
+        "result": {
+          "outcome": "flags_reported",
+          "summary": "This study surveyed 881 university students about online gaming, stress and anxiety, and four of its printed values do not agree with its other numbers. Female and male shares of 60.1% and 39.9% do not match counts of 457 and 424 (51.9% and 48.1%). The 98.88% response rate cannot come from 1,102 of 1,115. One coefficient is printed as 0.00 with an interval of 0.01 to 0.03. The gender means in Table 2 weight to 1.78, not the overall 1.74; swapping the male and female labels would give 1.74, and the text also says males scored higher.",
+          "findings": [
+            {
+              "id": "chk-1",
+              "code": "CONTINGENCY_MARGIN_IMPOSSIBILITY",
+              "check_type": "contingency"
+            },
+            {
+              "id": "chk-2",
+              "code": "ARITHMETIC_IMPOSSIBILITY",
+              "check_type": "grim"
+            },
+            {
+              "id": "chk-3",
+              "code": "REGRESSION_CI_STAT_IMPOSSIBILITY",
+              "check_type": "regression_consistency"
+            },
+            {
+              "id": "chk-4",
+              "code": "RATIO_CI_OR_SUBGROUP_ARITHMETIC_IMPOSSIBILITY",
+              "check_type": "table_ratio_and_subgroup"
+            }
+          ],
+          "evidence": [
+            {
+              "status": "available",
+              "role": "method_output",
+              "uri": "https://academicaudit.site/audits/educ-pmc11658982/",
+              "text": "Deterministic base-branch forensic kernel verification bundle (work_id=educ-pmc11658982, payload_sha256=b06869161e83a8a7)."
+            }
+          ]
+        },
+        "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    },
+    {
       "idempotency_key": "academic-audit-educ-pmc11659862-977df9366a88babe",
       "work_id": "educ-pmc11659862",
       "report_url": "https://academicaudit.site/audits/educ-pmc11659862/",
@@ -100845,6 +101048,129 @@
               "role": "method_output",
               "uri": "https://academicaudit.site/audits/educ-pmc12002261/",
               "text": "Completed deterministic verification checks within stated scope (Examined: JATS full-text XML, rerun with supplied data files. Not in scope: published statistics and tables, registry comparison, preprint-to-journal version alignment, citation and reference integrity, funding and competing-interest disclosures.)."
+            }
+          ]
+        },
+        "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    },
+    {
+      "idempotency_key": "academic-audit-educ-pmc12015612-decb82d68d1cf383",
+      "work_id": "educ-pmc12015612",
+      "report_url": "https://academicaudit.site/audits/educ-pmc12015612/",
+      "record": {
+        "publication_status": "",
+        "is_retracted": false,
+        "check_ids": [
+          "chk-t1-age-f",
+          "chk-t1-height-f",
+          "chk-t1-bmi-f",
+          "chk-t1-duration-f",
+          "chk-t1-vas-f",
+          "chk-t1-mass-f",
+          "chk-t1-edu-f",
+          "chk-t1-tcc-f",
+          "chk-txt-rt-interaction",
+          "chk-txt-rt-group",
+          "chk-txt-rt-tcc-time",
+          "chk-txt-rt-con-time",
+          "chk-txt-p3-cz-time",
+          "chk-txt-p3-cz-group",
+          "chk-txt-p3-cz-interaction",
+          "chk-txt-p3-con-time",
+          "chk-txt-n2-amp-time",
+          "chk-txt-n2-lat-interaction",
+          "chk-t1-sex-chi2"
+        ],
+        "schema_version": "0.3-draft",
+        "source_record_id": "academic-audit:educ-pmc12015612",
+        "targets": [
+          {
+            "id": "paper",
+            "kind": "work",
+            "doi": "10.3389/fpsyg.2025.1561888",
+            "pmcid": "PMC12015612"
+          }
+        ],
+        "check": {
+          "family": "statistical_consistency",
+          "method": {
+            "name": "Academic Audit Deterministic Forensic Kernel",
+            "uri": "https://academicaudit.site/methods/"
+          },
+          "target_refs": [
+            "paper"
+          ],
+          "coverage": "Examined: JATS full-text XML, published statistics and tables. Not in scope: registry comparison, preprint-to-journal version alignment, citation and reference integrity, funding and competing-interest disclosures, textual overlap and paraphrasing."
+        },
+        "provenance": {
+          "mode": "automated",
+          "producer": {
+            "name": "Academic Audit",
+            "url": "https://academicaudit.site/"
+          },
+          "performed_at": "2026-12-27",
+          "components": [
+            {
+              "kind": "tool",
+              "name": "academic-audit-verifier",
+              "version": "1.0.0",
+              "version_status": "reported",
+              "commit": "a403eac5502792a0e9dece8bc629d074157a2e25",
+              "commit_url": "https://github.com/ambientchiefbridge-cmd/academic-audit/commit/a403eac5502792a0e9dece8bc629d074157a2e25"
+            },
+            {
+              "kind": "model",
+              "name": "claude-opus-5-6",
+              "version": null,
+              "version_status": "reported"
+            }
+          ]
+        },
+        "execution": {
+          "status": "completed"
+        },
+        "result": {
+          "outcome": "flags_reported",
+          "summary": "This study compared a tai chi session, an aerobic exercise session and a rest control on mental fatigue in 52 college students. The audit recomputed 19 F tests from the results text, and all 19 p values reproduce at the printed precision; 10 were sealed. Six baseline values in Table 1 do not match their printed statistics by about 0.001 to 0.002: five one-way ANOVA p values and the sex chi-square p value. None of these changes a conclusion. Eight of 19 printed effect sizes and two of 29 post-hoc p values also do not match their statistics; no available check tests them, so they are only listed",
+          "findings": [
+            {
+              "id": "chk-t1-age-f",
+              "code": "MINOR_NHST_DRIFT",
+              "check_type": "nhst"
+            },
+            {
+              "id": "chk-t1-height-f",
+              "code": "MINOR_NHST_DRIFT",
+              "check_type": "nhst"
+            },
+            {
+              "id": "chk-t1-bmi-f",
+              "code": "MINOR_NHST_DRIFT",
+              "check_type": "nhst"
+            },
+            {
+              "id": "chk-t1-duration-f",
+              "code": "MINOR_NHST_DRIFT",
+              "check_type": "nhst"
+            },
+            {
+              "id": "chk-t1-vas-f",
+              "code": "MINOR_NHST_DRIFT",
+              "check_type": "nhst"
+            },
+            {
+              "id": "chk-t1-sex-chi2",
+              "code": "CONTINGENCY_MARGIN_IMPOSSIBILITY",
+              "check_type": "contingency"
+            }
+          ],
+          "evidence": [
+            {
+              "status": "available",
+              "role": "method_output",
+              "uri": "https://academicaudit.site/audits/educ-pmc12015612/",
+              "text": "Deterministic base-branch forensic kernel verification bundle (work_id=educ-pmc12015612, payload_sha256=decb82d68d1cf383)."
             }
           ]
         },
@@ -115811,6 +116137,196 @@
       }
     },
     {
+      "idempotency_key": "academic-audit-educ-pmc4995220-0db8365340f72043",
+      "work_id": "educ-pmc4995220",
+      "report_url": "https://academicaudit.site/audits/educ-pmc4995220/",
+      "record": {
+        "publication_status": "",
+        "is_retracted": false,
+        "check_ids": [
+          "chk-f-gender-nr",
+          "chk-f-gender-worry",
+          "chk-f-adj-nr",
+          "chk-f-adj-worry",
+          "chk-f-grade-item7",
+          "chk-chi2-m1-univariate",
+          "chk-chi2-m4-17item",
+          "chk-chi2-m7-two-factor",
+          "chk-chi2-m6a-masyc-r",
+          "chk-t6-g2-w-bin1-grim",
+          "chk-t6-g3-nc-bin1-grim",
+          "chk-t6-g3-w-bin1-grim",
+          "chk-t6-g1-nr-bin2-grim",
+          "chk-t6-g3-w-bin2-grim",
+          "chk-t6-g1-nc-bin3-grim",
+          "chk-t6-g2-w-bin3-grim",
+          "chk-t6-g3-nr-bin3-grim",
+          "chk-t6-g1-w-bin4-grim",
+          "chk-t6-g2-nr-bin4-grim",
+          "chk-t6-g2-w-bin5-grim",
+          "chk-t6-g3-w-bin5-grim",
+          "chk-t6-g1-nr-bin6-grim",
+          "chk-t6-g2-nc-bin6-grim",
+          "chk-t6-g2-w-bin6-grim",
+          "chk-t6-g3-nc-bin6-grim",
+          "chk-t6-g3-w-bin6-grim"
+        ],
+        "schema_version": "0.3-draft",
+        "source_record_id": "academic-audit:educ-pmc4995220",
+        "targets": [
+          {
+            "id": "paper",
+            "kind": "work",
+            "doi": "10.3389/fpsyg.2016.01181",
+            "pmcid": "PMC4995220"
+          }
+        ],
+        "check": {
+          "family": "statistical_consistency",
+          "method": {
+            "name": "Academic Audit Deterministic Forensic Kernel",
+            "uri": "https://academicaudit.site/methods/"
+          },
+          "target_refs": [
+            "paper"
+          ],
+          "coverage": "Examined: JATS full-text XML, published statistics and tables. Not in scope: registry comparison, preprint-to-journal version alignment, citation and reference integrity, funding and competing-interest disclosures, textual overlap and paraphrasing."
+        },
+        "provenance": {
+          "mode": "automated",
+          "producer": {
+            "name": "Academic Audit",
+            "url": "https://academicaudit.site/"
+          },
+          "performed_at": "2026-12-27",
+          "components": [
+            {
+              "kind": "tool",
+              "name": "academic-audit-verifier",
+              "version": "1.0.0",
+              "version_status": "reported",
+              "commit": "a403eac5502792a0e9dece8bc629d074157a2e25",
+              "commit_url": "https://github.com/ambientchiefbridge-cmd/academic-audit/commit/a403eac5502792a0e9dece8bc629d074157a2e25"
+            },
+            {
+              "kind": "model",
+              "name": "claude-opus-5-6",
+              "version": null,
+              "version_status": "reported"
+            }
+          ]
+        },
+        "execution": {
+          "status": "completed"
+        },
+        "result": {
+          "outcome": "flags_reported",
+          "summary": "A revised 13-item math anxiety questionnaire for first to third graders was checked against its printed statistics. One model-fit p-value does not match its chi-square: 98.16 with 62 degrees of freedom gives p = 0.0023, while the paper prints p < 0.001. In Table 6, 17 of 54 printed percentages cannot come from a whole number of children at the stated grade sizes, mostly by 0.1 to 0.5 points. Eight other F and chi-square tests reproduce. The paper's close-fit conclusion rests on other fit measures and is not changed.",
+          "findings": [
+            {
+              "id": "chk-chi2-m6a-masyc-r",
+              "code": "MINOR_NHST_DRIFT",
+              "check_type": "nhst"
+            },
+            {
+              "id": "chk-t6-g2-w-bin1-grim",
+              "code": "ARITHMETIC_IMPOSSIBILITY",
+              "check_type": "grim"
+            },
+            {
+              "id": "chk-t6-g3-nc-bin1-grim",
+              "code": "ARITHMETIC_IMPOSSIBILITY",
+              "check_type": "grim"
+            },
+            {
+              "id": "chk-t6-g3-w-bin1-grim",
+              "code": "ARITHMETIC_IMPOSSIBILITY",
+              "check_type": "grim"
+            },
+            {
+              "id": "chk-t6-g1-nr-bin2-grim",
+              "code": "ARITHMETIC_IMPOSSIBILITY",
+              "check_type": "grim"
+            },
+            {
+              "id": "chk-t6-g3-w-bin2-grim",
+              "code": "ARITHMETIC_IMPOSSIBILITY",
+              "check_type": "grim"
+            },
+            {
+              "id": "chk-t6-g1-nc-bin3-grim",
+              "code": "ARITHMETIC_IMPOSSIBILITY",
+              "check_type": "grim"
+            },
+            {
+              "id": "chk-t6-g2-w-bin3-grim",
+              "code": "ARITHMETIC_IMPOSSIBILITY",
+              "check_type": "grim"
+            },
+            {
+              "id": "chk-t6-g3-nr-bin3-grim",
+              "code": "ARITHMETIC_IMPOSSIBILITY",
+              "check_type": "grim"
+            },
+            {
+              "id": "chk-t6-g1-w-bin4-grim",
+              "code": "ARITHMETIC_IMPOSSIBILITY",
+              "check_type": "grim"
+            },
+            {
+              "id": "chk-t6-g2-nr-bin4-grim",
+              "code": "ARITHMETIC_IMPOSSIBILITY",
+              "check_type": "grim"
+            },
+            {
+              "id": "chk-t6-g2-w-bin5-grim",
+              "code": "ARITHMETIC_IMPOSSIBILITY",
+              "check_type": "grim"
+            },
+            {
+              "id": "chk-t6-g3-w-bin5-grim",
+              "code": "ARITHMETIC_IMPOSSIBILITY",
+              "check_type": "grim"
+            },
+            {
+              "id": "chk-t6-g1-nr-bin6-grim",
+              "code": "ARITHMETIC_IMPOSSIBILITY",
+              "check_type": "grim"
+            },
+            {
+              "id": "chk-t6-g2-nc-bin6-grim",
+              "code": "ARITHMETIC_IMPOSSIBILITY",
+              "check_type": "grim"
+            },
+            {
+              "id": "chk-t6-g2-w-bin6-grim",
+              "code": "ARITHMETIC_IMPOSSIBILITY",
+              "check_type": "grim"
+            },
+            {
+              "id": "chk-t6-g3-nc-bin6-grim",
+              "code": "ARITHMETIC_IMPOSSIBILITY",
+              "check_type": "grim"
+            },
+            {
+              "id": "chk-t6-g3-w-bin6-grim",
+              "code": "ARITHMETIC_IMPOSSIBILITY",
+              "check_type": "grim"
+            }
+          ],
+          "evidence": [
+            {
+              "status": "available",
+              "role": "method_output",
+              "uri": "https://academicaudit.site/audits/educ-pmc4995220/",
+              "text": "Deterministic base-branch forensic kernel verification bundle (work_id=educ-pmc4995220, payload_sha256=0db8365340f72043)."
+            }
+          ]
+        },
+        "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    },
+    {
       "idempotency_key": "academic-audit-educ-pmc5008883-1d49fe125cee96d6",
       "work_id": "educ-pmc5008883",
       "report_url": "https://academicaudit.site/audits/educ-pmc5008883/",
@@ -122358,6 +122874,132 @@
       }
     },
     {
+      "idempotency_key": "academic-audit-educ-pmc6624730-024584c3a7576c84",
+      "work_id": "educ-pmc6624730",
+      "report_url": "https://academicaudit.site/audits/educ-pmc6624730/",
+      "record": {
+        "publication_status": "",
+        "is_retracted": false,
+        "check_ids": [
+          "chk-r-gender-grit",
+          "chk-r-gender-fle",
+          "chk-r-gender-flp",
+          "chk-r-grit-fle",
+          "chk-r-grit-ce",
+          "chk-r-grit-flp",
+          "chk-r-fle-ce",
+          "chk-r-fle-flp",
+          "chk-r-ce-flp",
+          "chk-r-age-grit",
+          "chk-r-age-ce",
+          "chk-r-gender-ce",
+          "chk-t-eq1-gender",
+          "chk-t-eq1-grit",
+          "chk-t-eq1-ce",
+          "chk-t-eq1-gxc",
+          "chk-t-eq2-grit",
+          "chk-t-eq2-ce",
+          "chk-t-eq2-gxc",
+          "chk-t-eq3-fle",
+          "chk-t-eq2-gender",
+          "chk-simple-slope-high-ce",
+          "chk-simple-slope-low-ce",
+          "chk-simple-slope-high-ce-flp",
+          "chk-simple-slope-low-ce-flp",
+          "chk-text-ce-fle-beta",
+          "chk-text-ce-flp-beta"
+        ],
+        "schema_version": "0.3-draft",
+        "source_record_id": "academic-audit:educ-pmc6624730",
+        "targets": [
+          {
+            "id": "paper",
+            "kind": "work",
+            "doi": "10.3389/fpsyg.2019.01508",
+            "pmcid": "PMC6624730"
+          }
+        ],
+        "check": {
+          "family": "statistical_consistency",
+          "method": {
+            "name": "Academic Audit Deterministic Forensic Kernel",
+            "uri": "https://academicaudit.site/methods/"
+          },
+          "target_refs": [
+            "paper"
+          ],
+          "coverage": "Examined: JATS full-text XML, published statistics and tables. Not in scope: registry comparison, preprint-to-journal version alignment, citation and reference integrity, funding and competing-interest disclosures, textual overlap and paraphrasing."
+        },
+        "provenance": {
+          "mode": "automated",
+          "producer": {
+            "name": "Academic Audit",
+            "url": "https://academicaudit.site/"
+          },
+          "performed_at": "2026-12-27",
+          "components": [
+            {
+              "kind": "tool",
+              "name": "academic-audit-verifier",
+              "version": "1.0.0",
+              "version_status": "reported",
+              "commit": "a403eac5502792a0e9dece8bc629d074157a2e25",
+              "commit_url": "https://github.com/ambientchiefbridge-cmd/academic-audit/commit/a403eac5502792a0e9dece8bc629d074157a2e25"
+            },
+            {
+              "kind": "model",
+              "name": "claude-opus-5-6",
+              "version": null,
+              "version_status": "reported"
+            }
+          ]
+        },
+        "execution": {
+          "status": "completed"
+        },
+        "result": {
+          "outcome": "flags_reported",
+          "summary": "The grit study's correlations and regression coefficients mostly reproduce from the printed statistics, but several significance labels do not. Table 2 Equation 2 prints two stars for a gender coefficient with t = 3.51, which gives p = 0.0005 and would earn three stars. The Results say grit's effect on enjoyment in the low classroom-environment group is not significant (P > 0.05), yet the printed t = 5.43 gives p below 0.0001. Another low-group slope is printed as P < 0.01 with t = 1.72, which gives p = 0.086.",
+          "findings": [
+            {
+              "id": "chk-r-gender-ce",
+              "code": "MINOR_NHST_DRIFT",
+              "check_type": "nhst"
+            },
+            {
+              "id": "chk-t-eq2-gender",
+              "code": "MINOR_NHST_DRIFT",
+              "check_type": "nhst"
+            },
+            {
+              "id": "chk-simple-slope-low-ce",
+              "code": "DECISION_P_MISMATCH",
+              "check_type": "nhst"
+            },
+            {
+              "id": "chk-simple-slope-low-ce-flp",
+              "code": "DECISION_P_MISMATCH",
+              "check_type": "nhst"
+            },
+            {
+              "id": "chk-text-ce-fle-beta",
+              "code": "CLAIM_CONSISTENCY_MISMATCH",
+              "check_type": "claim_consistency"
+            }
+          ],
+          "evidence": [
+            {
+              "status": "available",
+              "role": "method_output",
+              "uri": "https://academicaudit.site/audits/educ-pmc6624730/",
+              "text": "Deterministic base-branch forensic kernel verification bundle (work_id=educ-pmc6624730, payload_sha256=024584c3a7576c84)."
+            }
+          ]
+        },
+        "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    },
+    {
       "idempotency_key": "academic-audit-educ-pmc6657529-e71092a9d69a29c9",
       "work_id": "educ-pmc6657529",
       "report_url": "https://academicaudit.site/audits/educ-pmc6657529/",
@@ -123546,6 +124188,134 @@
               "role": "method_output",
               "uri": "https://academicaudit.site/audits/educ-pmc6848455/",
               "text": "Completed deterministic verification checks within stated scope (Examined: JATS full-text XML, published statistics and tables. Not in scope: registry comparison, preprint-to-journal version alignment, citation and reference integrity, funding and competing-interest disclosures, textual overlap and paraphrasing.)."
+            }
+          ]
+        },
+        "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    },
+    {
+      "idempotency_key": "academic-audit-educ-pmc6874384-b740020994b31a23",
+      "work_id": "educ-pmc6874384",
+      "report_url": "https://academicaudit.site/audits/educ-pmc6874384/",
+      "record": {
+        "publication_status": "",
+        "is_retracted": false,
+        "check_ids": [
+          "chk-01",
+          "chk-02",
+          "chk-03",
+          "chk-04",
+          "chk-05",
+          "chk-06",
+          "chk-07",
+          "chk-08",
+          "chk-09"
+        ],
+        "schema_version": "0.3-draft",
+        "source_record_id": "academic-audit:educ-pmc6874384",
+        "targets": [
+          {
+            "id": "paper",
+            "kind": "work",
+            "doi": "10.1371/journal.pone.0225445",
+            "pmcid": "PMC6874384"
+          }
+        ],
+        "check": {
+          "family": "statistical_consistency",
+          "method": {
+            "name": "Academic Audit Deterministic Forensic Kernel",
+            "uri": "https://academicaudit.site/methods/"
+          },
+          "target_refs": [
+            "paper"
+          ],
+          "coverage": "Examined: JATS full-text XML, published statistics and tables. Not in scope: registry comparison, preprint-to-journal version alignment, citation and reference integrity, funding and competing-interest disclosures, textual overlap and paraphrasing."
+        },
+        "provenance": {
+          "mode": "automated",
+          "producer": {
+            "name": "Academic Audit",
+            "url": "https://academicaudit.site/"
+          },
+          "performed_at": "2026-12-27",
+          "components": [
+            {
+              "kind": "tool",
+              "name": "academic-audit-verifier",
+              "version": "1.0.0",
+              "version_status": "reported",
+              "commit": "a403eac5502792a0e9dece8bc629d074157a2e25",
+              "commit_url": "https://github.com/ambientchiefbridge-cmd/academic-audit/commit/a403eac5502792a0e9dece8bc629d074157a2e25"
+            },
+            {
+              "kind": "model",
+              "name": "claude-opus-5-6",
+              "version": null,
+              "version_status": "reported"
+            }
+          ]
+        },
+        "execution": {
+          "status": "completed"
+        },
+        "result": {
+          "outcome": "flags_reported",
+          "summary": "In this study of 32 preschool children, the printed t test for baseline age (t = 2.246) gives P = 0.03, not the printed P = 0.23, so the paper's 'not significantly different' statement does not follow from its own statistic. The dialogic group's mean age is 64.35 months in the Methods but 63.35 in Table 1. Six behavioral F tests carry error degrees of freedom of 31 or 35, where a 2x2 design with 32 children gives 30, and the baseline attention t test prints 31 where 30 is expected. Several other printed P values differ slightly but have no printed degrees of freedom, so they are only listed.",
+          "findings": [
+            {
+              "id": "chk-01",
+              "code": "DECISION_P_MISMATCH",
+              "check_type": "nhst"
+            },
+            {
+              "id": "chk-02",
+              "code": "CLAIM_CONSISTENCY_MISMATCH",
+              "check_type": "claim_consistency"
+            },
+            {
+              "id": "chk-03",
+              "code": "DF_SAMPLE_SIZE_MISMATCH",
+              "check_type": "nhst"
+            },
+            {
+              "id": "chk-04",
+              "code": "DF_SAMPLE_SIZE_MISMATCH",
+              "check_type": "nhst"
+            },
+            {
+              "id": "chk-05",
+              "code": "DF_SAMPLE_SIZE_MISMATCH",
+              "check_type": "nhst"
+            },
+            {
+              "id": "chk-06",
+              "code": "DF_SAMPLE_SIZE_MISMATCH",
+              "check_type": "nhst"
+            },
+            {
+              "id": "chk-07",
+              "code": "DF_SAMPLE_SIZE_MISMATCH",
+              "check_type": "nhst"
+            },
+            {
+              "id": "chk-08",
+              "code": "DF_SAMPLE_SIZE_MISMATCH",
+              "check_type": "nhst"
+            },
+            {
+              "id": "chk-09",
+              "code": "DF_SAMPLE_SIZE_MISMATCH",
+              "check_type": "nhst"
+            }
+          ],
+          "evidence": [
+            {
+              "status": "available",
+              "role": "method_output",
+              "uri": "https://academicaudit.site/audits/educ-pmc6874384/",
+              "text": "Deterministic base-branch forensic kernel verification bundle (work_id=educ-pmc6874384, payload_sha256=b740020994b31a23)."
             }
           ]
         },
@@ -143296,6 +144066,202 @@
       }
     },
     {
+      "idempotency_key": "academic-audit-ml-pmc6132188-b52ed59adc7879cb",
+      "work_id": "ml-pmc6132188",
+      "report_url": "https://academicaudit.site/audits/ml-pmc6132188/",
+      "record": {
+        "publication_status": "",
+        "is_retracted": false,
+        "check_ids": [
+          "chk-t1-sex",
+          "chk-t1-ethnicity",
+          "chk-t1-unit-type",
+          "chk-t1-discharge-year",
+          "chk-t1-unit-discharge-status",
+          "chk-t1-hospital-discharge-status",
+          "chk-t2-apache-top10",
+          "chk-t5-bed-hospitals",
+          "chk-t5-bed-patients",
+          "chk-t5-teaching-hospitals",
+          "chk-t5-teaching-patients",
+          "chk-t5-region-hospitals",
+          "chk-t5-region-patients",
+          "chk-t7-vital-coverage",
+          "chk-t6-row01",
+          "chk-t6-row02",
+          "chk-t6-row03",
+          "chk-t6-row04",
+          "chk-t6-row05",
+          "chk-t6-row06",
+          "chk-t6-row07",
+          "chk-t6-row08",
+          "chk-t6-row09",
+          "chk-t6-row10",
+          "chk-t6-row11",
+          "chk-t6-row12",
+          "chk-t6-row13",
+          "chk-t6-row14",
+          "chk-t6-row15",
+          "chk-t6-row16",
+          "chk-t6-row17",
+          "chk-text-unknown-bed-capacity"
+        ],
+        "schema_version": "0.3-draft",
+        "source_record_id": "academic-audit:ml-pmc6132188",
+        "targets": [
+          {
+            "id": "paper",
+            "kind": "work",
+            "doi": "10.1038/sdata.2018.178",
+            "pmcid": "PMC6132188"
+          }
+        ],
+        "check": {
+          "family": "statistical_consistency",
+          "method": {
+            "name": "Academic Audit Deterministic Forensic Kernel",
+            "uri": "https://academicaudit.site/methods/"
+          },
+          "target_refs": [
+            "paper"
+          ],
+          "coverage": "Examined: JATS full-text XML, published statistics and tables. Not in scope: registry comparison, preprint-to-journal version alignment, citation and reference integrity, funding and competing-interest disclosures, textual overlap and paraphrasing."
+        },
+        "provenance": {
+          "mode": "automated",
+          "producer": {
+            "name": "Academic Audit",
+            "url": "https://academicaudit.site/"
+          },
+          "performed_at": "2026-12-27",
+          "components": [
+            {
+              "kind": "tool",
+              "name": "academic-audit-verifier",
+              "version": "1.0.0",
+              "version_status": "reported",
+              "commit": "a403eac5502792a0e9dece8bc629d074157a2e25",
+              "commit_url": "https://github.com/ambientchiefbridge-cmd/academic-audit/commit/a403eac5502792a0e9dece8bc629d074157a2e25"
+            },
+            {
+              "kind": "model",
+              "name": "claude-haiku-5-5",
+              "version": null,
+              "version_status": "reported"
+            }
+          ]
+        },
+        "execution": {
+          "status": "completed"
+        },
+        "result": {
+          "outcome": "flags_reported",
+          "summary": "The eICU database paper's own tables mostly reproduce: the counts and percentages for demographics, hospitals and vital-sign coverage recompute from the printed totals. Table 6 does not: its 17 organ-system percentages cannot be produced from the printed counts with the 139,367 unique patients the text gives, since 104,264 patients is 74.8 percent of that group, not the printed 11.15 percent. A second, smaller issue is that the text prints 20.1 percent of hospitals with unknown bed capacity where Table 5 gives 20.19 percent.",
+          "findings": [
+            {
+              "id": "chk-t6-row01",
+              "code": "CONTINGENCY_MARGIN_IMPOSSIBILITY",
+              "check_type": "contingency"
+            },
+            {
+              "id": "chk-t6-row02",
+              "code": "CONTINGENCY_MARGIN_IMPOSSIBILITY",
+              "check_type": "contingency"
+            },
+            {
+              "id": "chk-t6-row03",
+              "code": "CONTINGENCY_MARGIN_IMPOSSIBILITY",
+              "check_type": "contingency"
+            },
+            {
+              "id": "chk-t6-row04",
+              "code": "CONTINGENCY_MARGIN_IMPOSSIBILITY",
+              "check_type": "contingency"
+            },
+            {
+              "id": "chk-t6-row05",
+              "code": "CONTINGENCY_MARGIN_IMPOSSIBILITY",
+              "check_type": "contingency"
+            },
+            {
+              "id": "chk-t6-row06",
+              "code": "CONTINGENCY_MARGIN_IMPOSSIBILITY",
+              "check_type": "contingency"
+            },
+            {
+              "id": "chk-t6-row07",
+              "code": "CONTINGENCY_MARGIN_IMPOSSIBILITY",
+              "check_type": "contingency"
+            },
+            {
+              "id": "chk-t6-row08",
+              "code": "CONTINGENCY_MARGIN_IMPOSSIBILITY",
+              "check_type": "contingency"
+            },
+            {
+              "id": "chk-t6-row09",
+              "code": "CONTINGENCY_MARGIN_IMPOSSIBILITY",
+              "check_type": "contingency"
+            },
+            {
+              "id": "chk-t6-row10",
+              "code": "CONTINGENCY_MARGIN_IMPOSSIBILITY",
+              "check_type": "contingency"
+            },
+            {
+              "id": "chk-t6-row11",
+              "code": "CONTINGENCY_MARGIN_IMPOSSIBILITY",
+              "check_type": "contingency"
+            },
+            {
+              "id": "chk-t6-row12",
+              "code": "CONTINGENCY_MARGIN_IMPOSSIBILITY",
+              "check_type": "contingency"
+            },
+            {
+              "id": "chk-t6-row13",
+              "code": "CONTINGENCY_MARGIN_IMPOSSIBILITY",
+              "check_type": "contingency"
+            },
+            {
+              "id": "chk-t6-row14",
+              "code": "CONTINGENCY_MARGIN_IMPOSSIBILITY",
+              "check_type": "contingency"
+            },
+            {
+              "id": "chk-t6-row15",
+              "code": "CONTINGENCY_MARGIN_IMPOSSIBILITY",
+              "check_type": "contingency"
+            },
+            {
+              "id": "chk-t6-row16",
+              "code": "CONTINGENCY_MARGIN_IMPOSSIBILITY",
+              "check_type": "contingency"
+            },
+            {
+              "id": "chk-t6-row17",
+              "code": "CONTINGENCY_MARGIN_IMPOSSIBILITY",
+              "check_type": "contingency"
+            },
+            {
+              "id": "chk-text-unknown-bed-capacity",
+              "code": "CLAIM_CONSISTENCY_MISMATCH",
+              "check_type": "claim_consistency"
+            }
+          ],
+          "evidence": [
+            {
+              "status": "available",
+              "role": "method_output",
+              "uri": "https://academicaudit.site/audits/ml-pmc6132188/",
+              "text": "Deterministic base-branch forensic kernel verification bundle (work_id=ml-pmc6132188, payload_sha256=b52ed59adc7879cb)."
+            }
+          ]
+        },
+        "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    },
+    {
       "idempotency_key": "academic-audit-ml-pmc6135815-910010279c177fa1",
       "work_id": "ml-pmc6135815",
       "report_url": "https://academicaudit.site/audits/ml-pmc6135815/",
@@ -147092,6 +148058,132 @@
               "role": "method_output",
               "uri": "https://academicaudit.site/audits/ml-pmc7541447/",
               "text": "Completed deterministic verification checks within stated scope (Examined: JATS full-text XML, published statistics and tables, funding and competing-interest disclosures, rerun with supplied data files. Not in scope: registry comparison, preprint-to-journal version alignment, citation and reference integrity, textual overlap and paraphrasing, supplementary spreadsheets and files.)."
+            }
+          ]
+        },
+        "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    },
+    {
+      "idempotency_key": "academic-audit-ml-pmc7543711-65c51b30a206577d",
+      "work_id": "ml-pmc7543711",
+      "report_url": "https://academicaudit.site/audits/ml-pmc7543711/",
+      "record": {
+        "publication_status": "",
+        "is_retracted": false,
+        "check_ids": [
+          "chk-1",
+          "chk-2",
+          "chk-3",
+          "chk-4",
+          "chk-5",
+          "chk-6",
+          "chk-7",
+          "chk-8",
+          "chk-9",
+          "chk-10",
+          "chk-11",
+          "chk-12",
+          "chk-13",
+          "chk-14",
+          "chk-15",
+          "chk-16",
+          "chk-17"
+        ],
+        "schema_version": "0.3-draft",
+        "source_record_id": "academic-audit:ml-pmc7543711",
+        "targets": [
+          {
+            "id": "paper",
+            "kind": "work",
+            "doi": "10.1016/j.cels.2020.10.003",
+            "pmcid": "PMC7543711"
+          }
+        ],
+        "check": {
+          "family": "statistical_consistency",
+          "method": {
+            "name": "Academic Audit Deterministic Forensic Kernel",
+            "uri": "https://academicaudit.site/methods/"
+          },
+          "target_refs": [
+            "paper"
+          ],
+          "coverage": "Examined: JATS full-text XML, published statistics and tables. Not in scope: registry comparison, preprint-to-journal version alignment, citation and reference integrity, funding and competing-interest disclosures, textual overlap and paraphrasing."
+        },
+        "provenance": {
+          "mode": "automated",
+          "producer": {
+            "name": "Academic Audit",
+            "url": "https://academicaudit.site/"
+          },
+          "performed_at": "2026-12-27",
+          "components": [
+            {
+              "kind": "tool",
+              "name": "academic-audit-verifier",
+              "version": "1.0.0",
+              "version_status": "reported",
+              "commit": "a403eac5502792a0e9dece8bc629d074157a2e25",
+              "commit_url": "https://github.com/ambientchiefbridge-cmd/academic-audit/commit/a403eac5502792a0e9dece8bc629d074157a2e25"
+            },
+            {
+              "kind": "model",
+              "name": "claude-opus-5-6",
+              "version": null,
+              "version_status": "reported"
+            }
+          ]
+        },
+        "execution": {
+          "status": "completed"
+        },
+        "result": {
+          "outcome": "flags_reported",
+          "summary": "This study measured blood molecules in 128 people, 102 with COVID-19 and 26 without, and its demographic table was checked against its own counts and text. Most counts, percentages and ICU-split mean values in Table 1 reproduce. Several printed values do not: the Asian share of 2 of 102 is printed as 1.9% where it computes to 2.0%, the text's sex-specific mean ages do not weight to the table's group means (COVID-19: 62.4 implied vs 61.3 printed; non-COVID-19: 63.25 implied vs 63.8 printed), and the text gives White shares of 46% and 80% where the table prints 45.1% and 80.8%.",
+          "findings": [
+            {
+              "id": "chk-3",
+              "code": "CONTINGENCY_MARGIN_IMPOSSIBILITY",
+              "check_type": "contingency"
+            },
+            {
+              "id": "chk-5",
+              "code": "CONTINGENCY_MARGIN_IMPOSSIBILITY",
+              "check_type": "contingency"
+            },
+            {
+              "id": "chk-6",
+              "code": "CONTINGENCY_MARGIN_IMPOSSIBILITY",
+              "check_type": "contingency"
+            },
+            {
+              "id": "chk-11",
+              "code": "RATIO_CI_OR_SUBGROUP_ARITHMETIC_IMPOSSIBILITY",
+              "check_type": "table_ratio_and_subgroup"
+            },
+            {
+              "id": "chk-13",
+              "code": "RATIO_CI_OR_SUBGROUP_ARITHMETIC_IMPOSSIBILITY",
+              "check_type": "table_ratio_and_subgroup"
+            },
+            {
+              "id": "chk-14",
+              "code": "CLAIM_CONSISTENCY_MISMATCH",
+              "check_type": "claim_consistency"
+            },
+            {
+              "id": "chk-15",
+              "code": "CLAIM_CONSISTENCY_MISMATCH",
+              "check_type": "claim_consistency"
+            }
+          ],
+          "evidence": [
+            {
+              "status": "available",
+              "role": "method_output",
+              "uri": "https://academicaudit.site/audits/ml-pmc7543711/",
+              "text": "Deterministic base-branch forensic kernel verification bundle (work_id=ml-pmc7543711, payload_sha256=65c51b30a206577d)."
             }
           ]
         },
@@ -155771,6 +156863,105 @@
       }
     },
     {
+      "idempotency_key": "academic-audit-nutr-pmc10899109-593fea1e163304cb",
+      "work_id": "nutr-pmc10899109",
+      "report_url": "https://academicaudit.site/audits/nutr-pmc10899109/",
+      "record": {
+        "publication_status": "",
+        "is_retracted": false,
+        "check_ids": [
+          "chk-1",
+          "chk-2",
+          "chk-3",
+          "chk-4",
+          "chk-5"
+        ],
+        "schema_version": "0.3-draft",
+        "source_record_id": "academic-audit:nutr-pmc10899109",
+        "targets": [
+          {
+            "id": "paper",
+            "kind": "work",
+            "doi": "10.1038/s43018-023-00697-7",
+            "pmcid": "PMC10899109"
+          }
+        ],
+        "check": {
+          "family": "data_integrity",
+          "method": {
+            "name": "Academic Audit Deterministic Forensic Kernel",
+            "uri": "https://academicaudit.site/methods/"
+          },
+          "target_refs": [
+            "paper"
+          ],
+          "coverage": "Examined: JATS full-text XML, published statistics and tables. Not in scope: registry comparison, preprint-to-journal version alignment, citation and reference integrity, funding and competing-interest disclosures, textual overlap and paraphrasing."
+        },
+        "provenance": {
+          "mode": "automated",
+          "producer": {
+            "name": "Academic Audit",
+            "url": "https://academicaudit.site/"
+          },
+          "performed_at": "2026-12-27",
+          "components": [
+            {
+              "kind": "tool",
+              "name": "academic-audit-verifier",
+              "version": "1.0.0",
+              "version_status": "reported",
+              "commit": "a403eac5502792a0e9dece8bc629d074157a2e25",
+              "commit_url": "https://github.com/ambientchiefbridge-cmd/academic-audit/commit/a403eac5502792a0e9dece8bc629d074157a2e25"
+            },
+            {
+              "kind": "model",
+              "name": "claude-haiku-5-5",
+              "version": null,
+              "version_status": "reported"
+            }
+          ]
+        },
+        "execution": {
+          "status": "completed"
+        },
+        "result": {
+          "outcome": "flags_reported",
+          "summary": "This paper tests whether an AI platform's reported prediction results add up. The row totals of its main results table match the printed counts, and all 48 accuracy, sensitivity, specificity and PPV values recompute to the printed precision. Four printed values do not match: the 11 single-analyte feature counts sum to 6,358 rather than the printed 6,363, and three confidence limits in the text (0.90 for plasma protein PPV; 0.57 and 0.80 for DNA copy-number accuracy) differ from the table (0.92; 0.54 and 0.76). None of the four changes the headline accuracy or PPV values.",
+          "findings": [
+            {
+              "id": "chk-2",
+              "code": "SUPPLEMENT_CONSERVATION_OR_SUPPRESSION_ANOMALY",
+              "check_type": "supplement_conservation"
+            },
+            {
+              "id": "chk-3",
+              "code": "CLAIM_CONSISTENCY_MISMATCH",
+              "check_type": "claim_consistency"
+            },
+            {
+              "id": "chk-4",
+              "code": "CLAIM_CONSISTENCY_MISMATCH",
+              "check_type": "claim_consistency"
+            },
+            {
+              "id": "chk-5",
+              "code": "CLAIM_CONSISTENCY_MISMATCH",
+              "check_type": "claim_consistency"
+            }
+          ],
+          "evidence": [
+            {
+              "status": "available",
+              "role": "method_output",
+              "uri": "https://academicaudit.site/audits/nutr-pmc10899109/",
+              "text": "Deterministic base-branch forensic kernel verification bundle (work_id=nutr-pmc10899109, payload_sha256=593fea1e163304cb)."
+            }
+          ]
+        },
+        "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    },
+    {
       "idempotency_key": "academic-audit-nutr-pmc10950787-13796014eb5a8e6b",
       "work_id": "nutr-pmc10950787",
       "report_url": "https://academicaudit.site/audits/nutr-pmc10950787/",
@@ -156719,6 +157910,86 @@
               "role": "method_output",
               "uri": "https://academicaudit.site/audits/nutr-pmc11140691/",
               "text": "Completed deterministic verification checks within stated scope (Examined: JATS full-text XML, published statistics and tables, citation and reference integrity. Not in scope: registry comparison, preprint-to-journal version alignment, funding and competing-interest disclosures, textual overlap and paraphrasing, supplementary spreadsheets and files.)."
+            }
+          ]
+        },
+        "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    },
+    {
+      "idempotency_key": "academic-audit-nutr-pmc11149237-423c7983585fc3c4",
+      "work_id": "nutr-pmc11149237",
+      "report_url": "https://academicaudit.site/audits/nutr-pmc11149237/",
+      "record": {
+        "publication_status": "",
+        "is_retracted": false,
+        "check_ids": [
+          "chk-t4-other-race-fl-or-p"
+        ],
+        "schema_version": "0.3-draft",
+        "source_record_id": "academic-audit:nutr-pmc11149237",
+        "targets": [
+          {
+            "id": "paper",
+            "kind": "work",
+            "doi": "10.1186/s12937-024-00959-9",
+            "pmcid": "PMC11149237"
+          }
+        ],
+        "check": {
+          "family": "statistical_consistency",
+          "method": {
+            "name": "Academic Audit Deterministic Forensic Kernel",
+            "uri": "https://academicaudit.site/methods/"
+          },
+          "target_refs": [
+            "paper"
+          ],
+          "coverage": "Examined: JATS full-text XML, published statistics and tables. Not in scope: registry comparison, preprint-to-journal version alignment, citation and reference integrity, funding and competing-interest disclosures, textual overlap and paraphrasing."
+        },
+        "provenance": {
+          "mode": "automated",
+          "producer": {
+            "name": "Academic Audit",
+            "url": "https://academicaudit.site/"
+          },
+          "performed_at": "2026-12-27",
+          "components": [
+            {
+              "kind": "tool",
+              "name": "academic-audit-verifier",
+              "version": "1.0.0",
+              "version_status": "reported",
+              "commit": "a403eac5502792a0e9dece8bc629d074157a2e25",
+              "commit_url": "https://github.com/ambientchiefbridge-cmd/academic-audit/commit/a403eac5502792a0e9dece8bc629d074157a2e25"
+            },
+            {
+              "kind": "model",
+              "name": "claude-haiku-5-5",
+              "version": null,
+              "version_status": "reported"
+            }
+          ]
+        },
+        "execution": {
+          "status": "completed"
+        },
+        "result": {
+          "outcome": "flags_reported",
+          "summary": "Gardening was associated with lower odds of subjective cognitive decline in this large 2019 US survey of adults aged 45 and older, and this audit recomputed the paper's table statistics to check the reported values. One Table 4 row, the other-race stratum for functional limitations, reports an odds ratio of 0.66 with a 95% interval of 0.38 to 1.16 that includes 1, yet the row is marked P < 0.01; that interval implies a P value of about 0.14. The headline Table 2 gardening estimates (odds ratio 0.72, 95% interval 0.62 to 0.83) are not affected.",
+          "findings": [
+            {
+              "id": "chk-t4-other-race-fl-or-p",
+              "code": "RATIO_CI_OR_SUBGROUP_ARITHMETIC_IMPOSSIBILITY",
+              "check_type": "table_ratio_and_subgroup"
+            }
+          ],
+          "evidence": [
+            {
+              "status": "available",
+              "role": "method_output",
+              "uri": "https://academicaudit.site/audits/nutr-pmc11149237/",
+              "text": "Deterministic base-branch forensic kernel verification bundle (work_id=nutr-pmc11149237, payload_sha256=423c7983585fc3c4)."
             }
           ]
         },
@@ -162067,6 +163338,86 @@
               "role": "method_output",
               "uri": "https://academicaudit.site/audits/nutr-pmc12263990/",
               "text": "Deterministic base-branch forensic kernel verification bundle (work_id=nutr-pmc12263990, payload_sha256=19c023aaf748e8aa)."
+            }
+          ]
+        },
+        "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    },
+    {
+      "idempotency_key": "academic-audit-nutr-pmc12264560-0bddef0a73411069",
+      "work_id": "nutr-pmc12264560",
+      "report_url": "https://academicaudit.site/audits/nutr-pmc12264560/",
+      "record": {
+        "publication_status": "",
+        "is_retracted": false,
+        "check_ids": [
+          "chk-choline-range-minimum"
+        ],
+        "schema_version": "0.3-draft",
+        "source_record_id": "academic-audit:nutr-pmc12264560",
+        "targets": [
+          {
+            "id": "paper",
+            "kind": "work",
+            "doi": "10.1016/j.tjnut.2025.04.032",
+            "pmcid": "PMC12264560"
+          }
+        ],
+        "check": {
+          "family": "methodological_check",
+          "method": {
+            "name": "Academic Audit Deterministic Forensic Kernel",
+            "uri": "https://academicaudit.site/methods/"
+          },
+          "target_refs": [
+            "paper"
+          ],
+          "coverage": "Examined: JATS full-text XML, published statistics and tables. Not in scope: registry comparison, preprint-to-journal version alignment, citation and reference integrity, funding and competing-interest disclosures, textual overlap and paraphrasing."
+        },
+        "provenance": {
+          "mode": "automated",
+          "producer": {
+            "name": "Academic Audit",
+            "url": "https://academicaudit.site/"
+          },
+          "performed_at": "2026-12-27",
+          "components": [
+            {
+              "kind": "tool",
+              "name": "academic-audit-verifier",
+              "version": "1.0.0",
+              "version_status": "reported",
+              "commit": "a403eac5502792a0e9dece8bc629d074157a2e25",
+              "commit_url": "https://github.com/ambientchiefbridge-cmd/academic-audit/commit/a403eac5502792a0e9dece8bc629d074157a2e25"
+            },
+            {
+              "kind": "model",
+              "name": "claude-haiku-5-5",
+              "version": null,
+              "version_status": "reported"
+            }
+          ]
+        },
+        "execution": {
+          "status": "completed"
+        },
+        "result": {
+          "outcome": "flags_reported",
+          "summary": "This study asked whether the amount of choline women eat in mid-pregnancy is linked to three inflammation markers in 640 women in Project Viva. The main choline estimates are close to zero, and the interaction estimates match their table as printed, though no standard errors are printed so they could not be recomputed. One range is inconsistent: Table 1 prints the lowest total choline intake as 141.6 mg/d, while the lowest quartile minimum is 144.6 and the text says 145, so the table value cannot be the sample minimum.",
+          "findings": [
+            {
+              "id": "chk-choline-range-minimum",
+              "code": "CLAIM_CONSISTENCY_MISMATCH",
+              "check_type": "claim_consistency"
+            }
+          ],
+          "evidence": [
+            {
+              "status": "available",
+              "role": "method_output",
+              "uri": "https://academicaudit.site/audits/nutr-pmc12264560/",
+              "text": "Deterministic base-branch forensic kernel verification bundle (work_id=nutr-pmc12264560, payload_sha256=0bddef0a73411069)."
             }
           ]
         },
@@ -174022,6 +175373,89 @@
       }
     },
     {
+      "idempotency_key": "academic-audit-nutr-pmc13570729-7aeefb70d2603d64",
+      "work_id": "nutr-pmc13570729",
+      "report_url": "https://academicaudit.site/audits/nutr-pmc13570729/",
+      "record": {
+        "publication_status": "",
+        "is_retracted": false,
+        "check_ids": [
+          "chk-nhst-le5h-t",
+          "chk-nhst-6h-t",
+          "chk-nhst-ge9h-t",
+          "chk-nhst-female-t",
+          "chk-nhst-othhisp-t",
+          "chk-nhst-nhasian-t",
+          "chk-nhst-former-t",
+          "chk-nhst-current-t",
+          "chk-nhst-bmi-t",
+          "chk-nhst-pir-t"
+        ],
+        "schema_version": "0.3-draft",
+        "source_record_id": "academic-audit:nutr-pmc13570729",
+        "targets": [
+          {
+            "id": "paper",
+            "kind": "work",
+            "doi": "10.7759/cureus.114486",
+            "pmcid": "PMC13570729"
+          }
+        ],
+        "check": {
+          "family": "statistical_consistency",
+          "method": {
+            "name": "Academic Audit Deterministic Forensic Kernel",
+            "uri": "https://academicaudit.site/methods/"
+          },
+          "target_refs": [
+            "paper"
+          ],
+          "coverage": "Examined: JATS full-text XML, published statistics and tables. Not in scope: registry comparison, preprint-to-journal version alignment, citation and reference integrity, funding and competing-interest disclosures, textual overlap and paraphrasing."
+        },
+        "provenance": {
+          "mode": "automated",
+          "producer": {
+            "name": "Academic Audit",
+            "url": "https://academicaudit.site/"
+          },
+          "performed_at": "2026-12-27",
+          "components": [
+            {
+              "kind": "tool",
+              "name": "academic-audit-verifier",
+              "version": "1.0.0",
+              "version_status": "reported",
+              "commit": "a403eac5502792a0e9dece8bc629d074157a2e25",
+              "commit_url": "https://github.com/ambientchiefbridge-cmd/academic-audit/commit/a403eac5502792a0e9dece8bc629d074157a2e25"
+            },
+            {
+              "kind": "model",
+              "name": "claude-haiku-5-5",
+              "version": null,
+              "version_status": "reported"
+            }
+          ]
+        },
+        "execution": {
+          "status": "completed"
+        },
+        "result": {
+          "outcome": "no_flags_reported",
+          "summary": "Adults who slept five hours or less were more likely to report clinically significant depressive symptoms in a national U.S. survey, and the paper's adjusted odds-ratio table was re-checked. The t statistics and design df of 15 in that table were used to recompute ten two-sided p-values. Each recomputed value agrees with the printed p at the printed precision, for example t = 6.38 gives p < 0.001 and t = 2.24 gives p = 0.041.",
+          "findings": [],
+          "evidence": [
+            {
+              "status": "available",
+              "role": "method_output",
+              "uri": "https://academicaudit.site/audits/nutr-pmc13570729/",
+              "text": "Completed deterministic verification checks within stated scope (Examined: JATS full-text XML, published statistics and tables. Not in scope: registry comparison, preprint-to-journal version alignment, citation and reference integrity, funding and competing-interest disclosures, textual overlap and paraphrasing.)."
+            }
+          ]
+        },
+        "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    },
+    {
       "idempotency_key": "academic-audit-nutr-pmc13574500-3a1e7decac321e73",
       "work_id": "nutr-pmc13574500",
       "report_url": "https://academicaudit.site/audits/nutr-pmc13574500/",
@@ -183262,6 +184696,129 @@
       }
     },
     {
+      "idempotency_key": "academic-audit-nutr-pmc5844224-10b4127a5fade8d2",
+      "work_id": "nutr-pmc5844224",
+      "report_url": "https://academicaudit.site/audits/nutr-pmc5844224/",
+      "record": {
+        "publication_status": "",
+        "is_retracted": false,
+        "check_ids": [
+          "chk-t2-r1-pct",
+          "chk-t2-r2-pct",
+          "chk-t2-r3-pct",
+          "chk-t2-r4-pct",
+          "chk-t1-rs2867125",
+          "chk-t1-rs11123406",
+          "chk-t1-rs2706785",
+          "chk-t1-rs329122",
+          "chk-t1-rs622217",
+          "chk-t1-rs9648716",
+          "chk-t1-rs12681990",
+          "chk-t1-rs7111341",
+          "chk-t1-rs10507349",
+          "chk-t1-rs576674",
+          "chk-t1-rs7985179",
+          "chk-t1-rs9940149",
+          "chk-t1-rs2050188",
+          "chk-t1-rs2421016",
+          "chk-t1-rs2925979",
+          "chk-t1-rs7674212",
+          "chk-t3-t2d-rs7903146",
+          "chk-t3-chd-rs7903146",
+          "chk-t3-t2d-rs1169288",
+          "chk-t3-chd-rs1169288",
+          "chk-t3-t2d-rs7202877",
+          "chk-t3-chd-rs7202877",
+          "chk-t3-t2d-rs2306374",
+          "chk-t3-chd-rs2306374",
+          "chk-t3-t2d-rs11556924",
+          "chk-t3-chd-rs11556924",
+          "chk-t3-t2d-rs7985179",
+          "chk-t3-chd-rs7985179",
+          "chk-t3-t2d-rs825476",
+          "chk-t3-chd-rs825476",
+          "chk-t3-t2d-rs4420638",
+          "chk-t3-chd-rs4420638",
+          "chk-hla-missense-midpoint",
+          "chk-hla-lead-p",
+          "chk-bonferroni-threshold"
+        ],
+        "schema_version": "0.3-draft",
+        "source_record_id": "academic-audit:nutr-pmc5844224",
+        "targets": [
+          {
+            "id": "paper",
+            "kind": "work",
+            "doi": "10.1038/ng.3943",
+            "pmcid": "PMC5844224"
+          }
+        ],
+        "check": {
+          "family": "statistical_consistency",
+          "method": {
+            "name": "Academic Audit Deterministic Forensic Kernel",
+            "uri": "https://academicaudit.site/methods/"
+          },
+          "target_refs": [
+            "paper"
+          ],
+          "coverage": "Examined: JATS full-text XML, published statistics and tables. Not in scope: registry comparison, preprint-to-journal version alignment, citation and reference integrity, funding and competing-interest disclosures, textual overlap and paraphrasing."
+        },
+        "provenance": {
+          "mode": "automated",
+          "producer": {
+            "name": "Academic Audit",
+            "url": "https://academicaudit.site/"
+          },
+          "performed_at": "2026-12-27",
+          "components": [
+            {
+              "kind": "tool",
+              "name": "academic-audit-verifier",
+              "version": "1.0.0",
+              "version_status": "reported",
+              "commit": "a403eac5502792a0e9dece8bc629d074157a2e25",
+              "commit_url": "https://github.com/ambientchiefbridge-cmd/academic-audit/commit/a403eac5502792a0e9dece8bc629d074157a2e25"
+            },
+            {
+              "kind": "model",
+              "name": "claude-opus-5-6",
+              "version": null,
+              "version_status": "reported"
+            }
+          ]
+        },
+        "execution": {
+          "status": "completed"
+        },
+        "result": {
+          "outcome": "flags_reported",
+          "summary": "This study searches for shared genetic signals between type 2 diabetes and coronary heart disease in several hundred thousand people. Most odds ratios and percentages in the main tables agree with one another within rounding. Two values in the text disagree with the paper's own tables or methods: a p-value for a diabetes variant and a significance threshold. Several other differences, including the count of novel diabetes loci and the abstract's 24% figure, could not be checked from the printed numbers.",
+          "findings": [
+            {
+              "id": "chk-hla-lead-p",
+              "code": "CLAIM_CONSISTENCY_MISMATCH",
+              "check_type": "claim_consistency"
+            },
+            {
+              "id": "chk-bonferroni-threshold",
+              "code": "CLAIM_CONSISTENCY_MISMATCH",
+              "check_type": "claim_consistency"
+            }
+          ],
+          "evidence": [
+            {
+              "status": "available",
+              "role": "method_output",
+              "uri": "https://academicaudit.site/audits/nutr-pmc5844224/",
+              "text": "Deterministic base-branch forensic kernel verification bundle (work_id=nutr-pmc5844224, payload_sha256=10b4127a5fade8d2)."
+            }
+          ]
+        },
+        "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    },
+    {
       "idempotency_key": "academic-audit-nutr-pmc5851532-ff3b48de72f23168",
       "work_id": "nutr-pmc5851532",
       "report_url": "https://academicaudit.site/audits/nutr-pmc5851532/",
@@ -186823,6 +188380,86 @@
               "role": "method_output",
               "uri": "https://academicaudit.site/audits/nutr-pmc6115805/",
               "text": "Completed deterministic verification checks within stated scope (Examined: JATS full-text XML, published statistics and tables. Not in scope: registry comparison, preprint-to-journal version alignment, citation and reference integrity, funding and competing-interest disclosures, textual overlap and paraphrasing.)."
+            }
+          ]
+        },
+        "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    },
+    {
+      "idempotency_key": "academic-audit-nutr-pmc6122253-f9d5f138f9a0e8ba",
+      "work_id": "nutr-pmc6122253",
+      "report_url": "https://academicaudit.site/audits/nutr-pmc6122253/",
+      "record": {
+        "publication_status": "",
+        "is_retracted": false,
+        "check_ids": [
+          "chk-1"
+        ],
+        "schema_version": "0.3-draft",
+        "source_record_id": "academic-audit:nutr-pmc6122253",
+        "targets": [
+          {
+            "id": "paper",
+            "kind": "work",
+            "doi": "10.1136/bmj.k1497",
+            "pmcid": "PMC6122253"
+          }
+        ],
+        "check": {
+          "family": "data_integrity",
+          "method": {
+            "name": "Academic Audit Deterministic Forensic Kernel",
+            "uri": "https://academicaudit.site/methods/"
+          },
+          "target_refs": [
+            "paper"
+          ],
+          "coverage": "Examined: JATS full-text XML, published statistics and tables. Not in scope: registry comparison, preprint-to-journal version alignment, citation and reference integrity, funding and competing-interest disclosures, textual overlap and paraphrasing."
+        },
+        "provenance": {
+          "mode": "automated",
+          "producer": {
+            "name": "Academic Audit",
+            "url": "https://academicaudit.site/"
+          },
+          "performed_at": "2026-12-27",
+          "components": [
+            {
+              "kind": "tool",
+              "name": "academic-audit-verifier",
+              "version": "1.0.0",
+              "version_status": "reported",
+              "commit": "a403eac5502792a0e9dece8bc629d074157a2e25",
+              "commit_url": "https://github.com/ambientchiefbridge-cmd/academic-audit/commit/a403eac5502792a0e9dece8bc629d074157a2e25"
+            },
+            {
+              "kind": "model",
+              "name": "claude-haiku-5-5",
+              "version": null,
+              "version_status": "reported"
+            }
+          ]
+        },
+        "execution": {
+          "status": "completed"
+        },
+        "result": {
+          "outcome": "flags_reported",
+          "summary": "Among 58,186 US adults in the 2016 and 2017 National Health Interview Survey, the printed subtype counts exceed the printed diagnosed total. Table 2 lists 345 type 1 and 5,798 type 2 cases, and the Results text adds 253 unknown and 3 refused cases, which sum to 6,399, while Table 1 and the Results print 6,317 diagnosed adults, an excess of 82. Removing the 256 excluded participants from the total still leaves 6,143 against 6,061. Weighted prevalences were not recomputed because survey weights are not in the source.",
+          "findings": [
+            {
+              "id": "chk-1",
+              "code": "SUPPLEMENT_CONSERVATION_OR_SUPPRESSION_ANOMALY",
+              "check_type": "supplement_conservation"
+            }
+          ],
+          "evidence": [
+            {
+              "status": "available",
+              "role": "method_output",
+              "uri": "https://academicaudit.site/audits/nutr-pmc6122253/",
+              "text": "Deterministic base-branch forensic kernel verification bundle (work_id=nutr-pmc6122253, payload_sha256=f9d5f138f9a0e8ba)."
             }
           ]
         },
@@ -211711,6 +213348,152 @@
       }
     },
     {
+      "idempotency_key": "academic-audit-nutr-pmc8378751-72c65fd15769c9d2",
+      "work_id": "nutr-pmc8378751",
+      "report_url": "https://academicaudit.site/audits/nutr-pmc8378751/",
+      "record": {
+        "publication_status": "",
+        "is_retracted": false,
+        "check_ids": [
+          "chk-age-vacc-rrr",
+          "chk-age-svc-rrr",
+          "chk-rep-svc-rrr",
+          "chk-rep-vac-rrr",
+          "chk-rep-ind-rrr",
+          "chk-blk-ind-rrr",
+          "chk-annual-pref-containment",
+          "chk-age-svc-containment",
+          "chk-unvax-flow",
+          "chk-unvax-pct-text",
+          "chk-male-pct-by-intent",
+          "chk-hisp-pct-by-intent",
+          "chk-black-pct-by-intent",
+          "chk-other-race-footnote",
+          "chk-age-vacc-midpoint",
+          "chk-nocol-vacc-midpoint",
+          "chk-sample-n-abstract"
+        ],
+        "schema_version": "0.3-draft",
+        "source_record_id": "academic-audit:nutr-pmc8378751",
+        "targets": [
+          {
+            "id": "paper",
+            "kind": "work",
+            "doi": "10.1371/journal.pone.0256394",
+            "pmcid": "PMC8378751"
+          }
+        ],
+        "check": {
+          "family": "statistical_consistency",
+          "method": {
+            "name": "Academic Audit Deterministic Forensic Kernel",
+            "uri": "https://academicaudit.site/methods/"
+          },
+          "target_refs": [
+            "paper"
+          ],
+          "coverage": "Examined: JATS full-text XML, published statistics and tables. Not in scope: registry comparison, preprint-to-journal version alignment, citation and reference integrity, funding and competing-interest disclosures, textual overlap and paraphrasing."
+        },
+        "provenance": {
+          "mode": "automated",
+          "producer": {
+            "name": "Academic Audit",
+            "url": "https://academicaudit.site/"
+          },
+          "performed_at": "2026-12-27",
+          "components": [
+            {
+              "kind": "tool",
+              "name": "academic-audit-verifier",
+              "version": "1.0.0",
+              "version_status": "reported",
+              "commit": "a403eac5502792a0e9dece8bc629d074157a2e25",
+              "commit_url": "https://github.com/ambientchiefbridge-cmd/academic-audit/commit/a403eac5502792a0e9dece8bc629d074157a2e25"
+            },
+            {
+              "kind": "model",
+              "name": "claude-opus-5-6",
+              "version": null,
+              "version_status": "reported"
+            }
+          ]
+        },
+        "execution": {
+          "status": "completed"
+        },
+        "result": {
+          "outcome": "flags_reported",
+          "summary": "In this US survey of 2,985 adults about COVID-19 vaccine delivery preferences, most printed percentages and the preference groups reproduce. Several numbers in the text do not match the paper's own tables: the Results give 1,821 unvaccinated respondents where the tables sum to 1,848, one preference estimate has the wrong sign for its interval, and six relative risk ratios for demographic predictors differ from Table 3. Where the text gives an age ratio of 1.16 with an interval of 1.28 to 3.12, the table gives 1.14 with 0.99 to 1.33, so the text's claim of a significant age effect is not suppor",
+          "findings": [
+            {
+              "id": "chk-age-vacc-rrr",
+              "code": "CLAIM_CONSISTENCY_MISMATCH",
+              "check_type": "claim_consistency"
+            },
+            {
+              "id": "chk-age-svc-rrr",
+              "code": "CLAIM_CONSISTENCY_MISMATCH",
+              "check_type": "claim_consistency"
+            },
+            {
+              "id": "chk-rep-svc-rrr",
+              "code": "CLAIM_CONSISTENCY_MISMATCH",
+              "check_type": "claim_consistency"
+            },
+            {
+              "id": "chk-rep-vac-rrr",
+              "code": "CLAIM_CONSISTENCY_MISMATCH",
+              "check_type": "claim_consistency"
+            },
+            {
+              "id": "chk-rep-ind-rrr",
+              "code": "CLAIM_CONSISTENCY_MISMATCH",
+              "check_type": "claim_consistency"
+            },
+            {
+              "id": "chk-blk-ind-rrr",
+              "code": "CLAIM_CONSISTENCY_MISMATCH",
+              "check_type": "claim_consistency"
+            },
+            {
+              "id": "chk-annual-pref-containment",
+              "code": "REGRESSION_CI_STAT_IMPOSSIBILITY",
+              "check_type": "regression_consistency"
+            },
+            {
+              "id": "chk-age-svc-containment",
+              "code": "REGRESSION_CI_STAT_IMPOSSIBILITY",
+              "check_type": "regression_consistency"
+            },
+            {
+              "id": "chk-unvax-flow",
+              "code": "CLAIM_CONSISTENCY_MISMATCH",
+              "check_type": "claim_consistency"
+            },
+            {
+              "id": "chk-unvax-pct-text",
+              "code": "CONTINGENCY_MARGIN_IMPOSSIBILITY",
+              "check_type": "contingency"
+            },
+            {
+              "id": "chk-sample-n-abstract",
+              "code": "CLAIM_CONSISTENCY_MISMATCH",
+              "check_type": "claim_consistency"
+            }
+          ],
+          "evidence": [
+            {
+              "status": "available",
+              "role": "method_output",
+              "uri": "https://academicaudit.site/audits/nutr-pmc8378751/",
+              "text": "Deterministic base-branch forensic kernel verification bundle (work_id=nutr-pmc8378751, payload_sha256=72c65fd15769c9d2)."
+            }
+          ]
+        },
+        "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    },
+    {
       "idempotency_key": "academic-audit-nutr-pmc8384652-8632f0ebf83c5019",
       "work_id": "nutr-pmc8384652",
       "report_url": "https://academicaudit.site/audits/nutr-pmc8384652/",
@@ -220788,6 +222571,94 @@
               "role": "method_output",
               "uri": "https://academicaudit.site/audits/nutr-pmc9830105/",
               "text": "Completed deterministic verification checks within stated scope (Examined: JATS full-text XML, published statistics and tables. Not in scope: registry comparison, preprint-to-journal version alignment, citation and reference integrity, funding and competing-interest disclosures, textual overlap and paraphrasing.)."
+            }
+          ]
+        },
+        "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    },
+    {
+      "idempotency_key": "academic-audit-nutr-pmc9846104-d0fdcc11f5d13e97",
+      "work_id": "nutr-pmc9846104",
+      "report_url": "https://academicaudit.site/audits/nutr-pmc9846104/",
+      "record": {
+        "publication_status": "",
+        "is_retracted": false,
+        "check_ids": [
+          "chk-t1-age",
+          "chk-t1-gender",
+          "chk-t1-marital",
+          "chk-t1-health",
+          "chk-t1-public",
+          "chk-t1-education",
+          "chk-t2-pension",
+          "chk-t2-higher-ed",
+          "chk-wave-size-maximum"
+        ],
+        "schema_version": "0.3-draft",
+        "source_record_id": "academic-audit:nutr-pmc9846104",
+        "targets": [
+          {
+            "id": "paper",
+            "kind": "work",
+            "doi": "10.3389/fpubh.2022.1021010",
+            "pmcid": "PMC9846104"
+          }
+        ],
+        "check": {
+          "family": "statistical_consistency",
+          "method": {
+            "name": "Academic Audit Deterministic Forensic Kernel",
+            "uri": "https://academicaudit.site/methods/"
+          },
+          "target_refs": [
+            "paper"
+          ],
+          "coverage": "Examined: JATS full-text XML, published statistics and tables. Not in scope: registry comparison, preprint-to-journal version alignment, citation and reference integrity, funding and competing-interest disclosures, textual overlap and paraphrasing."
+        },
+        "provenance": {
+          "mode": "automated",
+          "producer": {
+            "name": "Academic Audit",
+            "url": "https://academicaudit.site/"
+          },
+          "performed_at": "2026-12-27",
+          "components": [
+            {
+              "kind": "tool",
+              "name": "academic-audit-verifier",
+              "version": "1.0.0",
+              "version_status": "reported",
+              "commit": "a403eac5502792a0e9dece8bc629d074157a2e25",
+              "commit_url": "https://github.com/ambientchiefbridge-cmd/academic-audit/commit/a403eac5502792a0e9dece8bc629d074157a2e25"
+            },
+            {
+              "kind": "model",
+              "name": "claude-opus-5-6",
+              "version": null,
+              "version_status": "reported"
+            }
+          ]
+        },
+        "execution": {
+          "status": "completed"
+        },
+        "result": {
+          "outcome": "flags_reported",
+          "summary": "This study used 10 years of US Health and Retirement Study data to track cognitive impairment and dementia in adults aged 55 and older. The abstract gives 16,115 as the largest survey-wave sample, while the results list 16,245 for one wave. This does not change the study's estimates. The table counts and percentages that were recomputed all reproduce. The text and a figure legend also print different p values for a gender difference in mild cognitive impairment (0.035 and 0.448), but the paper does not say they come from the same model, so this is only listed.",
+          "findings": [
+            {
+              "id": "chk-wave-size-maximum",
+              "code": "CLAIM_CONSISTENCY_MISMATCH",
+              "check_type": "claim_consistency"
+            }
+          ],
+          "evidence": [
+            {
+              "status": "available",
+              "role": "method_output",
+              "uri": "https://academicaudit.site/audits/nutr-pmc9846104/",
+              "text": "Deterministic base-branch forensic kernel verification bundle (work_id=nutr-pmc9846104, payload_sha256=d0fdcc11f5d13e97)."
             }
           ]
         },
@@ -234552,6 +236423,230 @@
       }
     },
     {
+      "idempotency_key": "academic-audit-psyc-pmc13278768-bbbfe7c3b2128ae0",
+      "work_id": "psyc-pmc13278768",
+      "report_url": "https://academicaudit.site/audits/psyc-pmc13278768/",
+      "record": {
+        "publication_status": "",
+        "is_retracted": false,
+        "check_ids": [
+          "chk-ipv-yes-total",
+          "chk-ipv-no-total",
+          "chk-parentshiv-discordant-total",
+          "chk-parentshiv-unknown-total",
+          "chk-parentshiv-missing-total",
+          "chk-caregiver-education-none-total",
+          "chk-dx-to-art-missing-total",
+          "chk-parent-status-missing-total",
+          "chk-other-children-no-total",
+          "chk-facility-time-lt30-total",
+          "chk-school-missing-nonsvs",
+          "chk-text-age1to5-svs-45-4",
+          "chk-text-depression-36-5",
+          "chk-t2-education-none-svs",
+          "chk-age-6to10-svs-count-match",
+          "chk-other-hiv-yes-svs-count-match",
+          "chk-aor50-art-duration-abstract-vs-results",
+          "chk-aor50-depression-abstract-vs-results",
+          "chk-maternal-art-not-on-nonsvs",
+          "chk-maternal-art-on-nonsvs",
+          "chk-paternal-art-on-total",
+          "chk-paternal-art-unknown-total",
+          "chk-t2-father-svs",
+          "chk-paternal-hiv-svs-count",
+          "chk-paternal-hiv-nonsvs-count"
+        ],
+        "schema_version": "0.3-draft",
+        "source_record_id": "academic-audit:psyc-pmc13278768",
+        "targets": [
+          {
+            "id": "paper",
+            "kind": "work",
+            "doi": "10.1093/jpids/piag038",
+            "pmcid": "PMC13278768"
+          }
+        ],
+        "check": {
+          "family": "statistical_consistency",
+          "method": {
+            "name": "Academic Audit Deterministic Forensic Kernel",
+            "uri": "https://academicaudit.site/methods/"
+          },
+          "target_refs": [
+            "paper"
+          ],
+          "coverage": "Examined: JATS full-text XML, published statistics and tables. Not in scope: registry comparison, preprint-to-journal version alignment, citation and reference integrity, funding and competing-interest disclosures, textual overlap and paraphrasing."
+        },
+        "provenance": {
+          "mode": "automated",
+          "producer": {
+            "name": "Academic Audit",
+            "url": "https://academicaudit.site/"
+          },
+          "performed_at": "2026-12-27",
+          "components": [
+            {
+              "kind": "tool",
+              "name": "academic-audit-verifier",
+              "version": "1.0.0",
+              "version_status": "reported",
+              "commit": "a403eac5502792a0e9dece8bc629d074157a2e25",
+              "commit_url": "https://github.com/ambientchiefbridge-cmd/academic-audit/commit/a403eac5502792a0e9dece8bc629d074157a2e25"
+            },
+            {
+              "kind": "model",
+              "name": "claude-opus-5-6",
+              "version": null,
+              "version_status": "reported"
+            }
+          ]
+        },
+        "execution": {
+          "status": "completed"
+        },
+        "result": {
+          "outcome": "flags_reported",
+          "summary": "This study followed Kenyan children with HIV for 12 months and checked which factors went with keeping the virus suppressed. At the stricter 50 copies/mL cut-off, the abstract and the results print different odds ratios for under 2 years on treatment (0.29 and 0.21) and for caregiver depression (0.61 and 0.55); both versions are significant. Two pairs of counts disagree between Tables 1 and 2, and the paternal HIV counts are one off in each column. Twenty printed percentages do not reproduce from their counts, most by 0.1 point or less.",
+          "findings": [
+            {
+              "id": "chk-ipv-yes-total",
+              "code": "CONTINGENCY_MARGIN_IMPOSSIBILITY",
+              "check_type": "contingency"
+            },
+            {
+              "id": "chk-ipv-no-total",
+              "code": "CONTINGENCY_MARGIN_IMPOSSIBILITY",
+              "check_type": "contingency"
+            },
+            {
+              "id": "chk-parentshiv-discordant-total",
+              "code": "CONTINGENCY_MARGIN_IMPOSSIBILITY",
+              "check_type": "contingency"
+            },
+            {
+              "id": "chk-parentshiv-unknown-total",
+              "code": "CONTINGENCY_MARGIN_IMPOSSIBILITY",
+              "check_type": "contingency"
+            },
+            {
+              "id": "chk-parentshiv-missing-total",
+              "code": "CONTINGENCY_MARGIN_IMPOSSIBILITY",
+              "check_type": "contingency"
+            },
+            {
+              "id": "chk-caregiver-education-none-total",
+              "code": "CONTINGENCY_MARGIN_IMPOSSIBILITY",
+              "check_type": "contingency"
+            },
+            {
+              "id": "chk-dx-to-art-missing-total",
+              "code": "CONTINGENCY_MARGIN_IMPOSSIBILITY",
+              "check_type": "contingency"
+            },
+            {
+              "id": "chk-parent-status-missing-total",
+              "code": "CONTINGENCY_MARGIN_IMPOSSIBILITY",
+              "check_type": "contingency"
+            },
+            {
+              "id": "chk-other-children-no-total",
+              "code": "CONTINGENCY_MARGIN_IMPOSSIBILITY",
+              "check_type": "contingency"
+            },
+            {
+              "id": "chk-facility-time-lt30-total",
+              "code": "CONTINGENCY_MARGIN_IMPOSSIBILITY",
+              "check_type": "contingency"
+            },
+            {
+              "id": "chk-school-missing-nonsvs",
+              "code": "CONTINGENCY_MARGIN_IMPOSSIBILITY",
+              "check_type": "contingency"
+            },
+            {
+              "id": "chk-text-age1to5-svs-45-4",
+              "code": "CONTINGENCY_MARGIN_IMPOSSIBILITY",
+              "check_type": "contingency"
+            },
+            {
+              "id": "chk-text-depression-36-5",
+              "code": "CONTINGENCY_MARGIN_IMPOSSIBILITY",
+              "check_type": "contingency"
+            },
+            {
+              "id": "chk-t2-education-none-svs",
+              "code": "CONTINGENCY_MARGIN_IMPOSSIBILITY",
+              "check_type": "contingency"
+            },
+            {
+              "id": "chk-age-6to10-svs-count-match",
+              "code": "CLAIM_CONSISTENCY_MISMATCH",
+              "check_type": "claim_consistency"
+            },
+            {
+              "id": "chk-other-hiv-yes-svs-count-match",
+              "code": "CLAIM_CONSISTENCY_MISMATCH",
+              "check_type": "claim_consistency"
+            },
+            {
+              "id": "chk-aor50-art-duration-abstract-vs-results",
+              "code": "CLAIM_CONSISTENCY_MISMATCH",
+              "check_type": "claim_consistency"
+            },
+            {
+              "id": "chk-aor50-depression-abstract-vs-results",
+              "code": "CLAIM_CONSISTENCY_MISMATCH",
+              "check_type": "claim_consistency"
+            },
+            {
+              "id": "chk-maternal-art-not-on-nonsvs",
+              "code": "CONTINGENCY_MARGIN_IMPOSSIBILITY",
+              "check_type": "contingency"
+            },
+            {
+              "id": "chk-maternal-art-on-nonsvs",
+              "code": "CONTINGENCY_MARGIN_IMPOSSIBILITY",
+              "check_type": "contingency"
+            },
+            {
+              "id": "chk-paternal-art-on-total",
+              "code": "CONTINGENCY_MARGIN_IMPOSSIBILITY",
+              "check_type": "contingency"
+            },
+            {
+              "id": "chk-paternal-art-unknown-total",
+              "code": "CONTINGENCY_MARGIN_IMPOSSIBILITY",
+              "check_type": "contingency"
+            },
+            {
+              "id": "chk-t2-father-svs",
+              "code": "CONTINGENCY_MARGIN_IMPOSSIBILITY",
+              "check_type": "contingency"
+            },
+            {
+              "id": "chk-paternal-hiv-svs-count",
+              "code": "CLAIM_CONSISTENCY_MISMATCH",
+              "check_type": "claim_consistency"
+            },
+            {
+              "id": "chk-paternal-hiv-nonsvs-count",
+              "code": "CLAIM_CONSISTENCY_MISMATCH",
+              "check_type": "claim_consistency"
+            }
+          ],
+          "evidence": [
+            {
+              "status": "available",
+              "role": "method_output",
+              "uri": "https://academicaudit.site/audits/psyc-pmc13278768/",
+              "text": "Deterministic base-branch forensic kernel verification bundle (work_id=psyc-pmc13278768, payload_sha256=bbbfe7c3b2128ae0)."
+            }
+          ]
+        },
+        "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    },
+    {
       "idempotency_key": "academic-audit-psyc-pmc13285007-e921de20621b2747",
       "work_id": "psyc-pmc13285007",
       "report_url": "https://academicaudit.site/audits/psyc-pmc13285007/",
@@ -241244,6 +243339,86 @@
               "role": "method_output",
               "uri": "https://academicaudit.site/audits/psyc-pmc5179117/",
               "text": "Completed deterministic verification checks within stated scope (Examined: JATS full-text XML, published statistics and tables. Not in scope: registry comparison, preprint-to-journal version alignment, citation and reference integrity, funding and competing-interest disclosures, textual overlap and paraphrasing.)."
+            }
+          ]
+        },
+        "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    },
+    {
+      "idempotency_key": "academic-audit-psyc-pmc522826-2310114cf68bc575",
+      "work_id": "psyc-pmc522826",
+      "report_url": "https://academicaudit.site/audits/psyc-pmc522826/",
+      "record": {
+        "publication_status": "",
+        "is_retracted": false,
+        "check_ids": [
+          "chk-t5-pufa-exact-grim"
+        ],
+        "schema_version": "0.3-draft",
+        "source_record_id": "academic-audit:psyc-pmc522826",
+        "targets": [
+          {
+            "id": "paper",
+            "kind": "work",
+            "doi": "10.1186/1475-2891-3-13",
+            "pmcid": "PMC522826"
+          }
+        ],
+        "check": {
+          "family": "statistical_consistency",
+          "method": {
+            "name": "Academic Audit Deterministic Forensic Kernel",
+            "uri": "https://academicaudit.site/methods/"
+          },
+          "target_refs": [
+            "paper"
+          ],
+          "coverage": "Examined: JATS full-text XML, published statistics and tables. Not in scope: registry comparison, preprint-to-journal version alignment, citation and reference integrity, funding and competing-interest disclosures, textual overlap and paraphrasing."
+        },
+        "provenance": {
+          "mode": "automated",
+          "producer": {
+            "name": "Academic Audit",
+            "url": "https://academicaudit.site/"
+          },
+          "performed_at": "2026-12-27",
+          "components": [
+            {
+              "kind": "tool",
+              "name": "academic-audit-verifier",
+              "version": "1.0.0",
+              "version_status": "reported",
+              "commit": "a403eac5502792a0e9dece8bc629d074157a2e25",
+              "commit_url": "https://github.com/ambientchiefbridge-cmd/academic-audit/commit/a403eac5502792a0e9dece8bc629d074157a2e25"
+            },
+            {
+              "kind": "model",
+              "name": "claude-opus-5-6",
+              "version": null,
+              "version_status": "reported"
+            }
+          ]
+        },
+        "execution": {
+          "status": "completed"
+        },
+        "result": {
+          "outcome": "flags_reported",
+          "summary": "This 2004 study tested a food questionnaire against food diaries and against a repeat questionnaire. One printed agreement percentage cannot be produced from the sample size the paper states: 46.7% for polyunsaturated fat in the 32-person repeat study, where 15 of 32 is 46.9%. Two quartile percentages (28.6% and 36.8%) do not fit the group sizes suggested by their columns, but the paper does not print those sizes, so they are only listed. The difference is small and does not change the abstract's agreement figures.",
+          "findings": [
+            {
+              "id": "chk-t5-pufa-exact-grim",
+              "code": "ARITHMETIC_IMPOSSIBILITY",
+              "check_type": "grim"
+            }
+          ],
+          "evidence": [
+            {
+              "status": "available",
+              "role": "method_output",
+              "uri": "https://academicaudit.site/audits/psyc-pmc522826/",
+              "text": "Deterministic base-branch forensic kernel verification bundle (work_id=psyc-pmc522826, payload_sha256=2310114cf68bc575)."
             }
           ]
         },
@@ -253706,6 +255881,106 @@
       }
     },
     {
+      "idempotency_key": "academic-audit-psyc-pmc7241981-10404be65bc0e6ed",
+      "work_id": "psyc-pmc7241981",
+      "report_url": "https://academicaudit.site/audits/psyc-pmc7241981/",
+      "record": {
+        "publication_status": "",
+        "is_retracted": false,
+        "check_ids": [
+          "chk-t1-quartile-2-1",
+          "chk-t1-quartile-3-2",
+          "chk-t1-quartile-4-highest-3",
+          "chk-t1-age-per-5-years-4",
+          "chk-t1-female-5",
+          "chk-t1-unmarried-and-others-6",
+          "chk-t1-secondary-school-7",
+          "chk-t1-college-and-above-8",
+          "chk-t1-rural-9",
+          "chk-t1-rural-to-urban-10",
+          "chk-t2-number-of-non-communicable-dis-11",
+          "chk-t2-number-of-non-communicable-dis-12",
+          "chk-t2-number-of-non-communicable-dis-13",
+          "chk-t2-age-per-5-years-14",
+          "chk-t2-age-per-5-years-15",
+          "chk-t2-age-per-5-years-16",
+          "chk-t2-female-17",
+          "chk-t2-female-18",
+          "chk-t2-female-19",
+          "chk-t2-unmarried-or-other-20",
+          "chk-t2-group5-inpatient-irr-ci"
+        ],
+        "schema_version": "0.3-draft",
+        "source_record_id": "academic-audit:psyc-pmc7241981",
+        "targets": [
+          {
+            "id": "paper",
+            "kind": "work",
+            "doi": "10.1016/s2214-109x(20)30127-3",
+            "pmcid": "PMC7241981"
+          }
+        ],
+        "check": {
+          "family": "statistical_consistency",
+          "method": {
+            "name": "Academic Audit Deterministic Forensic Kernel",
+            "uri": "https://academicaudit.site/methods/"
+          },
+          "target_refs": [
+            "paper"
+          ],
+          "coverage": "Examined: JATS full-text XML, published statistics and tables. Not in scope: registry comparison, preprint-to-journal version alignment, citation and reference integrity, funding and competing-interest disclosures, textual overlap and paraphrasing."
+        },
+        "provenance": {
+          "mode": "automated",
+          "producer": {
+            "name": "Academic Audit",
+            "url": "https://academicaudit.site/"
+          },
+          "performed_at": "2026-12-27",
+          "components": [
+            {
+              "kind": "tool",
+              "name": "academic-audit-verifier",
+              "version": "1.0.0",
+              "version_status": "reported",
+              "commit": "a403eac5502792a0e9dece8bc629d074157a2e25",
+              "commit_url": "https://github.com/ambientchiefbridge-cmd/academic-audit/commit/a403eac5502792a0e9dece8bc629d074157a2e25"
+            },
+            {
+              "kind": "model",
+              "name": "claude-haiku-5-5",
+              "version": null,
+              "version_status": "reported"
+            }
+          ]
+        },
+        "execution": {
+          "status": "completed"
+        },
+        "result": {
+          "outcome": "flags_reported",
+          "summary": "Older adults in China who have more long-term physical illnesses tend to have more outpatient visits, more inpatient days and more catastrophic health spending. The audit recomputed the midpoint of 21 printed ratio intervals from the two regression tables and checked each against its estimate. One interval in Table 2 cannot contain its own estimate: the inpatient-days ratio for the most deprived region is printed as 1.70 with a range of 1.45 to 1.20, so the printed upper limit does not match the estimate. The other 20 sampled intervals were consistent within rounding.",
+          "findings": [
+            {
+              "id": "chk-t2-group5-inpatient-irr-ci",
+              "code": "RATIO_CI_OR_SUBGROUP_ARITHMETIC_IMPOSSIBILITY",
+              "check_type": "table_ratio_and_subgroup"
+            }
+          ],
+          "evidence": [
+            {
+              "status": "available",
+              "role": "method_output",
+              "uri": "https://academicaudit.site/audits/psyc-pmc7241981/",
+              "text": "Deterministic base-branch forensic kernel verification bundle (work_id=psyc-pmc7241981, payload_sha256=10404be65bc0e6ed)."
+            }
+          ]
+        },
+        "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    },
+    {
       "idempotency_key": "academic-audit-psyc-pmc7250000-6906e32f8c8cca10",
       "work_id": "psyc-pmc7250000",
       "report_url": "https://academicaudit.site/audits/psyc-pmc7250000/",
@@ -260577,6 +262852,116 @@
               "role": "method_output",
               "uri": "https://academicaudit.site/audits/psyc-pmc8417352/",
               "text": "Completed deterministic verification checks within stated scope (Examined: JATS full-text XML, published statistics and tables. Not in scope: registry comparison, preprint-to-journal version alignment, citation and reference integrity, funding and competing-interest disclosures, textual overlap and paraphrasing.)."
+            }
+          ]
+        },
+        "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    },
+    {
+      "idempotency_key": "academic-audit-psyc-pmc8444681-98bb7ef00d6b6369",
+      "work_id": "psyc-pmc8444681",
+      "report_url": "https://academicaudit.site/audits/psyc-pmc8444681/",
+      "record": {
+        "publication_status": "",
+        "is_retracted": false,
+        "check_ids": [
+          "chk-t1-block-sex",
+          "chk-t1-block-race-ethnicity",
+          "chk-t1-block-income",
+          "chk-t1-block-education",
+          "chk-t1-block-covid-19-health-literacy",
+          "chk-t1-block-fear-of-covid-19-infection",
+          "chk-t1-block-general-vaccine-trust",
+          "chk-t1-block-covid-19-vaccine-hesitancy",
+          "chk-t3-p-age",
+          "chk-t3-p-female",
+          "chk-t3-p-somewhat",
+          "chk-t3-p-hispanic-latinx",
+          "chk-t3-p-income-25k",
+          "chk-t3-p-income-25k-to-50k",
+          "chk-t3-p-income-50k-to-75k",
+          "chk-t3-p-education-high-school-or-less",
+          "chk-t3-p-education-some-college",
+          "chk-t3-p-maybe-not-sure",
+          "chk-discussion-79-vs-table-78-14",
+          "chk-t1-sd-health-literacy",
+          "chk-t1-sd-vaccine-trust"
+        ],
+        "schema_version": "0.3-draft",
+        "source_record_id": "academic-audit:psyc-pmc8444681",
+        "targets": [
+          {
+            "id": "paper",
+            "kind": "work",
+            "doi": "10.1111/cts.13077",
+            "pmcid": "PMC8444681"
+          }
+        ],
+        "check": {
+          "family": "statistical_consistency",
+          "method": {
+            "name": "Academic Audit Deterministic Forensic Kernel",
+            "uri": "https://academicaudit.site/methods/"
+          },
+          "target_refs": [
+            "paper"
+          ],
+          "coverage": "Examined: JATS full-text XML, published statistics and tables. Not in scope: registry comparison, preprint-to-journal version alignment, citation and reference integrity, funding and competing-interest disclosures, textual overlap and paraphrasing."
+        },
+        "provenance": {
+          "mode": "automated",
+          "producer": {
+            "name": "Academic Audit",
+            "url": "https://academicaudit.site/"
+          },
+          "performed_at": "2026-12-27",
+          "components": [
+            {
+              "kind": "tool",
+              "name": "academic-audit-verifier",
+              "version": "1.0.0",
+              "version_status": "reported",
+              "commit": "a403eac5502792a0e9dece8bc629d074157a2e25",
+              "commit_url": "https://github.com/ambientchiefbridge-cmd/academic-audit/commit/a403eac5502792a0e9dece8bc629d074157a2e25"
+            },
+            {
+              "kind": "model",
+              "name": "claude-opus-5-6",
+              "version": null,
+              "version_status": "reported"
+            }
+          ]
+        },
+        "execution": {
+          "status": "completed"
+        },
+        "result": {
+          "outcome": "flags_reported",
+          "summary": "Among Arkansas adults surveyed online in 2020, about one in five (21.86%) said they were unlikely to get a COVID-19 vaccine. All eight Table 1 count blocks reproduce. The Discussion gives 79% as not hesitant, while the tables give 78.14%, which rounds to 78%. Two standard deviations in Table 1 (0.47 for health literacy, 0.44 for vaccine trust) are 0.01 lower than any yes/no variable with the printed mean can have. These differences are small. Several regression odds ratios also do not match their printed coefficients, but no available check tests that, so they are not counted.",
+          "findings": [
+            {
+              "id": "chk-discussion-79-vs-table-78-14",
+              "code": "CLAIM_CONSISTENCY_MISMATCH",
+              "check_type": "claim_consistency"
+            },
+            {
+              "id": "chk-t1-sd-health-literacy",
+              "code": "BOUNDED_DISTRIBUTION_INFEASIBLE",
+              "check_type": "sprite_milp"
+            },
+            {
+              "id": "chk-t1-sd-vaccine-trust",
+              "code": "BOUNDED_DISTRIBUTION_INFEASIBLE",
+              "check_type": "sprite_milp"
+            }
+          ],
+          "evidence": [
+            {
+              "status": "available",
+              "role": "method_output",
+              "uri": "https://academicaudit.site/audits/psyc-pmc8444681/",
+              "text": "Deterministic base-branch forensic kernel verification bundle (work_id=psyc-pmc8444681, payload_sha256=98bb7ef00d6b6369)."
             }
           ]
         },

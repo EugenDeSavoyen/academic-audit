@@ -1,21 +1,21 @@
 key,label,audited_papers,confirmed_finding_papers,clean_reproduced_papers,retracted_papers,prior_scrutiny_papers,finding_rate,wilson_ci95_low,wilson_ci95_high,median_turnaround_days,tier1_findings,tier2_findings,tier3_findings,affects_headline_papers,dominant_model,dominant_model_share,dominant_stratum,dominant_stratum_share
-epidemiology,Epidemiology,473,138,331,0,27,0.2918,0.2526,0.3343,156.5,9,122,7,1,claude-haiku-5-5,0.539,stratified_random,1.0
+epidemiology,Epidemiology,481,145,332,0,27,0.3015,0.2622,0.3439,156.5,9,129,7,1,claude-haiku-5-5,0.541,stratified_random,1.0
 medicine,Medicine,463,134,328,0,31,0.2894,0.25,0.3323,108.5,13,104,17,4,claude-haiku-5-5,0.514,stratified_random,0.998
-psychology,Psychology,409,130,277,0,24,0.3178,0.2746,0.3645,114.5,16,100,14,5,claude-haiku-5-5,0.482,stratified_random,1.0
+psychology,Psychology,412,133,277,0,24,0.3228,0.2795,0.3694,114.5,16,102,15,5,claude-haiku-5-5,0.481,stratified_random,1.0
 economics,Economics,319,104,214,0,17,0.326,0.2769,0.3793,158.5,17,78,9,2,claude-haiku-5-5,0.486,stratified_random,1.0
 global health & epidemiology,Global Health & Epidemiology,292,79,213,1,79,0.2705,0.2228,0.3242,,4,61,14,0,gemini-3-pro,0.997,community_added,1.0
 clinical trials & interventional medicine,Clinical Trials & Interventional Medicine,201,76,125,0,50,0.3781,0.314,0.4468,,2,57,17,0,gemini-3-pro,0.97,community_added,1.0
-computer science,Computer Science,166,66,100,0,15,0.3976,0.3263,0.4735,175.0,12,46,8,2,claude-haiku-5-5,0.44,stratified_random,0.994
+computer science,Computer Science,168,68,100,0,15,0.4048,0.3335,0.4803,175.0,12,48,8,2,claude-haiku-5-5,0.44,stratified_random,0.994
 stem & higher-ed pedagogy,STEM & Higher-Ed Pedagogy,133,64,69,0,1,0.4812,0.398,0.5654,148.0,14,40,10,6,Antigravity,0.496,community_added,1.0
-"early literacy, math & achievement","Early Literacy, Math & Achievement",129,65,64,0,2,0.5039,0.4187,0.5888,188.0,18,40,7,5,claude-haiku-5-5,0.287,community_added,1.0
-educational psychology & learning sciences,Educational Psychology & Learning Sciences,101,48,53,0,3,0.4752,0.3806,0.5718,100.0,12,32,4,4,claude-haiku-5-5,0.356,community_added,1.0
+"early literacy, math & achievement","Early Literacy, Math & Achievement",132,68,64,0,2,0.5152,0.4307,0.5988,188.0,18,42,8,5,claude-haiku-5-5,0.28,community_added,1.0
+educational psychology & learning sciences,Educational Psychology & Learning Sciences,104,51,53,0,3,0.4904,0.3964,0.5851,100.0,12,34,5,4,claude-haiku-5-5,0.346,community_added,1.0
 education policy & equity,Education Policy & Equity,90,45,44,0,2,0.5,0.3988,0.6012,116.0,12,29,4,3,Antigravity,0.356,community_added,1.0
 molecular biology,Molecular Biology,44,16,28,0,9,0.3636,0.2378,0.5113,191.5,10,4,2,3,antigravity-hourly,0.523,stratified_random,0.841
 unspecified subfield,Unspecified subfield,40,26,14,0,5,0.65,0.4951,0.7787,129.5,12,8,6,2,antigravity-hourly,0.725,stratified_random,0.875
 genetics,Genetics,22,7,15,0,2,0.3182,0.1636,0.5268,150.0,1,5,1,0,antigravity-batch50,0.591,stratified_random,1.0
 language and linguistics,Language and Linguistics,16,3,13,0,0,0.1875,0.0659,0.4301,,0,2,1,0,claude-haiku-5-5,0.375,humanities_influential_2000_2022,1.0
+"public health, environmental and occupational health","Public Health, Environmental and Occupational Health",14,7,7,0,3,0.5,0.268,0.732,202.0,1,6,0,0,antigravity-hourly,0.286,stratified_random,0.571
 "statistics, probability and uncertainty","Statistics, Probability and Uncertainty",13,7,6,0,2,0.5385,0.2914,0.7679,41.0,1,4,2,0,antigravity-top10,0.462,stratified_random,0.846
-"public health, environmental and occupational health","Public Health, Environmental and Occupational Health",13,6,7,0,3,0.4615,0.2321,0.7086,202.0,1,5,0,0,antigravity-hourly,0.308,stratified_random,0.615
 cognitive neuroscience,Cognitive Neuroscience,12,5,7,0,1,0.4167,0.1933,0.6805,218.0,3,1,1,2,claude-opus-5-5,0.25,stratified_random,0.583
 infectious diseases,Infectious Diseases,11,1,10,0,6,0.0909,0.0162,0.3774,,0,1,0,0,claude-haiku-5-5,0.455,stratified_random,0.727
 oncology,Oncology,9,4,5,0,1,0.4444,0.1888,0.7333,139.0,1,3,0,1,claude-haiku-5-5,0.444,stratified_random,0.667
