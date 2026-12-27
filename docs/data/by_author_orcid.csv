@@ -10910,6 +10910,7 @@ key,label,audited_papers,confirmed_finding_papers,clean_reproduced_papers,retrac
 0000-0002-4749-6563,Patricia R Freeman,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-haiku-5-5,1.0,stratified_random,1.0,False
 0000-0002-4169-8519,Patricia Therese Michie,1,0,1,0,1,0.0,0.0,0.7935,,0,0,0,0,antigravity-batch50,1.0,stratified_random,1.0,False
 0000-0002-8241-1430,Patricia Troncoso,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-haiku-5-5,1.0,stratified_random,1.0,False
+0000-0003-1364-7893,Patricia Wadsworth,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,antigravity-hourly,1.0,stratified_random,1.0,False
 0000-0001-7788-624X,Patricio O'Donnell,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-opus-5-6,1.0,stratified_random,1.0,False
 0000-0002-0380-3592,Patrick A Gladding,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-haiku-5-5,1.0,stratified_random,1.0,False
 0000-0001-7784-7785,Patrick A. Cosgrove,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,antigravity-hourly,1.0,stratified_random,1.0,False
@@ -12494,6 +12495,7 @@ key,label,audited_papers,confirmed_finding_papers,clean_reproduced_papers,retrac
 0000-0003-0520-7564,Thomas J,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-haiku-5-5,1.0,community_added,1.0,False
 0000-0002-0723-5262,Thomas J Caruso,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-haiku-5-5,1.0,stratified_random,1.0,False
 0000-0003-0717-1497,Thomas J Hwang,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-haiku-5-5,1.0,stratified_random,1.0,False
+0000-0003-2214-8674,Thomas J Maresca,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,antigravity-hourly,1.0,stratified_random,1.0,False
 0000-0002-5996-7764,Thomas J Sharpton,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,antigravity-hourly,1.0,stratified_random,1.0,False
 0000-0002-2131-0038,Thomas J. Bollyky,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,gemini-3-pro,1.0,community_added,1.0,False
 0000-0001-9367-6189,Thomas J. Buida,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,Antigravity,1.0,community_added,1.0,False
@@ -12775,6 +12777,7 @@ key,label,audited_papers,confirmed_finding_papers,clean_reproduced_papers,retrac
 0000-0001-9840-8335,Vijay Kumar Chattu,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,antigravity-batch50,1.0,stratified_random,1.0,False
 0000-0001-6767-1712,Vijay Yajnik,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-haiku-5-5,1.0,stratified_random,1.0,False
 0009-0005-7083-3010,Vijaya Lingam,1,0,1,0,1,0.0,0.0,0.7935,,0,0,0,0,gemini-3-pro,1.0,stratified_random,1.0,False
+0000-0003-2371-4164,Vikash Verma,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,antigravity-hourly,1.0,stratified_random,1.0,False
 0000-0003-0741-7880,Viktoria Anna Kovacs,1,0,1,0,1,0.0,0.0,0.7935,,0,0,0,0,gemini-3-pro,1.0,stratified_random,1.0,False
 0000-0003-2030-4071,Viktoriya Furdela,1,0,1,0,1,0.0,0.0,0.7935,,0,0,0,0,gemini-3-pro,1.0,stratified_random,1.0,False
 0000-0002-9069-8806,Viktoriya Korchina,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-haiku-5-5,1.0,stratified_random,1.0,False

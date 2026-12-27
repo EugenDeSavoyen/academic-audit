@@ -198,6 +198,7 @@ new york university grossman school of medicine,New York University Grossman Sch
 02jbv0t02,Lawrence Berkeley National Laboratory,8,0,8,0,2,0.0,0.0,0.3244,146.0,0,0,0,0,claude-haiku-5-5,0.375,stratified_random,1.0
 massachusetts general hospital and harvard medical school,Massachusetts General Hospital and Harvard Medical School,8,0,8,0,1,0.0,0.0,0.3244,,0,0,0,0,claude-haiku-5-5,0.75,stratified_random,1.0
 054tfvs49,University of Health and Allied Sciences,8,0,8,0,1,0.0,0.0,0.3244,,0,0,0,0,gemini-3-pro,0.875,community_added,0.875
+0072zz521,University of Massachusetts Amherst,8,0,8,0,2,0.0,0.0,0.3244,111.0,0,0,0,0,gemini-3-pro,0.375,stratified_random,0.875
 03yrrjy16,University of Southern Denmark,8,0,8,0,3,0.0,0.0,0.3244,,0,0,0,0,gemini-3-pro,0.5,stratified_random,0.625
 00ysfqy60,Oregon State University,7,5,2,0,1,0.7143,0.3589,0.9178,183.0,3,2,0,1,antigravity-hourly,0.429,stratified_random,0.857
 0008wzh48,Royal Marsden NHS Foundation Trust,7,5,2,0,2,0.7143,0.3589,0.9178,,0,4,1,0,gemini-3-pro,1.0,community_added,1.0
@@ -233,7 +234,6 @@ mailman school of public health,Mailman School of Public Health,7,2,5,0,0,0.2857
 02k3smh20,University of Kentucky,7,1,6,0,1,0.1429,0.0257,0.5131,,0,1,0,0,claude-haiku-5-5,0.571,stratified_random,1.0
 019whta54,University of Lausanne,7,1,6,0,2,0.1429,0.0257,0.5131,112.0,0,1,0,0,gemini-3-pro,0.286,stratified_random,0.714
 01qqpzg67,NIHR Southampton Biomedical Research Centre,7,0,7,0,4,0.0,0.0,0.3543,,0,0,0,0,gemini-3-pro,0.714,community_added,0.857
-0072zz521,University of Massachusetts Amherst,7,0,7,0,2,0.0,0.0,0.3543,111.0,0,0,0,0,gemini-3-pro,0.429,stratified_random,0.857
 044pcn091,University of Mississippi Medical Center,7,0,7,0,0,0.0,0.0,0.3543,,0,0,0,0,claude-haiku-5-5,0.714,stratified_random,1.0
 college of arts and sciences,College of Arts & Sciences,6,6,0,0,1,1.0,0.6097,1.0,,1,5,0,1,claude-haiku-5-5,0.333,stratified_random,1.0
 00znvbk37,National Health Laboratory Service,6,5,1,0,1,0.8333,0.4365,0.9699,201.0,0,4,1,0,gemini-3-pro,0.833,community_added,0.833

@@ -5810,6 +5810,7 @@ res:orcid:0000-0002-5748-5956,researcher,Ole Frithjof Norheim,nutrition-epi,Harv
 res:orcid:0000-0003-0679-3745,researcher,Ryan M Barber,nutrition-epi,Institute for Health Metrics and Evaluation,0000-0003-0679-3745,author,8,0,8,0,0,0.0,,
 res:orcid:0000-0003-3410-7642,researcher,Saul N. Faust,clinical-trials,University of Oxford,0000-0003-3410-7642,author,8,0,8,1,0,0.0,,clin-pmc8648333
 inst:054tfvs49,institution,University of Health and Allied Sciences,nutrition-epi,,054tfvs49,institution,8,0,8,3,0,0.0,,clin-pmc13822907
+inst:0072zz521,institution,University of Massachusetts Amherst,ml-compbio,,0072zz521,institution,8,0,8,46,0,0.0,,ml-pmc7056644
 inst:03yrrjy16,institution,University of Southern Denmark,ml-compbio,,03yrrjy16,institution,8,0,8,5,0,0.0,,prec-pmc4433489
 res:orcid:0000-0002-7394-1640,researcher,Victor Adekanmbi,nutrition-epi,University of Washington,0000-0002-7394-1640,author,8,0,8,2,0,0.0,,nutr-pmc12659798
 res:name:abbott_alfie,researcher,Alfie Abbott,clinical-trials,MRC Population Health Research Unit,name:abbott_alfie,author,7,0,7,0,0,0.0,,
@@ -5823,7 +5824,6 @@ res:name:abbas_mustafa,researcher,Mustafa A. Abbas,clinical-trials,MRC Populatio
 inst:01qqpzg67,institution,NIHR Southampton Biomedical Research Centre,clinical-trials,,01qqpzg67,institution,7,0,7,1,0,0.0,,clin-pmc8648333
 res:orcid:0000-0002-8292-6813,researcher,Sadia Abbasi,clinical-trials,MRC Population Health Research Unit,0000-0002-8292-6813,author,7,0,7,0,0,0.0,,
 res:orcid:0000-0002-0855-2737,researcher,Sagida Bibi,clinical-trials,University of Oxford,0000-0002-0855-2737,author,7,0,7,0,0,0.0,,
-inst:0072zz521,institution,University of Massachusetts Amherst,ml-compbio,,0072zz521,institution,7,0,7,46,0,0.0,,ml-pmc7056644
 res:orcid:0000-0003-1399-6487,researcher,Abdelrahman Ibrahim Abushouk,nutrition-epi,University of Washington,0000-0003-1399-6487,author,6,0,6,0,0,0.0,,
 inst:04a5b0p13,institution,Al-Zaytoonah University of Jordan,nutrition-epi,,04a5b0p13,institution,6,0,6,0,0,0.0,,
 res:orcid:0000-0001-5823-8861,researcher,Ali Abbas,clinical-trials,MRC Population Health Research Unit,0000-0001-5823-8861,author,6,0,6,0,0,0.0,,
@@ -5952,7 +5952,7 @@ res:orcid:0000-0001-8243-4096,researcher,Marie Ng,nutrition-epi,Institute for He
 inst:05gqaka33,institution,Martin Luther University Halle-Wittenberg,nutrition-epi,,05gqaka33,institution,4,0,4,2,0,0.0,,clin-pmc9307133
 res:orcid:0000-0002-4242-7526,researcher,Matthew James Page,ml-compbio,Oregon Health & Science University,0000-0002-4242-7526,author,4,0,4,1,0,0.0,,clin-pmc13719018
 res:orcid:0000-0001-6324-6559,researcher,Merryn Voysey,clinical-trials,University of Oxford,0000-0001-6324-6559,author,4,0,4,0,0,0.0,,
-res:orcid:0000-0002-1679-2095,researcher,Michael Miller,clinical-trials,University of Pittsburgh,0000-0002-1679-2095,author,4,0,4,4,0,0.0,,prec-pmc13336553
+res:orcid:0000-0002-1679-2095,researcher,Michael Miller,clinical-trials,University of Pittsburgh,0000-0002-1679-2095,author,4,0,4,4,0,0.0,,clin-pmc13084092
 res:orcid:0000-0003-1828-2387,researcher,Milton Packer,clinical-trials,Baylor University Medical Center,0000-0003-1828-2387,author,4,0,4,6,0,0.0,,nutr-pmc12208775
 res:orcid:0000-0002-1465-4756,researcher,Mohammad Amin Aalipour,nutrition-epi,Massachusetts General Hospital,0000-0002-1465-4756,author,4,0,4,0,0,0.0,,
 res:name:abbas_nasir,researcher,Nasir Abbas,nutrition-epi,University of Washington,name:abbas_nasir,author,4,0,4,0,0,0.0,,
@@ -8613,6 +8613,7 @@ res:orcid:0000-0003-3268-5764,researcher,Feldon DF,education-policy,"Department 
 res:orcid:0000-0003-4554-6616,researcher,Felicia Cosman,nutrition-epi,College of Physicians and Surgeons,0000-0003-4554-6616,author,1,0,1,1,0,0.0,,clin-pmc13796531
 res:name:zerwas_felicia,researcher,Felicia Zerwas,psych-behavior,College of Osteopathic Medicine,name:zerwas_felicia,author,1,0,1,2,0,0.0,,clin-pmc12069556
 res:name:abuna_felix,researcher,Felix Abuna,nutrition-epi,University of Washington,name:abuna_felix,author,1,0,1,3,0,0.0,,psyc-pmc6719826
+res:editor:felix campelo,researcher,Felix Campelo,preclinical-bio,University of Massachusetts Amherst,editor:felix campelo,editor,1,0,1,0,0,0.0,,
 res:orcid:0000-0001-8057-8678,researcher,Felix Haifeng Liao,applied-econ,University of Idaho,0000-0001-8057-8678,author,1,0,1,0,0,0.0,,
 res:orcid:0009-0000-9731-3481,researcher,Felix Wireko,nutrition-epi,Mayo Clinic Health System,0009-0000-9731-3481,author,1,0,1,2,0,0.0,,nutr-pmc13169939
 res:orcid:0000-0001-9279-9021,researcher,Fels S,education-policy,"Department of Applied Artificial Intelligence, Seoul National University of Science and Technology, 232 Gongneung-ro, Gongneung-dong, Nowon-gu, Seoul, 01811 Kor",0000-0001-9279-9021,author,1,0,1,0,0,0.0,,
@@ -9216,6 +9217,7 @@ res:orcid:0000-0002-5980-0876,researcher,Karl Peltzer,clinical-trials,University
 res:orcid:0000-0003-1686-0112,researcher,Karl Vachuska,applied-econ,University of Wisconsin-Madison,0000-0003-1686-0112,author,1,0,1,8,0,0.0,,appl-pmc12267329
 res:orcid:0000-0003-3658-6165,researcher,Karol E Watson,nutrition-epi,Wake Forest University School of Medicine,0000-0003-3658-6165,author,1,0,1,4,0,0.0,,nutr-pmc13131429
 res:name:adelborg_kasper,researcher,Kasper Adelborg,nutrition-epi,Stanford University,name:adelborg_kasper,author,1,0,1,1,0,0.0,,clin-pmc11774009
+res:editor:kassandra m ori mckenney,researcher,Kassandra M Ori-McKenney,preclinical-bio,University of Massachusetts Amherst,editor:kassandra m ori mckenney,editor,1,0,1,0,0,0.0,,
 res:name:kayentao_kassoum,researcher,Kassoum Kayentao,clinical-trials,"Malaria Infection Biology and Immunity Section, Laboratory of Immunogenetics, Division of Intramural Research",name:kayentao_kassoum,author,1,0,1,2,0,0.0,,clin-pmc13359408
 res:orcid:0000-0002-1240-6767,researcher,Kat Schmidt,clinical-trials,Madigan Army Medical Center,0000-0002-1240-6767,author,1,0,1,3,0,0.0,,clin-pmc13772808
 res:editor:kate m wassum,researcher,Kate M Wassum,psych-behavior,University of Wyoming,editor:kate m wassum,editor,1,0,1,0,0,0.0,,
@@ -9876,6 +9878,7 @@ res:orcid:0000-0003-2291-5001,researcher,Partho P Sengupta,nutrition-epi,Mayo Cl
 res:name:ralston_patricia,researcher,Patricia A. Ralston,education-policy,,name:ralston_patricia,author,1,0,1,2,0,0.0,,educ-ej1057053
 res:orcid:0009-0003-1489-0438,researcher,Patricia C. Lloyd,nutrition-epi,Center for Biologics Evaluation and Research,0009-0003-1489-0438,author,1,0,1,1,0,0.0,,appl-pmc12054878
 res:orcid:0000-0002-7455-8117,researcher,Patricia L Hibberd,clinical-trials,Thomas Jefferson University,0000-0002-7455-8117,author,1,0,1,4,0,0.0,,clin-pmc4464210
+res:orcid:0000-0003-1364-7893,researcher,Patricia Wadsworth,preclinical-bio,University of Massachusetts Amherst,0000-0003-1364-7893,author,1,0,1,0,0,0.0,,
 res:orcid:0000-0002-7525-4801,researcher,Patrick H Finan,psych-behavior,Johns Hopkins University,0000-0002-7525-4801,author,1,0,1,2,0,0.0,,clin-pmc4944243
 res:orcid:0000-0001-7798-793x,researcher,Patrick Haggard,humanities,University College London,0000-0001-7798-793x,author,1,0,1,5,0,0.0,,huma-haggard-2017-faed8b
 res:orcid:0000-0001-8375-9060,researcher,Patrick K Mitchell,nutrition-epi,Regenstrief Institute,0000-0001-8375-9060,author,1,0,1,1,0,0.0,,prec-pmc12169848
@@ -10604,7 +10607,7 @@ inst_name:university of kentucky college of pharmacy,institution,University of K
 inst_name:university of kentucky healthcare,institution,University of Kentucky HealthCare,nutrition-epi,,university of kentucky healthcare,institution,1,0,1,3,0,0.0,,clin-pmc13191286
 inst_name:university of la verne,institution,University of La Verne,nutrition-epi,,university of la verne,institution,1,0,1,1,0,0.0,,nutr-pmc11132295
 inst_name:university of maryland center to advance chronic pain research,institution,University of Maryland Center to Advance Chronic Pain Research,psych-behavior,,university of maryland center to advance chronic pain research,institution,1,0,1,0,0,0.0,,
-inst_name:university of massachusetts,institution,University of Massachusetts,clinical-trials,,university of massachusetts,institution,1,0,1,35,0,0.0,,prec-pmc5894116
+inst_name:university of massachusetts,institution,University of Massachusetts,clinical-trials,,university of massachusetts,institution,1,0,1,34,0,0.0,,prec-pmc5894116
 inst_name:university of massachusetts lowell,institution,University of Massachusetts Lowell,applied-econ,,university of massachusetts lowell,institution,1,0,1,22,0,0.0,,appl-pmc5535294
 inst_name:university of michigan college of pharmacy,institution,University of Michigan College of Pharmacy,psych-behavior,,university of michigan college of pharmacy,institution,1,0,1,6,0,0.0,,nutr-pmc12281549
 inst_name:university of michigan rogel cancer center,institution,University of Michigan Rogel Cancer Center,psych-behavior,,university of michigan rogel cancer center,institution,1,0,1,8,0,0.0,,prec-pmc6533917
@@ -10672,6 +10675,7 @@ res:orcid:0000-0002-8428-8528,researcher,Victor J Navarro,clinical-trials,Washin
 res:orcid:0000-0001-7199-299x,researcher,Victor Nauffal,applied-econ,Harvard School of Public Health,0000-0001-7199-299x,author,1,0,1,1,0,0.0,,nutr-pmc9440134
 res:orcid:0000-0002-1216-2133,researcher,Victoria Dillard,psych-behavior,University of South Carolina School of Medicine Greenville,0000-0002-1216-2133,author,1,0,1,0,0,0.0,,
 res:orcid:0000-0003-1863-6739,researcher,Viet-Thi Tran,psych-behavior,Columbia University Mailman School of Public Health,0000-0003-1863-6739,author,1,0,1,3,0,0.0,,psyc-pmc8135558
+res:orcid:0000-0003-2371-4164,researcher,Vikash Verma,preclinical-bio,University of Massachusetts Amherst,0000-0003-2371-4164,author,1,0,1,0,0,0.0,,
 res:orcid:0000-0002-9945-3602,researcher,Vilca-Pareja V,education-policy,"Escuela de Posgrado, Estudios Generales, Universidad Católica de Santa María, Arequipa, Peru.",0000-0002-9945-3602,author,1,0,1,4,0,0.0,,educ-pmc12183271
 res:editor:vincent h tam,researcher,Vincent H. Tam,clinical-trials,Case Western Reserve University,editor:vincent h tam,editor,1,0,1,0,0,0.0,,
 res:name:raghu_vineet,researcher,Vineet K Raghu,applied-econ,University of Pittsburgh,name:raghu_vineet,author,1,0,1,1,0,0.0,,clin-pmc11499122

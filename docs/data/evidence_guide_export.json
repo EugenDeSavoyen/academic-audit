@@ -2,8 +2,8 @@
   "schema_version": "academic-audit-evidence-guide-export/1",
   "target_exchange_schema": "0.3-draft",
   "license": "https://creativecommons.org/publicdomain/zero/1.0/",
-  "generated_at_utc": "2026-12-27T00:29:39Z",
-  "record_count": 3056,
+  "generated_at_utc": "2026-12-27T00:49:43Z",
+  "record_count": 3057,
   "entries": [
     {
       "idempotency_key": "academic-audit-alzh-pmc10258627-1a99fea8067ed4a9",
@@ -221845,6 +221845,87 @@
               "role": "method_output",
               "uri": "https://academicaudit.site/audits/prec-pmc12779542/",
               "text": "Completed deterministic verification checks within stated scope (Examined: JATS full-text XML, published statistics and tables. Not in scope: registry comparison, preprint-to-journal version alignment, citation and reference integrity, funding and competing-interest disclosures, textual overlap and paraphrasing.)."
+            }
+          ]
+        },
+        "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    },
+    {
+      "idempotency_key": "academic-audit-prec-pmc13016606-14f15a0c9797fc06",
+      "work_id": "prec-pmc13016606",
+      "report_url": "https://academicaudit.site/audits/prec-pmc13016606/",
+      "record": {
+        "publication_status": "",
+        "is_retracted": false,
+        "check_ids": [
+          "chk_01_reexecution_motility",
+          "chk_02_spreadsheet_fig1",
+          "chk_03_spreadsheet_fig2",
+          "chk_04_spreadsheet_fig3",
+          "chk_05_spreadsheet_fig3s2",
+          "chk_06_funding_coi",
+          "chk_07_llm_prompt_residue"
+        ],
+        "schema_version": "0.3-draft",
+        "source_record_id": "academic-audit:prec-pmc13016606",
+        "targets": [
+          {
+            "id": "paper",
+            "kind": "work",
+            "doi": "10.7554/eLife.94963",
+            "pmid": "41879034",
+            "pmcid": "PMC13016606"
+          }
+        ],
+        "check": {
+          "family": "computational_reproducibility",
+          "method": {
+            "name": "Academic Audit Deterministic Forensic Kernel",
+            "uri": "https://academicaudit.site/methods/"
+          },
+          "target_refs": [
+            "paper"
+          ],
+          "coverage": "Examined: JATS full-text XML, citation and reference integrity, funding and competing-interest disclosures, supplementary spreadsheets and files, rerun with supplied data files. Not in scope: published statistics and tables, registry comparison, preprint-to-journal version alignment, textual overlap and paraphrasing, figure panels and plot geometry."
+        },
+        "provenance": {
+          "mode": "automated",
+          "producer": {
+            "name": "Academic Audit",
+            "url": "https://academicaudit.site/"
+          },
+          "performed_at": "2026-12-27",
+          "components": [
+            {
+              "kind": "tool",
+              "name": "academic-audit-verifier",
+              "version": "1.0.0",
+              "version_status": "reported",
+              "commit": "3b0ffb3fe9f264e70e7dd31aa87702fb75760a90",
+              "commit_url": "https://github.com/ambientchiefbridge-cmd/academic-audit/commit/3b0ffb3fe9f264e70e7dd31aa87702fb75760a90"
+            },
+            {
+              "kind": "model",
+              "name": "antigravity-hourly",
+              "version": null,
+              "version_status": "reported"
+            }
+          ]
+        },
+        "execution": {
+          "status": "completed"
+        },
+        "result": {
+          "outcome": "no_flags_reported",
+          "summary": "We re-executed all four primary eLife Excel source-data workbooks for this HeLa dynein-dynactin live-cell microscopy study (DOI 10.7554/eLife.94963). Every published motility mean, SEM, sample size, directional switching rate (~3%, 1 of 30 runs), and non-significant comparison reproduces within rounding. Spreadsheet forensics, public funding/COI verification, and LLM prompt-residue screening returned zero confirmed defects. Sensitivity checks document minor clerical ROI duplicates and an omitted Day 1 imaging session with three-fold mismatched K560 background fluorescence; none alter any publi",
+          "findings": [],
+          "evidence": [
+            {
+              "status": "available",
+              "role": "method_output",
+              "uri": "https://academicaudit.site/audits/prec-pmc13016606/",
+              "text": "Completed deterministic verification checks within stated scope (Examined: JATS full-text XML, citation and reference integrity, funding and competing-interest disclosures, supplementary spreadsheets and files, rerun with supplied data files. Not in scope: published statistics and tables, registry comparison, preprint-to-journal version alignment, textual overlap and paraphrasing, figure panels and plot geometry.)."
             }
           ]
         },
