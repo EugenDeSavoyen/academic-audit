@@ -1,14 +1,14 @@
 key,label,audited_papers,confirmed_finding_papers,clean_reproduced_papers,retracted_papers,prior_scrutiny_papers,finding_rate,wilson_ci95_low,wilson_ci95_high,median_turnaround_days,tier1_findings,tier2_findings,tier3_findings,affects_headline_papers,dominant_model,dominant_model_share,dominant_stratum,dominant_stratum_share
-03vek6s52,Harvard University,144,43,100,1,22,0.2986,0.2299,0.3778,209.0,4,34,5,2,claude-haiku-5-5,0.333,stratified_random,0.771
-university of california,University of California,117,34,83,0,2,0.2906,0.216,0.3785,,4,28,2,0,claude-haiku-5-5,0.547,stratified_random,1.0
+03vek6s52,Harvard University,145,43,101,1,22,0.2966,0.2282,0.3754,209.0,4,34,5,2,claude-haiku-5-5,0.331,stratified_random,0.772
+university of california,University of California,118,35,83,0,2,0.2966,0.2217,0.3844,,4,29,2,0,claude-haiku-5-5,0.542,stratified_random,1.0
 00cvxb145,University of Washington,100,16,84,0,19,0.16,0.101,0.2442,228.5,3,13,0,1,gemini-3-pro,0.53,community_added,0.53
 00za53h95,Johns Hopkins University,90,30,60,0,12,0.3333,0.2445,0.4358,176.0,2,24,4,0,claude-haiku-5-5,0.311,stratified_random,0.844
 052gg0110,University of Oxford,89,29,60,0,27,0.3258,0.2374,0.4287,154.0,1,19,9,0,gemini-3-pro,0.708,community_added,0.719
 002pd6e78,Massachusetts General Hospital,84,27,57,0,12,0.3214,0.2313,0.4272,196.0,4,19,4,3,claude-haiku-5-5,0.357,stratified_random,0.774
 school of public health,School of Public Health,79,28,50,0,3,0.3544,0.258,0.4644,122.0,3,23,2,0,claude-haiku-5-5,0.532,stratified_random,1.0
+harvard th chan school of public health,Harvard T.H. Chan School of Public Health,78,21,56,0,6,0.2692,0.1834,0.3768,241.0,1,18,2,0,claude-haiku-5-5,0.615,stratified_random,1.0
 00f54p054,Stanford University,77,23,53,0,12,0.2987,0.208,0.4085,107.0,5,17,1,1,claude-haiku-5-5,0.403,stratified_random,0.935
-harvard th chan school of public health,Harvard T.H. Chan School of Public Health,77,21,55,0,6,0.2727,0.1858,0.3812,241.0,1,18,2,0,claude-haiku-5-5,0.61,stratified_random,1.0
-04b6nzv94,Brigham and Women's Hospital,74,15,58,1,7,0.2027,0.1269,0.3079,166.0,2,10,3,0,claude-haiku-5-5,0.541,stratified_random,0.919
+04b6nzv94,Brigham and Women's Hospital,75,15,59,1,7,0.2,0.1251,0.3041,166.0,2,10,3,0,claude-haiku-5-5,0.533,stratified_random,0.92
 school of medicine,School of Medicine,59,19,40,0,2,0.322,0.2169,0.4489,116.0,3,13,3,1,claude-haiku-5-5,0.458,stratified_random,1.0
 043mz5j54,"University of California, San Francisco",59,19,40,0,8,0.322,0.2169,0.4489,212.5,3,11,5,0,claude-haiku-5-5,0.305,stratified_random,0.797
 02684h094,Institute for Health Metrics and Evaluation,56,6,50,0,17,0.1071,0.05,0.2147,,0,5,1,0,gemini-3-pro,0.929,community_added,0.804
@@ -16,8 +16,8 @@ school of medicine,School of Medicine,59,19,40,0,2,0.322,0.2169,0.4489,116.0,3,1
 0130frc33,University of North Carolina at Chapel Hill,52,15,37,0,6,0.2885,0.1833,0.4227,51.0,2,12,1,0,claude-haiku-5-5,0.365,stratified_random,0.904
 05a0ya142,Broad Institute,50,17,33,0,12,0.34,0.2244,0.4785,397.0,4,13,0,2,claude-haiku-5-5,0.4,stratified_random,0.8
 00a0jsq62,London School of Hygiene & Tropical Medicine,48,14,34,0,15,0.2917,0.1824,0.4318,176.5,0,9,5,0,gemini-3-pro,0.833,community_added,0.854
+04twxam07,The University of Texas MD Anderson Cancer Center,46,19,27,0,5,0.413,0.2829,0.5566,217.0,4,12,3,1,claude-haiku-5-5,0.391,stratified_random,0.957
 00jmfr291,University of Michigan,46,15,31,0,6,0.3261,0.2087,0.4703,133.5,3,12,0,2,claude-haiku-5-5,0.457,stratified_random,0.978
-04twxam07,The University of Texas MD Anderson Cancer Center,44,17,27,0,5,0.3864,0.2572,0.5338,217.0,4,11,2,1,claude-haiku-5-5,0.409,stratified_random,0.955
 0524sp257,University of Bristol,44,10,34,0,4,0.2273,0.1284,0.3699,150.0,0,7,3,0,gemini-3-pro,0.364,stratified_random,0.614
 00b30xv10,University of Pennsylvania,41,15,26,0,5,0.3659,0.2359,0.5188,143.0,1,12,2,0,claude-haiku-5-5,0.366,stratified_random,0.902
 02qp3tb03,Mayo Clinic,40,10,30,0,1,0.25,0.1419,0.4019,286.0,2,7,1,0,claude-haiku-5-5,0.55,stratified_random,0.95
@@ -25,12 +25,12 @@ school of medicine,School of Medicine,59,19,40,0,2,0.322,0.2169,0.4489,116.0,3,1
 stanford university school of medicine,Stanford University School of Medicine,33,8,25,0,3,0.2424,0.1283,0.4102,226.0,2,6,0,0,claude-haiku-5-5,0.606,stratified_random,1.0
 02jzgtq86,Dana-Farber Cancer Institute,32,7,25,0,5,0.2188,0.1102,0.3875,217.0,2,5,0,1,claude-haiku-5-5,0.5,stratified_random,0.906
 041kmwe10,Imperial College London,32,6,26,0,11,0.1875,0.0889,0.3531,152.0,0,5,1,0,gemini-3-pro,0.75,community_added,0.844
+02yrq0923,Memorial Sloan Kettering Cancer Center,31,10,21,0,4,0.3226,0.1857,0.4986,251.0,1,8,1,0,claude-haiku-5-5,0.419,stratified_random,0.935
 0168r3w48,University of California San Diego,31,10,21,0,2,0.3226,0.1857,0.4986,183.0,3,5,2,0,claude-haiku-5-5,0.484,stratified_random,0.935
 03taz7m60,University of Southern California,31,10,21,0,5,0.3226,0.1857,0.4986,151.0,2,7,1,0,claude-haiku-5-5,0.387,stratified_random,0.871
 03czfpz43,Emory University,31,9,22,0,6,0.2903,0.161,0.4659,133.0,1,6,2,0,claude-haiku-5-5,0.387,stratified_random,0.774
-02yrq0923,Memorial Sloan Kettering Cancer Center,30,9,21,0,4,0.3,0.1666,0.4788,251.0,1,8,0,0,claude-haiku-5-5,0.433,stratified_random,0.933
 013meh722,University of Cambridge,29,11,18,0,6,0.3793,0.2269,0.56,157.0,0,8,3,0,gemini-3-pro,0.517,stratified_random,0.483
-college of medicine,College of Medicine,28,9,19,0,1,0.3214,0.1793,0.5066,57.0,2,5,2,0,claude-haiku-5-5,0.5,stratified_random,1.0
+college of medicine,College of Medicine,29,10,19,0,1,0.3448,0.1994,0.5265,57.0,2,6,2,0,claude-haiku-5-5,0.483,stratified_random,1.0
 04a9tmd77,Icahn School of Medicine at Mount Sinai,28,7,21,0,3,0.25,0.1268,0.4336,139.0,0,6,1,0,claude-haiku-5-5,0.429,stratified_random,0.964
 02pttbw34,Baylor College of Medicine,28,6,21,0,3,0.2143,0.1021,0.3954,28.0,1,5,0,0,claude-haiku-5-5,0.429,stratified_random,0.893
 00dvg7y05,Boston Children's Hospital,28,3,24,0,4,0.1071,0.0371,0.272,206.0,0,3,0,0,claude-haiku-5-5,0.393,stratified_random,0.857
@@ -53,13 +53,13 @@ yale university school of medicine,Yale University School of Medicine,22,6,16,0,
 03angcq70,University of Birmingham,21,11,10,0,8,0.5238,0.3237,0.7166,130.5,1,7,3,0,gemini-3-pro,0.762,community_added,0.762
 009avj582,Oregon Health & Science University,21,6,15,0,2,0.2857,0.1381,0.4996,124.5,1,4,1,0,claude-haiku-5-5,0.429,stratified_random,0.952
 01yc7t268,Washington University in St. Louis,21,5,16,0,5,0.2381,0.1063,0.4509,126.5,1,4,0,0,claude-haiku-5-5,0.333,stratified_random,0.714
+04p491231,Pennsylvania State University,20,12,8,0,3,0.6,0.3866,0.7812,190.5,2,5,5,0,claude-opus-5-6,0.3,stratified_random,0.85
 027m9bs27,University of Manchester,20,9,11,0,9,0.45,0.2582,0.6579,134.5,0,7,2,0,gemini-3-pro,0.8,community_added,0.7
 northwestern university feinberg school of medicine,Northwestern University Feinberg School of Medicine,20,8,12,0,2,0.4,0.2188,0.6134,139.0,1,6,1,0,claude-haiku-5-5,0.45,stratified_random,1.0
 017zqws13,University of Minnesota,20,8,12,0,2,0.4,0.2188,0.6134,126.0,1,7,0,0,claude-haiku-5-5,0.45,stratified_random,1.0
 006w34k90,Howard Hughes Medical Institute,20,7,13,0,7,0.35,0.1812,0.5671,294.0,4,3,0,2,antigravity-hourly,0.4,stratified_random,0.7
 02ttsq026,University of Colorado Boulder,20,6,14,0,3,0.3,0.1455,0.519,78.5,2,4,0,2,claude-haiku-5-5,0.35,stratified_random,0.95
 00aps1a34,NIHR Oxford Biomedical Research Centre,20,5,15,0,6,0.25,0.1119,0.4687,153.0,0,3,2,0,gemini-3-pro,0.75,community_added,0.8
-04p491231,Pennsylvania State University,19,11,8,0,3,0.5789,0.3628,0.7686,190.5,2,5,4,0,claude-opus-5-6,0.263,stratified_random,0.842
 01an7q238,"University of California, Berkeley",19,5,14,0,6,0.2632,0.1181,0.4879,373.0,1,4,0,0,gemini-3-pro,0.316,stratified_random,0.684
 030qtrs05,MRC Integrative Epidemiology Unit,19,4,15,0,0,0.2105,0.0851,0.4333,151.5,0,3,1,0,antigravity-batch50,0.632,stratified_random,0.947
 04drvxt59,Beth Israel Deaconess Medical Center,19,2,17,0,7,0.1053,0.0294,0.3139,23.0,0,2,0,0,claude-haiku-5-5,0.474,stratified_random,1.0
@@ -67,25 +67,26 @@ northwestern university feinberg school of medicine,Northwestern University Fein
 university of north carolina,University of North Carolina,18,8,10,0,2,0.4444,0.2456,0.6628,155.0,2,4,2,0,claude-haiku-5-5,0.278,stratified_random,1.0
 02r109517,Weill Cornell Medicine,18,6,12,0,3,0.3333,0.1628,0.5625,134.0,2,3,1,0,claude-haiku-5-5,0.444,stratified_random,0.833
 008s83205,University of Alabama at Birmingham,18,5,13,0,0,0.2778,0.125,0.5087,147.0,0,5,0,0,claude-haiku-5-5,0.667,stratified_random,0.944
+boston university school of public health,Boston University School of Public Health,18,4,14,0,1,0.2222,0.09,0.4521,,0,4,0,0,claude-haiku-5-5,0.667,stratified_random,1.0
 00vtgdb53,University of Glasgow,17,11,6,0,5,0.6471,0.413,0.8269,71.0,1,7,3,0,gemini-3-pro,0.824,community_added,0.882
 0220mzb33,King's College London,17,6,11,0,5,0.3529,0.1731,0.587,,0,4,2,0,gemini-3-pro,0.706,community_added,0.765
 042twtr12,Centers for Disease Control and Prevention,17,5,12,0,0,0.2941,0.1328,0.5313,245.5,0,4,1,0,gemini-3-pro,0.824,community_added,0.882
-boston university school of public health,Boston University School of Public Health,17,3,14,0,1,0.1765,0.0619,0.4103,,0,3,0,0,claude-haiku-5-5,0.647,stratified_random,1.0
 washington university school of medicine,Washington University School of Medicine,17,3,14,0,3,0.1765,0.0619,0.4103,,0,3,0,0,claude-haiku-5-5,0.529,stratified_random,1.0
 03efmqc40,Arizona State University,16,10,6,0,3,0.625,0.3864,0.8152,183.0,2,7,1,0,OpenAI Codex GPT-6,0.25,stratified_random,0.688
 01nrxwf90,University of Edinburgh,16,8,8,0,6,0.5,0.28,0.72,,1,4,3,0,gemini-3-pro,0.75,community_added,0.75
 02dgjyy92,University of Miami,16,7,9,0,2,0.4375,0.231,0.6682,139.0,2,4,1,0,gemini-3-pro,0.312,stratified_random,0.75
 05gq02987,Brown University,15,9,6,0,2,0.6,0.3575,0.8018,139.0,2,6,1,0,claude-opus-5-6,0.467,stratified_random,0.933
+02y3ad647,University of Florida,15,8,7,0,1,0.5333,0.3012,0.7519,38.0,1,7,0,1,claude-haiku-5-5,0.333,stratified_random,0.8
 03rp50x72,University of the Witwatersrand,15,7,8,0,6,0.4667,0.2481,0.6988,201.0,0,6,1,0,gemini-3-pro,0.867,community_added,0.933
 05cf8a891,Albert Einstein College of Medicine,15,5,10,0,2,0.3333,0.1518,0.5829,280.0,2,3,0,0,claude-haiku-5-5,0.333,stratified_random,1.0
 0190ak572,New York University,15,5,10,0,2,0.3333,0.1518,0.5829,177.0,1,4,0,0,claude-haiku-5-5,0.467,stratified_random,0.8
 01ryk1543,University of Southampton,15,3,12,0,8,0.2,0.0705,0.4519,92.0,0,2,1,0,gemini-3-pro,0.533,community_added,0.6
 03dbr7087,University of Toronto,15,3,12,0,4,0.2,0.0705,0.4519,210.0,0,3,0,0,gemini-3-pro,0.267,stratified_random,0.733
 yale school of public health,Yale School of Public Health,14,8,6,0,1,0.5714,0.3259,0.7862,280.0,0,7,1,0,claude-opus-5-6,0.357,stratified_random,1.0
-02y3ad647,University of Florida,14,7,7,0,1,0.5,0.268,0.732,38.0,1,6,0,1,claude-haiku-5-5,0.357,stratified_random,0.786
 perelman school of medicine,Perelman School of Medicine,14,6,8,0,1,0.4286,0.2138,0.6741,,0,5,1,0,claude-haiku-5-5,0.571,stratified_random,1.0
 03p74gp79,University of Cape Town,14,6,8,0,5,0.4286,0.2138,0.6741,41.0,0,6,0,0,gemini-3-pro,0.714,community_added,0.857
 01esghr10,Columbia University Irving Medical Center,14,5,9,0,2,0.3571,0.1634,0.6124,134.0,0,3,2,0,claude-haiku-5-5,0.429,stratified_random,0.929
+university of maryland,University of Maryland,14,5,9,0,0,0.3571,0.1634,0.6124,,1,3,1,1,claude-opus-5-5,0.357,stratified_random,1.0
 02fa3aq29,McMaster University,14,4,10,0,2,0.2857,0.1172,0.5465,142.0,0,2,2,0,gemini-3-pro,0.357,stratified_random,0.643
 03r0ha626,University of Utah,14,4,9,1,3,0.2857,0.1172,0.5465,136.0,2,2,0,0,claude-haiku-5-5,0.214,stratified_random,0.929
 00vbvha87,Public Health England,14,2,12,0,5,0.1429,0.0401,0.3994,,0,1,1,0,gemini-3-pro,1.0,community_added,1.0
@@ -93,12 +94,12 @@ perelman school of medicine,Perelman School of Medicine,14,6,8,0,1,0.4286,0.2138
 university of colorado anschutz medical campus,University of Colorado Anschutz Medical Campus,13,6,7,0,0,0.4615,0.2321,0.7086,153.0,2,3,1,2,claude-haiku-5-5,0.308,stratified_random,1.0
 fred hutchinson cancer research center,Fred Hutchinson Cancer Research Center,13,5,8,0,1,0.3846,0.1771,0.6448,285.0,0,5,0,0,claude-haiku-5-5,0.462,stratified_random,1.0
 rollins school of public health,Rollins School of Public Health,13,5,8,0,0,0.3846,0.1771,0.6448,,2,3,0,0,claude-haiku-5-5,0.615,stratified_random,1.0
-university of maryland,University of Maryland,13,5,8,0,0,0.3846,0.1771,0.6448,,1,3,1,1,claude-opus-5-5,0.385,stratified_random,1.0
 024mrxd33,University of Leeds,13,4,9,0,4,0.3077,0.1268,0.5763,,0,4,0,0,gemini-3-pro,0.846,community_added,0.846
 03gds6c39,The University of Texas Health Science Center at Houston,13,3,10,0,0,0.2308,0.0818,0.5026,122.0,1,1,1,0,claude-haiku-5-5,0.385,stratified_random,0.769
 02nkdxk79,Virginia Commonwealth University,13,3,10,0,3,0.2308,0.0818,0.5026,12.0,0,3,0,0,claude-haiku-5-5,0.385,stratified_random,1.0
 03svjbs84,Liverpool School of Tropical Medicine,13,2,11,0,5,0.1538,0.0433,0.4223,109.0,0,2,0,0,gemini-3-pro,0.923,community_added,0.923
 03r8z3t63,UNSW Sydney,13,2,11,0,6,0.1538,0.0433,0.4223,81.5,1,1,0,0,gemini-3-pro,0.538,community_added,0.692
+0153tk833,University of Virginia,13,1,12,0,1,0.0769,0.0137,0.3331,209.0,1,0,0,0,claude-haiku-5-5,0.308,stratified_random,1.0
 04xs57h96,University of Liverpool,12,8,4,0,6,0.6667,0.3906,0.8619,134.0,0,7,1,0,gemini-3-pro,0.75,community_added,0.75
 03kk7td41,Cardiff University,12,6,6,0,3,0.5,0.2538,0.7462,,0,5,1,0,gemini-3-pro,0.917,community_added,0.917
 keck school of medicine,Keck School of Medicine,12,4,7,0,1,0.3333,0.1381,0.6094,114.0,0,3,1,0,claude-opus-5-6,0.417,stratified_random,1.0
@@ -111,13 +112,13 @@ duke university medical center,Duke University Medical Center,12,3,9,0,1,0.25,0.
 05qwgg493,Boston University,12,2,10,0,2,0.1667,0.047,0.448,260.5,0,2,0,0,claude-haiku-5-5,0.417,stratified_random,0.833
 emory university school of medicine,Emory University School of Medicine,12,2,10,0,1,0.1667,0.047,0.448,183.0,1,1,0,0,claude-haiku-5-5,0.583,stratified_random,1.0
 01cwqze88,National Institutes of Health,12,2,10,0,5,0.1667,0.047,0.448,101.0,0,2,0,0,Antigravity,0.333,stratified_random,0.833
-0153tk833,University of Virginia,12,1,11,0,1,0.0833,0.0149,0.3539,209.0,1,0,0,0,claude-haiku-5-5,0.333,stratified_random,1.0
 05byvp690,University of Texas Southwestern Medical Center,11,7,4,0,0,0.6364,0.3538,0.8483,260.0,2,4,1,1,claude-opus-5-6,0.273,stratified_random,1.0
 02v51f717,Peking University,11,6,5,0,3,0.5455,0.2801,0.7873,149.0,2,3,1,0,gemini-3-pro,0.455,stratified_random,0.636
 03cve4549,Tsinghua University,11,6,5,0,6,0.5455,0.2801,0.7873,1.0,2,4,0,0,gemini-3-pro,0.636,community_added,0.545
 03mtd9a03,Stanford Medicine,11,5,6,0,1,0.4545,0.2127,0.7199,98.5,2,3,0,0,antigravity-hourly,0.364,stratified_random,0.818
 04m01e293,University of York,11,5,6,0,2,0.4545,0.2127,0.7199,,0,3,2,0,gemini-3-pro,0.455,community_added,0.545
 03xjacd83,Cleveland Clinic,11,4,7,0,1,0.3636,0.1517,0.6462,389.0,0,4,0,0,claude-haiku-5-5,0.455,stratified_random,0.818
+david geffen school of medicine,David Geffen School of Medicine,11,4,7,0,0,0.3636,0.1517,0.6462,,0,3,1,0,claude-haiku-5-5,0.455,stratified_random,1.0
 012jban78,Medical University of South Carolina,11,4,7,0,0,0.3636,0.1517,0.6462,,0,4,0,0,claude-haiku-5-5,0.364,stratified_random,1.0
 01j7c0b24,Rush University Medical Center,11,4,7,0,1,0.3636,0.1517,0.6462,,1,2,1,0,claude-haiku-5-5,0.727,stratified_random,0.818
 036jqmy94,University of Iowa,11,4,7,0,2,0.3636,0.1517,0.6462,155.0,1,2,1,0,claude-haiku-5-5,0.364,stratified_random,0.818
@@ -130,9 +131,9 @@ feinberg school of medicine,Feinberg School of Medicine,11,3,8,0,0,0.2727,0.0975
 035b05819,University of Copenhagen,11,1,10,0,2,0.0909,0.0162,0.3774,,0,1,0,0,gemini-3-pro,0.727,community_added,0.636
 03m2x1q45,University of Arizona,10,6,4,0,2,0.6,0.3127,0.8318,162.0,2,3,1,0,antigravity-hourly,0.3,stratified_random,0.8
 042fqyp44,University College London Hospitals NHS Foundation Trust,10,5,5,0,1,0.5,0.2366,0.7634,,0,3,2,0,gemini-3-pro,1.0,community_added,1.0
+duke university school of medicine,Duke University School of Medicine,10,4,6,0,2,0.4,0.1682,0.6873,,1,3,0,0,claude-haiku-5-5,0.5,stratified_random,1.0
 harvard medical school and harvard pilgrim health care institute,Harvard Medical School and Harvard Pilgrim Health Care Institute,10,4,6,0,0,0.4,0.1682,0.6873,,0,4,0,0,claude-haiku-5-5,0.5,stratified_random,1.0
 05jtef216,Ottawa Hospital Research Institute,10,4,6,0,0,0.4,0.1682,0.6873,,0,2,2,0,antigravity-top10,0.6,stratified_random,0.8
-david geffen school of medicine,David Geffen School of Medicine,10,3,7,0,0,0.3,0.1078,0.6032,,0,3,0,0,claude-haiku-5-5,0.5,stratified_random,1.0
 department of biology university of washington seattle wa 98195,"Department of Biology, University of Washington, Seattle, WA 98195",10,3,7,0,1,0.3,0.1078,0.6032,170.0,1,1,1,0,Antigravity,0.7,community_added,1.0
 00hj54h04,The University of Texas at Austin,10,3,7,0,0,0.3,0.1078,0.6032,,1,2,0,1,claude-haiku-5-5,0.4,stratified_random,0.8
 03c4mmv16,University of Ottawa,10,3,7,0,0,0.3,0.1078,0.6032,211.0,0,1,2,0,antigravity-top10,0.6,stratified_random,0.8
@@ -143,10 +144,10 @@ weill cornell medical college,Weill Cornell Medical College,10,3,7,0,0,0.3,0.107
 johns hopkins school of medicine,Johns Hopkins School of Medicine,10,0,10,0,0,0.0,0.0,0.2775,,0,0,0,0,claude-haiku-5-5,0.7,stratified_random,1.0
 026zzn846,Queen Mary University of London,9,7,2,0,2,0.7778,0.4526,0.9368,32.0,0,5,2,0,gemini-3-pro,0.778,community_added,0.778
 bloomberg school of public health,Bloomberg School of Public Health,9,6,3,0,0,0.6667,0.3542,0.8794,27.0,0,5,1,0,claude-opus-5-6,0.444,stratified_random,1.0
+00ysqcn41,Thomas Jefferson University,9,5,4,0,0,0.5556,0.2667,0.8112,83.0,0,5,0,0,claude-haiku-5-5,0.444,stratified_random,1.0
 02k7v4d05,University of Bern,9,5,4,0,1,0.5556,0.2667,0.8112,63.5,1,4,0,0,gemini-3-pro,0.333,stratified_random,0.556
 02der9h97,University of Connecticut,9,5,4,0,1,0.5556,0.2667,0.8112,250.0,2,2,1,1,claude-opus-5-5,0.222,stratified_random,0.778
 03k1gpj17,Colorado State University,9,4,5,0,1,0.4444,0.1888,0.7333,79.0,0,4,0,0,gemini-3-pro,0.222,stratified_random,0.778
-duke university school of medicine,Duke University School of Medicine,9,4,5,0,1,0.4444,0.1888,0.7333,,1,3,0,0,claude-haiku-5-5,0.444,stratified_random,1.0
 04r1cxt79,Kenya Medical Research Institute,9,4,5,0,1,0.4444,0.1888,0.7333,203.5,0,4,0,0,gemini-3-pro,0.667,community_added,0.778
 04qzfn040,University of KwaZulu-Natal,9,4,5,0,2,0.4444,0.1888,0.7333,201.0,0,4,0,0,gemini-3-pro,0.667,community_added,0.778
 college of public health,College of Public Health,9,3,6,0,2,0.3333,0.1206,0.6458,71.0,0,3,0,0,claude-haiku-5-5,0.556,stratified_random,1.0
@@ -158,6 +159,7 @@ columbia university medical center,Columbia University Medical Center,9,3,6,0,0,
 00rqy9422,The University of Queensland,9,2,7,0,3,0.2222,0.0632,0.5474,84.0,1,1,0,0,gemini-3-pro,0.667,community_added,0.556
 014ja3n03,University Hospitals Birmingham NHS Foundation Trust,9,2,7,0,4,0.2222,0.0632,0.5474,,0,1,1,0,gemini-3-pro,0.667,community_added,0.778
 047426m28,University of Illinois Urbana-Champaign,9,2,7,0,0,0.2222,0.0632,0.5474,213.0,2,0,0,0,Antigravity,0.444,stratified_random,0.444
+036c9yv20,University of Kansas Medical Center,9,2,7,0,0,0.2222,0.0632,0.5474,135.0,1,1,0,0,claude-opus-5-5,0.333,stratified_random,1.0
 01ee9ar58,University of Nottingham,9,2,7,0,3,0.2222,0.0632,0.5474,12.0,0,1,1,0,gemini-3-pro,0.556,community_added,0.556
 022kthw22,University of Rochester,9,2,7,0,0,0.2222,0.0632,0.5474,239.0,0,2,0,0,claude-haiku-5-5,0.444,stratified_random,0.667
 01p4s0142,MRC Population Health Research Unit,9,1,8,0,2,0.1111,0.0199,0.435,153.0,0,0,1,0,gemini-3-pro,0.556,community_added,0.556
@@ -165,7 +167,6 @@ columbia university medical center,Columbia University Medical Center,9,3,6,0,0,
 02drdmm93,Chinese Academy of Medical Sciences & Peking Union Medical College,8,5,3,0,4,0.625,0.3057,0.8632,,1,3,1,0,gemini-3-pro,0.875,community_added,0.75
 048ztsn21,Cochrane,8,4,4,0,1,0.5,0.2152,0.7848,41.0,0,2,2,0,antigravity-top10,0.625,stratified_random,0.875
 001mm6w73,MRC Clinical Trials Unit at UCL,8,4,4,0,3,0.5,0.2152,0.7848,,0,4,0,0,gemini-3-pro,0.75,community_added,0.875
-00ysqcn41,Thomas Jefferson University,8,4,4,0,0,0.5,0.2152,0.7848,83.0,0,4,0,0,claude-haiku-5-5,0.5,stratified_random,1.0
 036nfer12,University of Central Florida,8,4,4,0,0,0.5,0.2152,0.7848,,0,4,0,0,claude-haiku-5-5,0.375,stratified_random,0.875
 03wmf1y16,University of Colorado Anschutz,8,4,4,0,0,0.5,0.2152,0.7848,139.0,0,3,1,0,antigravity-hourly,0.375,stratified_random,0.75
 04h699437,University of Leicester,8,4,4,0,2,0.5,0.2152,0.7848,202.0,0,3,1,0,gemini-3-pro,0.375,stratified_random,0.625
@@ -178,6 +179,7 @@ columbia university medical center,Columbia University Medical Center,9,3,6,0,0,
 02b6qw903,University of South Carolina,8,3,5,0,1,0.375,0.1368,0.6943,115.5,0,3,0,0,claude-haiku-5-5,0.375,stratified_random,0.625
 wake forest school of medicine,Wake Forest School of Medicine,8,3,5,0,0,0.375,0.1368,0.6943,,0,3,0,0,claude-haiku-5-5,0.5,stratified_random,1.0
 013xs5b60,Capital Medical University,8,2,6,0,4,0.25,0.0715,0.5907,127.0,1,1,0,0,gemini-3-pro,0.625,stratified_random,0.625
+05x2bcf33,Carnegie Mellon University,8,2,6,0,2,0.25,0.0715,0.5907,142.0,0,2,0,0,claude-haiku-5-5,0.5,stratified_random,0.875
 051fd9666,Case Western Reserve University,8,2,6,0,1,0.25,0.0715,0.5907,,0,1,1,0,claude-haiku-5-5,0.5,stratified_random,0.75
 05hs6h993,Michigan State University,8,2,6,0,0,0.25,0.0715,0.5907,111.0,1,1,0,1,claude-haiku-5-5,0.5,stratified_random,0.75
 049v75w11,National Institute on Aging,8,2,5,0,2,0.25,0.0715,0.5907,264.5,0,2,0,0,claude-haiku-5-5,0.375,stratified_random,1.0
@@ -193,7 +195,6 @@ wake forest school of medicine,Wake Forest School of Medicine,8,3,5,0,0,0.375,0.
 new york university grossman school of medicine,New York University Grossman School of Medicine,8,1,7,0,0,0.125,0.0224,0.4709,,0,1,0,0,claude-haiku-5-5,0.75,stratified_random,1.0
 01kj2bm70,Newcastle University,8,1,7,0,3,0.125,0.0224,0.4709,,0,1,0,0,gemini-3-pro,1.0,community_added,0.875
 012p63287,University of Groningen,8,1,7,0,5,0.125,0.0224,0.4709,71.0,0,0,1,0,gemini-3-pro,0.625,stratified_random,0.5
-036c9yv20,University of Kansas Medical Center,8,1,7,0,0,0.125,0.0224,0.4709,135.0,1,0,0,0,claude-opus-5-5,0.375,stratified_random,1.0
 034t30j35,Chinese Academy of Sciences,8,0,8,0,1,0.0,0.0,0.3244,140.0,0,0,0,0,gemini-3-pro,0.625,stratified_random,0.5
 01hcyya48,Cincinnati Children's Hospital Medical Center,8,0,8,0,0,0.0,0.0,0.3244,,0,0,0,0,claude-haiku-5-5,0.625,stratified_random,1.0
 02jbv0t02,Lawrence Berkeley National Laboratory,8,0,8,0,2,0.0,0.0,0.3244,146.0,0,0,0,0,claude-haiku-5-5,0.375,stratified_random,1.0
@@ -231,7 +232,6 @@ mailman school of public health,Mailman School of Public Health,7,2,5,0,0,0.2857
 university of colorado,University of Colorado,7,2,5,0,1,0.2857,0.0822,0.6411,,0,1,1,0,claude-haiku-5-5,0.714,stratified_random,1.0
 01swzsf04,University of Geneva,7,2,5,0,3,0.2857,0.0822,0.6411,,0,2,0,0,gemini-3-pro,0.571,community_added,0.571
 00trqv719,University of Rochester Medical Center,7,2,5,0,0,0.2857,0.0822,0.6411,239.0,0,2,0,0,claude-haiku-5-5,0.429,stratified_random,0.714
-05x2bcf33,Carnegie Mellon University,7,1,6,0,2,0.1429,0.0257,0.5131,142.0,0,1,0,0,claude-haiku-5-5,0.571,stratified_random,0.857
 0384j8v12,The University of Sydney,7,1,6,0,0,0.1429,0.0257,0.5131,30.0,0,1,0,0,claude-haiku-5-5,0.286,stratified_random,0.714
 02k3smh20,University of Kentucky,7,1,6,0,1,0.1429,0.0257,0.5131,,0,1,0,0,claude-haiku-5-5,0.571,stratified_random,1.0
 019whta54,University of Lausanne,7,1,6,0,2,0.1429,0.0257,0.5131,112.0,0,1,0,0,gemini-3-pro,0.286,stratified_random,0.714
@@ -383,6 +383,7 @@ university of washington school of medicine,University of Washington School of M
 00b31g692,Barts Health NHS Trust,4,3,1,0,0,0.75,0.3006,0.9544,,0,2,1,0,gemini-3-pro,1.0,community_added,1.0
 037s24f05,Clemson University,4,3,1,0,1,0.75,0.3006,0.9544,178.5,1,2,0,0,claude-opus-5-6,0.25,stratified_random,0.75
 department of biological sciences auburn university auburn al 36849,"Department of Biological Sciences, Auburn University, Auburn, AL 36849",4,3,1,0,0,0.75,0.3006,0.9544,,1,1,1,0,OpenAI Codex GPT-6,0.5,community_added,1.0
+058pagg05,Global Brain Health Institute,4,3,1,0,0,0.75,0.3006,0.9544,,0,3,0,0,claude-opus-5-6,0.5,stratified_random,0.75
 0359ts011,Ottawa Methods Centre,4,3,1,0,0,0.75,0.3006,0.9544,,0,1,2,0,antigravity-top10,0.75,stratified_random,1.0
 03bw34a45,UPMC Hillman Cancer Center,4,3,1,0,0,0.75,0.3006,0.9544,134.0,1,2,0,0,antigravity-hourly,0.75,stratified_random,1.0
 00g0p6g84,University of Pretoria,4,3,1,0,0,0.75,0.3006,0.9544,201.0,0,3,0,0,gemini-3-pro,0.75,community_added,0.75
@@ -416,6 +417,7 @@ school of life sciences arizona state university tempe az 85287,"School of Life 
 043pwc612,Universidade do Porto,4,2,2,0,2,0.5,0.15,0.85,366.0,0,2,0,0,Antigravity,0.5,stratified_random,1.0
 01y64my43,"University at Buffalo, State University of New York",4,2,2,0,0,0.5,0.15,0.85,173.0,1,1,0,0,Antigravity,0.5,stratified_random,1.0
 university of alabama,University of Alabama,4,2,2,0,0,0.5,0.15,0.85,,1,1,0,0,claude-haiku-5-5,0.75,stratified_random,1.0
+01ckdn478,University of Louisville,4,2,2,0,0,0.5,0.15,0.85,,0,2,0,0,claude-opus-5-6,0.5,stratified_random,1.0
 university of pennsylvania perelman school of medicine,University of Pennsylvania Perelman School of Medicine,4,2,2,0,0,0.5,0.15,0.85,,0,2,0,0,claude-opus-5-6,0.5,stratified_random,1.0
 05v62cm79,University of Reading,4,2,2,0,3,0.5,0.15,0.85,,0,2,0,0,gemini-3-pro,1.0,community_added,1.0
 03gd0dm95,Aga Khan University,4,1,3,0,3,0.25,0.0456,0.6994,,0,1,0,0,gemini-3-pro,1.0,community_added,0.75
@@ -530,7 +532,6 @@ department of biology university of central florida orlando fl 32816,"Department
 department of ecology and evolutionary biology cornell university ithaca ny 14853,"Department of Ecology and Evolutionary Biology, Cornell University, Ithaca, NY 14853",3,2,1,0,0,0.6667,0.2077,0.9385,,1,1,0,0,Antigravity,0.667,community_added,1.0
 03sbpja79,Department of Health and Social Care,3,2,1,0,1,0.6667,0.2077,0.9385,,0,1,1,0,gemini-3-pro,1.0,community_added,1.0
 fay w boozman college of public health,Fay W. Boozman College of Public Health,3,2,1,0,1,0.6667,0.2077,0.9385,,0,1,1,0,claude-opus-5-6,0.667,stratified_random,1.0
-058pagg05,Global Brain Health Institute,3,2,1,0,0,0.6667,0.2077,0.9385,,0,2,0,0,claude-opus-5-6,0.333,stratified_random,0.667
 heart and vascular institute,Heart and Vascular Institute,3,2,1,0,0,0.6667,0.2077,0.9385,,0,2,0,0,claude-haiku-5-5,0.667,stratified_random,1.0
 henry ford hospital,Henry Ford Hospital,3,2,1,0,1,0.6667,0.2077,0.9385,,0,1,1,0,claude-opus-5-6,0.667,stratified_random,1.0
 01s1q0w69,Hospital Universitario La Paz,3,2,1,0,2,0.6667,0.2077,0.9385,134.0,0,1,1,0,gemini-3-pro,0.667,community_added,0.667
@@ -665,9 +666,9 @@ university of chicago medicine,University of Chicago Medicine,3,1,2,0,1,0.3333,0
 university of hawaii cancer center,University of Hawaii Cancer Center,3,1,2,0,0,0.3333,0.0615,0.7923,,0,1,0,0,claude-haiku-5-5,0.667,stratified_random,1.0
 00b1c9541,University of Hohenheim,3,1,2,0,2,0.3333,0.0615,0.7923,,0,1,0,0,Antigravity,0.667,stratified_random,1.0
 05rrz2q74,University of Kinshasa,3,1,2,0,1,0.3333,0.0615,0.7923,,1,0,0,0,gemini-3-pro,0.667,stratified_random,0.667
-01ckdn478,University of Louisville,3,1,2,0,0,0.3333,0.0615,0.7923,,0,1,0,0,claude-opus-5-6,0.333,stratified_random,1.0
 university of oregon,University of Oregon,3,1,2,0,0,0.3333,0.0615,0.7923,,0,1,0,0,claude-opus-5-6,0.667,stratified_random,1.0
 university of texas health science center san antonio,University of Texas Health Science Center San Antonio,3,1,2,0,0,0.3333,0.0615,0.7923,,0,1,0,0,claude-opus-5-6,0.333,stratified_random,1.0
+university of texas school of public health,University of Texas School of Public Health,3,1,2,0,0,0.3333,0.0615,0.7923,,0,1,0,0,claude-opus-5-6,0.333,stratified_random,1.0
 049emcs32,University of Texas at Dallas,3,1,2,0,1,0.3333,0.0615,0.7923,,0,1,0,0,claude-opus-5-5,0.333,stratified_random,1.0
 048tbm396,University of Turin,3,1,2,0,2,0.3333,0.0615,0.7923,,1,0,0,0,gemini-3-pro,0.667,stratified_random,0.667
 03a1kwz48,University of Tübingen,3,1,2,0,1,0.3333,0.0615,0.7923,319.0,1,0,0,0,antigravity-hourly,0.667,stratified_random,0.667
@@ -747,6 +748,7 @@ university at buffalo,University at Buffalo,3,0,3,0,1,0.0,0.0,0.5615,,0,0,0,0,cl
 university of houston,University of Houston,3,0,3,0,0,0.0,0.0,0.5615,,0,0,0,0,claude-opus-5-5,0.667,stratified_random,1.0
 04cw6st05,University of London,3,0,3,0,1,0.0,0.0,0.5615,,0,0,0,0,claude-opus-5-5,0.333,humanities_influential_2000_2022,0.333
 01ynf4891,University of Milano-Bicocca,3,0,3,0,0,0.0,0.0,0.5615,,0,0,0,0,gemini-3-pro,0.333,stratified_random,0.667
+043mer456,University of Nebraska-Lincoln,3,0,3,0,1,0.0,0.0,0.5615,,0,0,0,0,claude-opus-5-6,0.333,stratified_random,1.0
 00eae9z71,University of Newcastle Australia,3,0,3,0,3,0.0,0.0,0.5615,,0,0,0,0,gemini-3-pro,0.667,stratified_random,0.667
 01sn1yx84,University of Nigeria,3,0,3,0,0,0.0,0.0,0.5615,,0,0,0,0,gemini-3-pro,1.0,community_added,1.0
 01xtthb56,University of Oslo,3,0,3,0,2,0.0,0.0,0.5615,,0,0,0,0,gemini-3-pro,0.333,stratified_random,1.0
@@ -790,6 +792,7 @@ key laboratory of epidemiology of major diseases peking university,Key Laborator
 004g82f36,Kleijnen Systematic Reviews (United Kingdom),2,2,0,0,0,1.0,0.3424,1.0,,0,0,2,0,antigravity-top10,1.0,stratified_random,1.0
 leonard davis institute of health economics,Leonard Davis Institute of Health Economics,2,2,0,0,0,1.0,0.3424,1.0,,0,2,0,0,claude-opus-5-6,0.5,stratified_random,1.0
 liberal studies faculty of arts and sciences new york university new york ny 10003,"Liberal Studies, Faculty of Arts and Sciences, New York University, New York, NY 10003",2,2,0,0,0,1.0,0.3424,1.0,,0,2,0,0,Antigravity,1.0,community_added,1.0
+mayo clinic cancer center,Mayo Clinic Cancer Center,2,2,0,0,0,1.0,0.3424,1.0,,0,2,0,0,claude-opus-5-6,1.0,stratified_random,1.0
 national institute of nursing research,National Institute of Nursing Research,2,2,0,0,0,1.0,0.3424,1.0,,0,2,0,0,claude-opus-5-6,0.5,stratified_random,1.0
 nguyen tat thanh university,Nguyen Tat Thanh University,2,2,0,0,0,1.0,0.3424,1.0,27.0,0,2,0,0,claude-opus-5-6,0.5,stratified_random,1.0
 05wg1m734,Radboud University Medical Center,2,2,0,0,1,1.0,0.3424,1.0,,0,1,1,0,gemini-3-pro,0.5,community_added,1.0
@@ -809,6 +812,7 @@ sidney kimmel comprehensive cancer center at johns hopkins,Sidney Kimmel Compreh
 05fa42p74,Southend University Hospital NHS Foundation Trust,2,2,0,0,0,1.0,0.3424,1.0,,0,0,2,0,gemini-3-pro,1.0,community_added,1.0
 04q78tk20,Sungkyunkwan University,2,2,0,0,0,1.0,0.3424,1.0,,0,2,0,0,claude-opus-5-6,0.5,stratified_random,0.5
 04mhzgx49,Tel Aviv University,2,2,0,0,2,1.0,0.3424,1.0,,0,1,1,0,gemini-3-pro,1.0,community_added,0.5
+01ct2ab72,The Angeles Clinic and Research Institute,2,2,0,0,0,1.0,0.3424,1.0,134.0,0,1,1,0,claude-opus-5-6,0.5,stratified_random,1.0
 059zxg644,The Queen's Medical Research Institute,2,2,0,0,2,1.0,0.3424,1.0,,0,2,0,0,gemini-3-pro,1.0,community_added,1.0
 state university of new york at buffalo,The State University of New York at Buffalo,2,2,0,0,0,1.0,0.3424,1.0,,0,2,0,0,claude-opus-5-6,1.0,stratified_random,1.0
 040aqvh16,United Nations University,2,2,0,0,2,1.0,0.3424,1.0,,0,2,0,0,gemini-3-pro,1.0,community_added,1.0
@@ -819,6 +823,7 @@ university of missouri kansas city,University of Missouri-Kansas City,2,2,0,0,0,
 02nys7898,Western Cape Department of Health,2,2,0,0,0,1.0,0.3424,1.0,,0,2,0,0,gemini-3-pro,1.0,community_added,1.0
 0574dzy90,William Harvey Research Institute,2,2,0,0,0,1.0,0.3424,1.0,32.0,0,1,1,0,antigravity-hourly,0.5,stratified_random,0.5
 and blood institute,and Blood Institute,2,2,0,0,0,1.0,0.3424,1.0,371.0,0,1,1,0,Antigravity,0.5,stratified_random,1.0
+and blood institute s and boston university s framingham heart study,and Blood Institute's and Boston University's Framingham Heart Study,2,2,0,0,0,1.0,0.3424,1.0,,0,2,0,0,claude-haiku-5-5,0.5,stratified_random,1.0
 department of genetics university of georgia athens ga 30602,"*Department of Genetics, University of Georgia, Athens, GA 30602",2,1,1,0,0,0.5,0.0945,0.9055,175.0,0,0,1,0,claude-opus-5-6,0.5,community_added,1.0
 05t8w9f79,46th Central Research Institute of the Ministry of Defense of the Russian Federation,2,1,1,0,2,0.5,0.0945,0.9055,,0,1,0,0,gemini-3-pro,1.0,community_added,1.0
 05dy5ab02,ASST Fatebenefratelli Sacco,2,1,1,0,0,0.5,0.0945,0.9055,,0,1,0,0,gemini-3-pro,1.0,community_added,1.0
@@ -910,6 +915,7 @@ institute of sport science university of bern bern switzerland,"Institute of Spo
 047x96110,Johannesburg Hospital,2,1,1,0,1,0.5,0.0945,0.9055,,0,1,0,0,claude-opus-5-5,0.5,community_added,1.0
 0080acb59,John Radcliffe Hospital,2,1,1,0,0,0.5,0.0945,0.9055,,0,1,0,0,claude-haiku-5-5,0.5,stratified_random,0.5
 037zgn354,Johns Hopkins Medicine,2,1,1,0,1,0.5,0.0945,0.9055,19.0,0,1,0,0,claude-opus-5-6,1.0,stratified_random,1.0
+juniata college,Juniata College,2,1,1,0,0,0.5,0.0945,0.9055,,0,0,1,0,claude-opus-5-6,1.0,stratified_random,1.0
 keck school of medicine of usc,Keck School of Medicine of USC,2,1,1,0,0,0.5,0.0945,0.9055,,0,1,0,0,claude-haiku-5-5,1.0,stratified_random,1.0
 00340yn33,Keele University,2,1,1,0,0,0.5,0.0945,0.9055,,0,1,0,0,gemini-3-pro,1.0,community_added,1.0
 044nptt90,King's College Hospital,2,1,1,0,0,0.5,0.0945,0.9055,,0,0,1,0,gemini-3-pro,1.0,community_added,1.0
@@ -919,6 +925,7 @@ keck school of medicine of usc,Keck School of Medicine of USC,2,1,1,0,0,0.5,0.09
 027bh9e22,Leiden University,2,1,1,0,0,0.5,0.0945,0.9055,,0,1,0,0,claude-haiku-5-5,0.5,stratified_random,0.5
 05xvt9f17,Leiden University Medical Center,2,1,1,0,1,0.5,0.0945,0.9055,41.0,0,1,0,0,antigravity-hourly,1.0,stratified_random,1.0
 038st2x32,Lifenet Health,2,1,1,0,1,0.5,0.0945,0.9055,,0,1,0,0,Antigravity,1.0,stratified_random,1.0
+01e41cf67,Los Alamos National Laboratory,2,1,1,0,0,0.5,0.0945,0.9055,111.0,0,1,0,0,claude-opus-5-6,0.5,stratified_random,1.0
 01qv8fp92,Louisiana State University Health Sciences Center - New Orleans,2,1,1,0,1,0.5,0.0945,0.9055,121.0,0,1,0,0,unspecified,0.5,stratified_random,1.0
 louisiana state university system,Louisiana State University System,2,1,1,0,0,0.5,0.0945,0.9055,,0,0,1,0,claude-opus-5-6,0.5,stratified_random,1.0
 0025g8755,Luigi Sacco Hospital,2,1,1,0,0,0.5,0.0945,0.9055,,0,1,0,0,gemini-3-pro,1.0,community_added,1.0
@@ -1065,6 +1072,7 @@ boston university chobanian and avedisian school of medicine and boston medical 
 05bgxxb69,CSIRO Environment,2,0,2,0,2,0.0,0.0,0.6576,,0,0,0,0,gemini-3-pro,1.0,community_added,1.0
 052y05165,Cape Breton University,2,0,2,0,0,0.0,0.0,0.6576,,0,0,0,0,claude-haiku-5-5,0.5,humanities_influential_2000_2022,1.0
 case western reserve university school of medicine,Case Western Reserve University School of Medicine,2,0,2,0,0,0.0,0.0,0.6576,,0,0,0,0,claude-haiku-5-5,1.0,stratified_random,1.0
+celia scott weatherhead school of public health and tropical medicine,Celia Scott Weatherhead School of Public Health and Tropical Medicine,2,0,2,0,0,0.0,0.0,0.6576,,0,0,0,0,claude-haiku-5-5,1.0,stratified_random,1.0
 00v452281,Centre international de recherche sur le cancer,2,0,2,0,1,0.0,0.0,0.6576,,0,0,0,0,gemini-3-pro,1.0,community_added,1.0
 05n13be63,Children's Hospital of Fudan University,2,0,2,0,1,0.0,0.0,0.6576,183.0,0,0,0,0,gemini-3-pro,0.5,stratified_random,0.5
 03q8dnn23,City University of Hong Kong,2,0,2,0,0,0.0,0.0,0.6576,,0,0,0,0,gemini-3-pro,1.0,community_added,1.0
@@ -1267,7 +1275,6 @@ university of kentucky college of medicine,University of Kentucky College of Med
 university of memphis,University of Memphis,2,0,2,0,0,0.0,0.0,0.6576,,0,0,0,0,claude-haiku-5-5,1.0,stratified_random,1.0
 university of miami sylvester comprehensive cancer center,University of Miami/Sylvester Comprehensive Cancer Center,2,0,2,0,0,0.0,0.0,0.6576,,0,0,0,0,claude-haiku-5-5,1.0,stratified_random,1.0
 university of minnesota medical school,University of Minnesota Medical School,2,0,2,0,1,0.0,0.0,0.6576,,0,0,0,0,claude-haiku-5-5,0.5,stratified_random,1.0
-043mer456,University of Nebraska–Lincoln,2,0,2,0,1,0.0,0.0,0.6576,,0,0,0,0,claude-opus-5-5,0.5,stratified_random,1.0
 university of north carolina gillings school of global public health,University of North Carolina Gillings School of Global Public Health,2,0,2,0,0,0.0,0.0,0.6576,,0,0,0,0,claude-haiku-5-5,0.5,stratified_random,1.0
 020p3h829,University of Occupational and Environmental Health Japan,2,0,2,0,1,0.0,0.0,0.6576,,0,0,0,0,gemini-3-pro,0.5,stratified_random,1.0
 037b5pv06,University of Pécs,2,0,2,0,2,0.0,0.0,0.6576,,0,0,0,0,gemini-3-pro,0.5,stratified_random,1.0
@@ -1276,7 +1283,6 @@ university of richmond,University of Richmond,2,0,2,0,0,0.0,0.0,0.6576,,0,0,0,0,
 university of southern california keck school of medicine,University of Southern California Keck School of Medicine,2,0,2,0,0,0.0,0.0,0.6576,,0,0,0,0,claude-opus-5-6,0.5,stratified_random,1.0
 university of tennessee,University of Tennessee,2,0,2,0,0,0.0,0.0,0.6576,,0,0,0,0,claude-haiku-5-5,1.0,stratified_random,1.0
 university of texas mcgovern medical school,University of Texas McGovern Medical School,2,0,2,0,0,0.0,0.0,0.6576,,0,0,0,0,claude-haiku-5-5,0.5,stratified_random,1.0
-university of texas school of public health,University of Texas School of Public Health,2,0,2,0,0,0.0,0.0,0.6576,,0,0,0,0,gemini-3-pro,0.5,stratified_random,1.0
 05vghhr25,University of Turku,2,0,2,0,0,0.0,0.0,0.6576,,0,0,0,0,claude-haiku-5-5,0.5,stratified_random,0.5
 university of utah health,University of Utah Health,2,0,2,0,1,0.0,0.0,0.6576,,0,0,0,0,gemini-3-pro,0.5,stratified_random,1.0
 university of vermont college of medicine,University of Vermont College of Medicine,2,0,2,0,0,0.0,0.0,0.6576,,0,0,0,0,claude-haiku-5-5,1.0,stratified_random,1.0
@@ -1365,7 +1371,6 @@ american society for pharmacology and experimental therapeutics rockville md 208
 american university,American University,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-haiku-5-5,1.0,stratified_random,1.0
 037n2rm85,Amsterdam Institute for Global Health and Development,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,gemini-3-pro,1.0,community_added,1.0
 00bcn1057,Amsterdam institute for Immunology and Infectious Diseases,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,gemini-3-pro,1.0,community_added,1.0
-01ct2ab72,Angeles Clinic and Research Institute,1,1,0,0,0,1.0,0.2065,1.0,134.0,0,1,0,0,antigravity-hourly,1.0,stratified_random,1.0
 039n0s143,Ann Arbor VA Medical Center,1,1,0,0,0,1.0,0.2065,1.0,156.0,0,1,0,0,antigravity-hourly,1.0,stratified_random,1.0
 arvandan non profit higher education institute,Arvandan Non-profit Higher Education Institute,1,1,0,0,1,1.0,0.2065,1.0,1.0,0,1,0,0,antigravity-hourly,1.0,stratified_random,1.0
 ascension st vincent indianapolis in usa,"Ascension St. Vincent, Indianapolis, IN, USA",1,1,0,0,0,1.0,0.2065,1.0,184.0,0,1,0,0,antigravity-hourly,1.0,stratified_random,1.0
@@ -1454,6 +1459,7 @@ center for data to discovery and delivery innovation 3di,Center for Data to Disc
 center for dissemination and implementation research washington university,Center for Dissemination & Implementation Research Washington University,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,stratified_random,1.0
 center for educational innovation and rural vitalization guangdong university of foreign studies south china business college guangzhou china,"Center for Educational Innovation and Rural Vitalization, Guangdong University of Foreign Studies South China Business College, Guangzhou, China",1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,OpenAI Codex GPT-6,1.0,community_added,1.0
 center for innovation to implementation,Center for Innovation to Implementation,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-haiku-5-5,1.0,stratified_random,1.0
+center for integrated nanotechnologies,Center for Integrated Nanotechnologies,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,stratified_random,1.0
 center for integrative research on cognition learning and education washington university in st louis st louis mo 63130,"Center for Integrative Research on Cognition, Learning, and Education, Washington University in St. Louis, St. Louis, MO 63130",1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,community_added,1.0
 05kje8j93,Center for Life Sciences,1,1,0,0,1,1.0,0.2065,1.0,,1,0,0,0,gemini-3-pro,1.0,community_added,1.0
 center for mental healthcare and outcomes research,Center for Mental Healthcare and Outcomes Research,1,1,0,0,1,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,stratified_random,1.0
@@ -1461,6 +1467,7 @@ center for mind and brain university of california davis davis ca united states,
 center for mindfulness and compassion,Center for Mindfulness and Compassion,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,stratified_random,1.0
 center for neuroengineering duke university medical center durham nc 27710,"Center for Neuroengineering, Duke University Medical Center, Durham, NC 27710",1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,Antigravity,1.0,community_added,1.0
 center for pain relief,Center for Pain Relief,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,stratified_random,1.0
+center for reproductive health,Center for Reproductive Health,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,stratified_random,1.0
 center for research and innovation in education porto portugal,"Center for Research and Innovation in Education, Porto, Portugal",1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,community_added,1.0
 center for studies of education and psychology of ethnic minorities in southwest china southwest university chongqing 400715 people s republic of china,"Center for Studies of Education and Psychology of Ethnic Minorities in Southwest China, Southwest University, Chongqing, 400715, People's Republic of China",1,1,0,0,0,1.0,0.2065,1.0,83.0,1,0,0,0,Antigravity,1.0,community_added,1.0
 center for surgical trials and evidence based practice,Center for Surgical Trials and Evidence-Based Practice,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,stratified_random,1.0
@@ -1762,6 +1769,7 @@ department of social research faculty of social sciences university of helsinki 
 department of social health and organizational psychology utrecht university utrecht netherlands,"Department of Social, Health and Organizational Psychology, Utrecht University, Utrecht, Netherlands",1,1,0,0,0,1.0,0.2065,1.0,152.0,0,1,0,0,Antigravity,1.0,community_added,1.0
 department of special needs education university of oslo oslo norway,"Department of Special Needs Education, University of Oslo, Oslo, Norway",1,1,0,0,0,1.0,0.2065,1.0,,1,0,0,1,OpenAI Codex GPT-6,1.0,community_added,1.0
 department of specific didactics and methods of research and diagnosis in education faculty of educational sciences university of coruna a coruna spain,"Department of Specific Didactics and Methods of Research and Diagnosis in Education, Faculty of Educational Sciences, University of Coruña, A Coruña, Spain",1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,community_added,1.0
+department of spine surgery rothman orthopaedics philadelphia pa usa,"Department of Spine Surgery, Rothman Orthopaedics, Philadelphia, PA, USA",1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,stratified_random,1.0
 department of sport management faculty of sport sciences inonu university 44280 malatya turkiye,"Department of Sport Management, Faculty of Sport Sciences, Inonu University, 44280, Malatya, Türkiye",1,1,0,0,0,1.0,0.2065,1.0,,0,0,1,0,claude-opus-5-5,1.0,community_added,1.0
 department of statistics statistical consulting center miami university oxford oh 45056,"Department of Statistics, Statistical Consulting Center, Miami University, Oxford, OH 45056",1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,community_added,1.0
 department of teacher education university of jyvaskyla jyvaskyla finland,"Department of Teacher Education, University of Jyväskylä, Jyväskylä, Finland",1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,OpenAI Codex GPT-6,1.0,community_added,1.0
@@ -1773,6 +1781,7 @@ departments of biomedical engineering and neurobiology duke university durham nc
 developmental and educational psychology jaume i universitycastellon spain,"Developmental and Educational Psychology, Jaume I UniversityCastellón, Spain",1,1,0,0,0,1.0,0.2065,1.0,,0,0,1,0,Antigravity,1.0,community_added,1.0
 developmental and educational psychology university of valenciavalencia spain,"Developmental and Educational Psychology, University of ValenciaValencia, Spain",1,1,0,0,0,1.0,0.2065,1.0,,0,0,1,0,Antigravity,1.0,community_added,1.0
 dhurakij pundit university bangkok thailand,"Dhurakij Pundit University, Bangkok, Thailand",1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,community_added,1.0
+digestive disease and surgery institute,Digestive Disease and Surgery Institute,1,1,0,0,1,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,stratified_random,1.0
 digital learning technologies incubation research group institute of education university of szeged szeged hungary,"Digital Learning Technologies Incubation Research Group, Institute of Education, University of Szeged, Szeged, Hungary",1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-haiku-5-5,1.0,community_added,1.0
 00bz6qm80,Dillard University,1,1,0,0,0,1.0,0.2065,1.0,23.0,0,1,0,0,antigravity-hourly,1.0,stratified_random,1.0
 direccion general de investigacion universidad peruana union lima peru,"Dirección General de Investigación, Universidad Peruana Unión, Lima, Peru",1,1,0,0,0,1.0,0.2065,1.0,116.0,1,0,0,1,antigravity-hourly,1.0,community_added,1.0
@@ -1872,6 +1881,7 @@ federal university of rio grande do sul ufrgs,Federal University of Rio Grande d
 finance and economics nanning 530003 people s republic of china,"Finance and Economics, Nanning, 530003, People's Republic of China",1,1,0,0,0,1.0,0.2065,1.0,83.0,1,0,0,0,Antigravity,1.0,community_added,1.0
 027p0bm56,Fiona Stanley Hospital,1,1,0,0,0,1.0,0.2065,1.0,,0,0,1,0,gemini-3-pro,1.0,community_added,1.0
 05tc5bm31,Florida Gulf Coast University,1,1,0,0,1,1.0,0.2065,1.0,70.0,1,0,0,1,gemini-4,1.0,nominated,1.0
+fordham university,Fordham University,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-haiku-5-5,1.0,stratified_random,1.0
 foshan polytechnic foshan china,"Foshan Polytechnic, Foshan, China",1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,community_added,1.0
 04j6b9h44,Foundation for Professional Development,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,gemini-3-pro,1.0,community_added,1.0
 05vmv8m79,Frankfurt Institute for Advanced Studies,1,1,0,0,0,1.0,0.2065,1.0,,0,0,1,0,OpenAI Codex GPT-6,1.0,bring_your_own,1.0
@@ -1885,6 +1895,7 @@ fundacion universitaria konrad lorenz bogota colombia,"Fundación Universitaria 
 04jhswv08,Fundação Oswaldo Cruz,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,gemini-3-pro,1.0,community_added,1.0
 04gbbq803,GGD Amsterdam,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,gemini-3-pro,1.0,community_added,1.0
 gagnon cardiovascular institute,Gagnon Cardiovascular Institute,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-haiku-5-5,1.0,stratified_random,1.0
+geisel school of medicine at dartmouth college,Geisel School of Medicine at Dartmouth College,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,stratified_random,1.0
 geisinger cancer institute,Geisinger Cancer Institute,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,stratified_random,1.0
 geisinger health system,Geisinger Health System,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-5,1.0,stratified_random,1.0
 georgia institute of technology and emory university,Georgia Institute of Technology & Emory University,1,1,0,0,0,1.0,0.2065,1.0,183.0,1,0,0,0,antigravity-hourly,1.0,stratified_random,1.0
@@ -1916,6 +1927,7 @@ guidance and service center for students northeastern university shenyang 110819
 hshs st john s hospital,HSHS St John's Hospital,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-haiku-5-5,1.0,stratified_random,1.0
 hackensack meridian school of medicine,Hackensack Meridian School of Medicine,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,stratified_random,1.0
 haihe laboratory of brain computer interaction and human machine integration tianjin pr china,"Haihe Laboratory of Brain-Computer Interaction and Human-Machine Integration, Tianjin, PR China",1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,OpenAI Codex GPT-6,1.0,community_added,1.0
+harris health system,Harris Health System,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,stratified_random,1.0
 harry s truman veterans administration medical center,Harry S. Truman Veterans Administration Medical Center,1,1,0,0,0,1.0,0.2065,1.0,169.0,1,0,0,0,unspecified,1.0,stratified_random,1.0
 harvard data science initiative,Harvard Data Science Initiative,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-haiku-5-5,1.0,stratified_random,1.0
 harvard john a paulson school of engineering and applied sciences,Harvard John A. Paulson School of Engineering and Applied Sciences,1,1,0,0,0,1.0,0.2065,1.0,,1,0,0,1,antigravity-hourly,1.0,stratified_random,1.0
@@ -2115,7 +2127,6 @@ marcus neuroscience institute,Marcus Neuroscience Institute,1,1,0,0,0,1.0,0.2065
 mathematics education centre loughborough university united kingdom c gilmore lboro ac uk,"Mathematics Education Centre, Loughborough University, United Kingdom. c.gilmore@lboro.ac.uk",1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,Antigravity,1.0,community_added,1.0
 max planck institute for the science of human history,Max Planck Institute for the Science of Human History,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-haiku-5-5,1.0,stratified_random,1.0
 mayo clinic alix school of medicine,Mayo Clinic Alix School of Medicine,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,stratified_random,1.0
-mayo clinic cancer center,Mayo Clinic Cancer Center,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,stratified_random,1.0
 mayo clinic comprehensive cancer center,Mayo Clinic Comprehensive Cancer Center,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,stratified_random,1.0
 mayo clinic robert d and patricia e kern center for the science of healthcare delivery,Mayo Clinic Robert D and Patricia E Kern Center for the Science of Healthcare Delivery,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,Antigravity,1.0,stratified_random,1.0
 mayo clinic rochester,Mayo Clinic Rochester,1,1,0,0,0,1.0,0.2065,1.0,,1,0,0,0,claude-opus-5-5,1.0,stratified_random,1.0
@@ -2402,6 +2413,7 @@ school of psychology queen s university belfast united kingdom,"School of Psycho
 school of psychology shanghai university of sport shanghai china,"School of Psychology, Shanghai University of Sport, Shanghai, China",1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-haiku-5-5,1.0,community_added,1.0
 school of psychology university of almeria almeria spain,"School of Psychology, University of Almería, Almería, Spain",1,1,0,0,0,1.0,0.2065,1.0,,1,0,0,1,OpenAI Codex GPT-6,1.0,community_added,1.0
 school of psychology university of newcastle university drive callaghan nsw australia,"School of Psychology, University of Newcastle, University Drive, Callaghan, NSW, Australia",1,1,0,0,0,1.0,0.2065,1.0,,1,0,0,0,Antigravity,1.0,community_added,1.0
+school of public health and information sciences,School of Public Health & Information Sciences,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,stratified_random,1.0
 school of public health university of minnesota minneapolis mn usa,School of Public Health University of Minnesota Minneapolis MN USA,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-haiku-5-5,1.0,stratified_random,1.0
 school of public health university of goma goma democratic republic of the congo,"School of Public Health, University of Goma, Goma, Democratic Republic of the Congo",1,1,0,0,0,1.0,0.2065,1.0,,1,0,0,0,claude-haiku-5-5,1.0,community_added,1.0
 school of public health xinjiang medical university urumqi 830017 china,"School of Public Health, Xinjiang Medical University, Urumqi, 830017, China",1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,community_added,1.0
@@ -2471,6 +2483,7 @@ tata institute of social sciences,TATA Institute of Social Sciences,1,1,0,0,0,1.
 05xmgd629,TB HIV Care Association,1,1,0,0,0,1.0,0.2065,1.0,201.0,0,1,0,0,antigravity-hourly,1.0,stratified_random,1.0
 tum university hospital german heart center,TUM University Hospital German Heart Center,1,1,0,0,0,1.0,0.2065,1.0,,0,0,1,0,claude-haiku-5-5,1.0,stratified_random,1.0
 03vn74a89,Takarazuka University of Medical and Health Care,1,1,0,0,1,1.0,0.2065,1.0,370.0,1,0,0,1,gemini-4,1.0,nominated,1.0
+taussig cancer institute,Taussig Cancer Institute,1,1,0,0,1,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,stratified_random,1.0
 05fd1hd85,Tbilisi State University,1,1,0,0,1,1.0,0.2065,1.0,274.0,1,0,0,0,gemini-4,1.0,nominated,1.0
 teachers college jimei university xiamen china,"Teachers College, Jimei University, Xiamen, China",1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,community_added,1.0
 03qryx823,Technion – Israel Institute of Technology,1,1,0,0,1,1.0,0.2065,1.0,,0,0,1,0,gemini-3-pro,1.0,community_added,1.0
@@ -2665,7 +2678,6 @@ zagazig university faculty of medicine,Zagazig University Faculty of Medicine,1,
 zilkha neurogenetic institute,Zilkha Neurogenetic Institute,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,stratified_random,1.0
 zvitambo institute for maternal and child health research,Zvitambo Institute for Maternal and Child Health Research,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,stratified_random,1.0
 03ktyvw44,Zydus Lifesciences Limited (India),1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,gemini-3-pro,1.0,community_added,1.0
-and blood institute s and boston university s framingham heart study,and Blood Institute's and Boston University's Framingham Heart Study,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,stratified_random,1.0
 and mongan institute,and Mongan Institute,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,stratified_random,1.0
 c case western reserve university,c Case Western Reserve University,1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,stratified_random,1.0
 escience institute university of washington seattle washington united states of america,"eScience Institute, University of Washington, Seattle, Washington, United States of America",1,1,0,0,0,1.0,0.2065,1.0,,1,0,0,0,OpenAI Codex GPT-6,1.0,community_added,1.0
@@ -2962,7 +2974,6 @@ carver college of medicine,Carver College of Medicine,1,0,1,0,0,0.0,0.0,0.7935,7
 00fpjq451,Case Comprehensive Cancer Center,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-haiku-5-5,1.0,community_added,1.0
 05w7tpg32,Castle Peak Hospital,1,0,1,0,1,0.0,0.0,0.7935,,0,0,0,0,antigravity-batch50,1.0,stratified_random,1.0
 celia scott weatherhead school of public health and tropical medicine at tulane university,Celia Scott Weatherhead School of Public Health & Tropical Medicine at Tulane University,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-haiku-5-5,1.0,stratified_random,1.0
-celia scott weatherhead school of public health and tropical medicine,Celia Scott Weatherhead School of Public Health and Tropical Medicine,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-haiku-5-5,1.0,stratified_random,1.0
 04jvb9y72,Cellular Research (United States),1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,antigravity-batch50,1.0,stratified_random,1.0
 011hfx640,Center For Policy Research,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,antigravity-batch50,1.0,stratified_random,1.0
 center for advanced study of teaching and learning university of virginia charlottesville va usa,"Center for Advanced Study of Teaching and Learning, University of Virginia Charlottesville, VA, USA",1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,Antigravity,1.0,community_added,1.0
@@ -3068,6 +3079,7 @@ children s research institute,Children's Research Institute,1,0,1,0,0,0.0,0.0,0.
 042pgcv68,China Academy of Chinese Medical Sciences,1,0,1,0,1,0.0,0.0,0.7935,,0,0,0,0,gemini-3-pro,1.0,community_added,1.0
 04gj4ky87,China Population and Development Research Center,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,antigravity-batch50,1.0,stratified_random,1.0
 chinese academy of medical sciences,Chinese Academy of Medical Sciences,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,gemini-3-pro,1.0,community_added,1.0
+chinese language and technology center in learning sciences national taiwan normal university taipei taiwan,"Chinese Language and Technology Center in Learning Sciences, National Taiwan Normal University, Taipei, Taiwan",1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-opus-5-6,1.0,community_added,1.0
 008p7xh83,Chinese Preventive Medicine Association,1,0,1,0,1,0.0,0.0,0.7935,,0,0,0,0,gemini-3-pro,1.0,stratified_random,1.0
 04pj7f452,Chirayu Medical College & Hospital,1,0,1,0,1,0.0,0.0,0.7935,,0,0,0,0,gemini-3-pro,1.0,stratified_random,1.0
 01vj9qy35,Christian Medical College,1,0,1,0,1,0.0,0.0,0.7935,,0,0,0,0,gemini-3-pro,1.0,community_added,1.0
@@ -3258,6 +3270,7 @@ department of chemistry and biochemistry california state university los angeles
 department of chemistry university of nebraska lincoln lincoln ne 68588,"Department of Chemistry, University of Nebraska-Lincoln, Lincoln, NE 68588",1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,Antigravity,1.0,community_added,1.0
 department of chemistry washington university in st louis st louis mo 63130,"Department of Chemistry, Washington University in St. Louis, St. Louis, MO 63130",1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-haiku-5-5,1.0,community_added,1.0
 department of child and adolescent psychiatry charite universitatsmedizin berlin germany ccorrell northwel,"Department of Child and Adolescent Psychiatry, Charité Universitätsmedizin, Berlin, Germany. ccorrell@northwel",1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-haiku-5-5,1.0,stratified_random,1.0
+department of chinese as a second language national taiwan normal university taipei taiwan,"Department of Chinese as a Second Language, National Taiwan Normal University, Taipei, Taiwan",1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-opus-5-6,1.0,community_added,1.0
 department of clinical neuroscience karolinska institutet stockholm sweden,"Department of Clinical Neuroscience, Karolinska Institutet, Stockholm, Sweden",1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-haiku-5-5,1.0,community_added,1.0
 department of clinical pharmacy faculty of pharmacy jordan university of science and technology irbid jordan,"Department of Clinical Pharmacy, Faculty of Pharmacy, Jordan University of Science and Technology, Irbid, Jordan",1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-haiku-5-5,1.0,community_added,1.0
 department of clinical research merck and co inc rahway nj usa,"Department of Clinical Research, Merck & Co., Inc., Rahway, NJ, USA",1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-haiku-5-5,1.0,stratified_random,1.0
@@ -3284,6 +3297,7 @@ department of education sciences education faculty inonu university malatya turk
 department of education and psychology university of aveiro aveiro portugal,"Department of Education and Psychology, University of Aveiro, Aveiro, Portugal",1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-haiku-5-5,1.0,community_added,1.0
 department of education university of oslo oslo norway,"Department of Education, University of Oslo, Oslo, Norway",1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-haiku-5-5,1.0,community_added,1.0
 department of education university of york heslington york yo10 5dd uk,"Department of Education, University of York, Heslington, York, YO10 5DD UK",1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-haiku-5-5,1.0,community_added,1.0
+department of educational psychology and counseling national taiwan normal university taipei taiwan,"Department of Educational Psychology and Counseling, National Taiwan Normal University, Taipei, Taiwan",1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-opus-5-6,1.0,community_added,1.0
 department of educational psychology university of alberta edmonton ab canada,"Department of Educational Psychology, University of Alberta, Edmonton, AB, Canada",1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-haiku-5-5,1.0,community_added,1.0
 department of educational psychology university of wisconsin milwaukee milwaukee wi united states,"Department of Educational Psychology, University of Wisconsin-Milwaukee, Milwaukee, WI, United States",1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-haiku-5-5,1.0,community_added,1.0
 department of educational science university of helsinki helsinki finland,"Department of Educational Science, University of Helsinki, Helsinki, Finland",1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,Antigravity,1.0,community_added,1.0
@@ -3327,6 +3341,7 @@ department of human development and family studies purdue university west lafaye
 department of human artificial intelligence interaction sungkyunkwan university seoul republic of korea,"Department of Human-Artificial Intelligence Interaction, Sungkyunkwan University, Seoul, Republic of Korea",1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-haiku-5-5,1.0,community_added,1.0
 department of humanities and social sciences university of sassari 07100 italy,"Department of Humanities and Social Sciences, University of Sassari, 07100 Italy",1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-haiku-5-5,1.0,community_added,1.0
 department of immunology university of washington seattle wa 98195,"Department of Immunology, University of Washington, Seattle, WA 98195",1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,Antigravity,1.0,community_added,1.0
+department of industrial education national taiwan normal university taipei taiwan,"Department of Industrial Education, National Taiwan Normal University, Taipei, Taiwan",1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-opus-5-6,1.0,community_added,1.0
 department of infectious diseases sahlgrenska university hospital gothenburg sweden,"Department of Infectious Diseases, Sahlgrenska University Hospital, Gothenburg, Sweden",1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-haiku-5-5,1.0,community_added,1.0
 department of information systems applied science private university amman jordan,"Department of Information Systems, Applied Science Private University, Amman, Jordan",1,0,1,0,1,0.0,0.0,0.7935,,0,0,0,0,claude-haiku-5-5,1.0,community_added,1.0
 department of instructional technology and learning sciences utah state university logan ut 84322,"Department of Instructional Technology and Learning Sciences, Utah State University, Logan, UT 84322",1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-haiku-5-5,1.0,community_added,1.0
@@ -3614,6 +3629,7 @@ escuela de posgrado vicerrectorado de investigacion estudios generales universid
 00s9v1h75,European Centre for Disease Prevention and Control,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,gemini-3-pro,1.0,community_added,1.0
 00ftg6h50,European Graduate School of Neuroscience,1,0,1,0,1,0.0,0.0,0.7935,,0,0,0,0,antigravity-batch50,1.0,stratified_random,1.0
 019w4f821,European Union,1,0,1,0,1,0.0,0.0,0.7935,,0,0,0,0,gemini-3-pro,1.0,stratified_random,1.0
+executive master of business administration national taiwan normal university taipei taiwan,"Executive Master of Business Administration, National Taiwan Normal University, Taipei, Taiwan",1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-opus-5-6,1.0,community_added,1.0
 exercise and sports science programme school of health sciences universiti sains malaysia kubang kerian kelantan malaysia,"Exercise and Sports Science Programme, School of Health Sciences, Universiti Sains Malaysia, Kubang Kerian, Kelantan, Malaysia",1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-haiku-5-5,1.0,community_added,1.0
 00by1q217,F. Hoffmann-La Roche AG,1,0,1,0,1,0.0,0.0,0.7935,,0,0,0,0,antigravity-batch50,1.0,stratified_random,1.0
 049va9195,F. Widjaja Inflammatory Bowel Disease Institute,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-haiku-5-5,1.0,stratified_random,1.0
@@ -3627,6 +3643,7 @@ faculty of athletics and swimming chengdu sports university chengdu china,"Facul
 faculty of behavioural management and social sciences university of twente enschede the netherlands,"Faculty of Behavioural, Management and Social Sciences, University of Twente, Enschede, The Netherlands",1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-haiku-5-5,1.0,community_added,1.0
 faculty of data and decision sciences technion israel institute of technology haifa israel,"Faculty of Data and Decision Sciences, Technion-Israel Institute of Technology, Haifa, Israel",1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,OpenAI Codex GPT-6,1.0,community_added,1.0
 faculty of education in science and technology technion israel institute of technology haifa israel,"Faculty of Education in Science and Technology, Technion-Israel Institute of Technology, Haifa, Israel",1,0,1,0,0,0.0,0.0,0.7935,100.0,0,0,0,0,Antigravity,1.0,community_added,1.0
+faculty of education beijing normal university beijing china,"Faculty of Education, Beijing Normal University, Beijing, China",1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-opus-5-6,1.0,community_added,1.0
 faculty of education henan normal university xinxiang 453007 china,"Faculty of Education, Henan Normal University, Xinxiang 453007, China",1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-haiku-5-5,1.0,community_added,1.0
 faculty of education henan normal university xinxiang china,"Faculty of Education, Henan Normal University, Xinxiang, China",1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-haiku-5-5,1.0,community_added,1.0
 faculty of education henan university kaifeng china,"Faculty of Education, Henan University, Kaifeng, China",1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-haiku-5-5,1.0,community_added,1.0
@@ -4077,7 +4094,6 @@ johns hopkins school of medicine baltimore md usa,Johns Hopkins School of Medici
 johns hopkins school of nursing baltimore md usa,Johns Hopkins School of Nursing Baltimore MD USA,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-haiku-5-5,1.0,stratified_random,1.0
 johns hopkins university whiting school of engineering,Johns Hopkins University Whiting School of Engineering,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-opus-5-5,1.0,stratified_random,1.0
 joseph l mailman school of public health,Joseph L. Mailman School of Public Health,1,0,1,0,0,0.0,0.0,0.7935,117.0,0,0,0,0,antigravity-hourly,1.0,stratified_random,1.0
-juniata college,Juniata College,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-opus-5-6,1.0,stratified_random,1.0
 02s8dab97,Junta de Castilla y León,1,0,1,0,1,0.0,0.0,0.7935,,0,0,0,0,gemini-3-pro,1.0,stratified_random,1.0
 kg jebsen center for genetic epidemiology department of public health and nursing ntnu norwegian university of science and technology trondheim norway,"K.G. Jebsen Center for Genetic Epidemiology, Department of Public Health and Nursing, NTNU, Norwegian University of Science and Technology, Trondheim, Norway",1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-opus-5-5,1.0,community_added,1.0
 033sspj46,Kagawa University Hospital,1,0,1,0,1,0.0,0.0,0.7935,,0,0,0,0,gemini-3-pro,1.0,community_added,1.0
@@ -4176,7 +4192,6 @@ lipid clinic and cardiovascular risk reduction program,Lipid Clinic and Cardiova
 01nr6fy72,Ljubljana University Medical Centre,1,0,1,0,1,0.0,0.0,0.7935,,0,0,0,0,gemini-3-pro,1.0,stratified_random,1.0
 04cd78k07,London Ambulance Service NHS Trust,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,gemini-3-pro,1.0,community_added,1.0
 053xt2a19,London International Development Centre,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,antigravity-top10,1.0,stratified_random,1.0
-01e41cf67,Los Alamos National Laboratory,1,0,1,0,0,0.0,0.0,0.7935,111.0,0,0,0,0,antigravity-hourly,1.0,stratified_random,1.0
 los angeles biomedical research institute at harbor ucla medical center,Los Angeles Biomedical Research Institute at Harbor-UCLA Medical Center,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-haiku-5-5,1.0,stratified_random,1.0
 los angeles medical center,Los Angeles Medical Center,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-opus-5-5,1.0,stratified_random,1.0
 04vg4w365,Loughborough University,1,0,1,0,1,0.0,0.0,0.7935,,0,0,0,0,gemini-3-pro,1.0,stratified_random,1.0
@@ -4877,6 +4892,7 @@ systems institute,Systems Institute,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-hai
 05yn9cj95,Sørlandet Sykehus,1,0,1,0,1,0.0,0.0,0.7935,,0,0,0,0,antigravity-batch50,1.0,stratified_random,1.0
 tagtiv8 ltd and move and learn leeds wf2 7bs uk,"Tagtiv8 Ltd and Move & Learn, Leeds, WF2 7BS, UK",1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,Antigravity,1.0,community_added,1.0
 00e87hq62,Taichung Veterans General Hospital,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,Antigravity,1.0,stratified_random,1.0
+taipei city government taipei taiwan,"Taipei City Government, Taipei, Taiwan",1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-opus-5-6,1.0,community_added,1.0
 05mey9k78,Tallinn University,1,0,1,0,1,0.0,0.0,0.7935,,0,0,0,0,gemini-3-pro,1.0,stratified_random,1.0
 01knk7v72,Tameside and Glossop Integrated Care NHS Foundation Trust,1,0,1,0,1,0.0,0.0,0.7935,,0,0,0,0,gemini-3-pro,1.0,community_added,1.0
 02hvt5f17,Tampere University Hospital,1,0,1,0,1,0.0,0.0,0.7935,,0,0,0,0,gemini-3-pro,1.0,stratified_random,1.0
@@ -5117,9 +5133,11 @@ university of california san francisco school of nursing,University of Californi
 00pjdza24,University of California System,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,antigravity-audit,1.0,humanities_influential_2000_2022,1.0
 university of california at berkeley,University of California at Berkeley,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-opus-5-5,1.0,stratified_random,1.0
 university of california at irvine,University of California at Irvine,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-haiku-5-5,1.0,stratified_random,1.0
+university of california at los angeles ucla,University of California at Los Angeles (UCLA),1,0,1,0,1,0.0,0.0,0.7935,,0,0,0,0,claude-haiku-5-5,1.0,stratified_random,1.0
 university of california at san diego moores cancer center,University of California at San Diego Moores Cancer Center,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-opus-5-5,1.0,stratified_random,1.0
 university of california irvine usa,"University of California, Irvine, USA",1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-haiku-5-5,1.0,community_added,1.0
 university of california san francisco usa cynthia fuhrmann ucsf edu,"University of California, San Francisco, USA. cynthia.fuhrmann@ucsf.edu",1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,Antigravity,1.0,community_added,1.0
+university of cambridge psychometrics centre,University of Cambridge Psychometrics Centre,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-opus-5-6,1.0,stratified_random,1.0
 university of chicago pritzker school of medicine,University of Chicago Pritzker School of Medicine,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-haiku-5-5,1.0,stratified_random,1.0
 05m031e17,University of Cienfuegos,1,0,1,0,1,0.0,0.0,0.7935,,0,0,0,0,gemini-3-pro,1.0,stratified_random,1.0
 university of cincinnati cancer center,University of Cincinnati Cancer Center,1,0,1,0,0,0.0,0.0,0.7935,,0,0,0,0,claude-haiku-5-5,1.0,stratified_random,1.0
