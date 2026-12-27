@@ -1,13 +1,13 @@
 key,label,audited_papers,confirmed_finding_papers,clean_reproduced_papers,retracted_papers,prior_scrutiny_papers,finding_rate,wilson_ci95_low,wilson_ci95_high,median_turnaround_days,tier1_findings,tier2_findings,tier3_findings,affects_headline_papers,dominant_model,dominant_model_share,dominant_stratum,dominant_stratum_share
-epidemiology,Epidemiology,468,135,329,0,26,0.2885,0.2493,0.3311,156.5,9,120,6,1,claude-haiku-5-5,0.541,stratified_random,1.0
-medicine,Medicine,462,134,327,0,31,0.29,0.2505,0.333,108.5,13,104,17,4,claude-haiku-5-5,0.513,stratified_random,0.998
-psychology,Psychology,406,127,277,0,24,0.3128,0.2696,0.3595,114.5,16,97,14,5,claude-haiku-5-5,0.485,stratified_random,1.0
-economics,Economics,318,103,214,0,17,0.3239,0.2748,0.3772,158.5,17,77,9,2,claude-haiku-5-5,0.487,stratified_random,1.0
+epidemiology,Epidemiology,473,138,331,0,27,0.2918,0.2526,0.3343,156.5,9,122,7,1,claude-haiku-5-5,0.539,stratified_random,1.0
+medicine,Medicine,463,134,328,0,31,0.2894,0.25,0.3323,108.5,13,104,17,4,claude-haiku-5-5,0.514,stratified_random,0.998
+psychology,Psychology,409,130,277,0,24,0.3178,0.2746,0.3645,114.5,16,100,14,5,claude-haiku-5-5,0.482,stratified_random,1.0
+economics,Economics,319,104,214,0,17,0.326,0.2769,0.3793,158.5,17,78,9,2,claude-haiku-5-5,0.486,stratified_random,1.0
 global health & epidemiology,Global Health & Epidemiology,292,79,213,1,79,0.2705,0.2228,0.3242,,4,61,14,0,gemini-3-pro,0.997,community_added,1.0
 clinical trials & interventional medicine,Clinical Trials & Interventional Medicine,201,76,125,0,50,0.3781,0.314,0.4468,,2,57,17,0,gemini-3-pro,0.97,community_added,1.0
-computer science,Computer Science,164,64,100,0,15,0.3902,0.3189,0.4666,175.0,12,44,8,2,claude-haiku-5-5,0.445,stratified_random,0.994
+computer science,Computer Science,166,66,100,0,15,0.3976,0.3263,0.4735,175.0,12,46,8,2,claude-haiku-5-5,0.44,stratified_random,0.994
 stem & higher-ed pedagogy,STEM & Higher-Ed Pedagogy,133,64,69,0,1,0.4812,0.398,0.5654,148.0,14,40,10,6,Antigravity,0.496,community_added,1.0
-"early literacy, math & achievement","Early Literacy, Math & Achievement",127,63,64,0,2,0.4961,0.4105,0.5818,188.0,17,39,7,5,claude-haiku-5-5,0.291,community_added,1.0
+"early literacy, math & achievement","Early Literacy, Math & Achievement",129,65,64,0,2,0.5039,0.4187,0.5888,188.0,18,40,7,5,claude-haiku-5-5,0.287,community_added,1.0
 educational psychology & learning sciences,Educational Psychology & Learning Sciences,101,48,53,0,3,0.4752,0.3806,0.5718,100.0,12,32,4,4,claude-haiku-5-5,0.356,community_added,1.0
 education policy & equity,Education Policy & Equity,90,45,44,0,2,0.5,0.3988,0.6012,116.0,12,29,4,3,Antigravity,0.356,community_added,1.0
 molecular biology,Molecular Biology,44,16,28,0,9,0.3636,0.2378,0.5113,191.5,10,4,2,3,antigravity-hourly,0.523,stratified_random,0.841
@@ -43,6 +43,7 @@ philosophy,Philosophy,3,0,3,0,0,0.0,0.0,0.5615,,0,0,0,0,antigravity-audit,0.667,
 neuroscience,Neuroscience,2,2,0,0,0,1.0,0.3424,1.0,459.0,0,2,0,0,antigravity-hourly,1.0,stratified_random,0.5
 urban studies,Urban Studies,2,2,0,0,0,1.0,0.3424,1.0,,1,1,0,0,Antigravity,1.0,community_added,1.0
 economics and econometrics,Economics and Econometrics,2,1,1,0,0,0.5,0.0945,0.9055,110.0,0,1,0,0,antigravity-hourly,1.0,stratified_random,1.0
+"endocrinology, diabetes and metabolism","Endocrinology, Diabetes and Metabolism",2,1,1,0,1,0.5,0.0945,0.9055,19.0,0,1,0,0,claude-opus-5-6,1.0,stratified_random,1.0
 gender studies,Gender Studies,2,1,1,0,0,0.5,0.0945,0.9055,275.5,1,0,0,0,OpenAI Codex GPT-6,0.5,stratified_random,1.0
 general health professions,General Health Professions,2,1,1,0,0,0.5,0.0945,0.9055,139.0,0,1,0,0,claude-opus-5-6,0.5,stratified_random,1.0
 "physical therapy, sports therapy and rehabilitation","Physical Therapy, Sports Therapy and Rehabilitation",2,1,1,0,0,0.5,0.0945,0.9055,235.0,1,0,0,0,antigravity-hourly,1.0,stratified_random,1.0
@@ -54,7 +55,6 @@ physiology (medical),Physiology (medical),2,0,2,0,1,0.0,0.0,0.6576,140.5,0,0,0,0
 cell biology,Cell Biology,1,1,0,0,0,1.0,0.2065,1.0,258.0,1,0,0,1,antigravity-hourly,1.0,weighted,1.0
 climate science / earth observation,Climate Science / Earth Observation,1,1,0,0,0,1.0,0.2065,1.0,459.0,1,0,0,0,gemini-3-pro,1.0,bring_your_own,1.0
 clinical psychology and digital mental health,Clinical Psychology and Digital Mental Health,1,1,0,0,1,1.0,0.2065,1.0,121.0,1,0,0,0,gemini-4,1.0,nominated,1.0
-"endocrinology, diabetes and metabolism","Endocrinology, Diabetes and Metabolism",1,1,0,0,0,1.0,0.2065,1.0,,0,1,0,0,claude-opus-5-6,1.0,stratified_random,1.0
 family practice,Family Practice,1,1,0,0,0,1.0,0.2065,1.0,155.0,1,0,0,0,antigravity-hourly,1.0,stratified_random,1.0
 forestry,Forestry,1,1,0,0,0,1.0,0.2065,1.0,129.0,1,0,0,0,gemini-3-pro,1.0,bring_your_own,1.0
 marketing,Marketing,1,1,0,0,1,1.0,0.2065,1.0,50.0,1,0,0,0,gemini-4,1.0,nominated,1.0
